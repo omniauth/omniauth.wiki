@@ -4,6 +4,10 @@
 * [[Philosophy]] - An explanation of the philosophy behind OmniAuth.
 * [[Roadmap]] - A plan for upcoming features for OmniAuth. 
 
+### Documentation
+
+* [[Using Multiple Providers]] - The easiest way to use multiple providers from a single application.
+
 ### Examples
 
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
