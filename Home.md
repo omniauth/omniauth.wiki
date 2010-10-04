@@ -1,3 +1,5 @@
+![OmniAuth Logo](http://img.skitch.com/20101004-gs9pa4nfui7kmsmfit7cf9akhs.png)
+
 ### Resources
 
 * [[Changelog]] - A list of the changes between versions of OmniAuth.
