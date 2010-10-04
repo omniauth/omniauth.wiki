@@ -3,6 +3,7 @@
 * [[Changelog]] - A list of the changes between versions of OmniAuth.
 * [[Philosophy]] - An explanation of the philosophy behind OmniAuth.
 * [[Roadmap]] - A plan for upcoming features for OmniAuth. 
+* [Mailing List](http://groups.google.com/group/omniauth) - Google Group for questions and discussion of OmniAuth.
 
 ### Documentation
 
