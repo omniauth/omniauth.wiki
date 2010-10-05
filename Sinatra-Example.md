@@ -8,6 +8,9 @@
       provider :twitter, 'consumerkey', 'consumersecret'
     end
     
+    enable :sessions
+    enable :run
+
     get '/' do
       <<-HTML
       <a href='/auth/twitter'>Sign in with Twitter</a>
