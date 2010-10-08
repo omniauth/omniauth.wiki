@@ -17,7 +17,7 @@
 ### Tutorials / Blog Posts
 
 * [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
-* [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - This announcement post covers some of the philosophy behind OmniAuth as well as introductions to a few technical topics.
+* [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - Announcement post, covers some philosophy behind OmniAuth and brief tech intro.
 
 ### Examples
 
