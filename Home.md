@@ -14,6 +14,11 @@
 * [[Using LDAP|LDAP Authentication]] - How to configure the OmniAuth LDAP strategy.
 * [[Using OpenID and Google Apps|OpenID and Google Apps]] - More information about the OpenID and Google Apps strategies.
 
+### Tutorials / Blog Posts
+
+* [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
+* [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - This announcement post covers some of the philosophy behind OmniAuth as well as introductions to a few technical topics.
+
 ### Examples
 
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
