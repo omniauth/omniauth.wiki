@@ -27,4 +27,4 @@ If you're building an app, you may want to utilize Google Apps for the domain to
 
     use OmniAuth::Strategies::GoogleApps, OpenID::Store::Filesystem.new('/tmp'), :name => 'admin', :domain => 'intridea.com'
 
-Now if you send a user to `/auth/admin` it will automatically redirect them to login with their Intridea Google Apps account. Not only that, but your `rack.auth` hash will have a `provider` value of "admin" (or whatever else you name it) allowing you to easily find out when someone has logged in with admin priveleges.
+Now if you send a user to `/auth/admin` it will automatically redirect them to login with their Intridea Google Apps account. Not only that, but your `omniauth.auth` hash will have a `provider` value of "admin" (or whatever else you name it) allowing you to easily find out when someone has logged in with admin priveleges.

@@ -23,6 +23,6 @@
     end
     
     get '/auth/:name/callback' do
-      auth = request.env['rack.auth']
+      auth = request.env['omniauth.auth']
       # do whatever you want with the information!
     end

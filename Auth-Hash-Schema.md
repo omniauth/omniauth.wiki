@@ -1,4 +1,4 @@
-OmniAuth will always return a hash of information after authenticating with an external provider in the Rack environment under the key `rack.auth`. This information is meant to be as normalized as possible, so the schema below will be filled to the greatest degree available given the provider upon authentication. Fields marked **required** will *always* be present. Note that this guide may also be useful to developers implementing custom strategies to know how to provide results.
+OmniAuth will always return a hash of information after authenticating with an external provider in the Rack environment under the key `omniauth.auth`. This information is meant to be as normalized as possible, so the schema below will be filled to the greatest degree available given the provider upon authentication. Fields marked **required** will *always* be present. Note that this guide may also be useful to developers implementing custom strategies to know how to provide results.
 
 ### Schema
 
