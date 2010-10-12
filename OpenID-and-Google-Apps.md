@@ -13,7 +13,15 @@ However, for hosting providers that have read-only filesystems (like Heroku) thi
 
 If you want to provide "NASCAR Links" (i.e. logo links that initiate authentication with a specific provider) you can easily do so. Simply add an openid_url parameter to the authentication call. For example, to authenticate people with their Yahoo account, you could send them to `/auth/open_id?openid_url=yahoo.com`. If you would like some free provider buttons, [check out the AuthButtons library](/intridea/authbuttons).
 
-## Google Apps
+## Creating a Special Provider
+
+If you (for some reason) want users to only authenticate through a specific OpenID provider, you can do so by providing the discover URL directly when you initialize the middleware. For example, if I wanted a 'Yahoo' specific authentication provider, I would write:
+
+    use OmniAuth::Strategies::OpenID, OpenID::Store::Filesystem.new('/tmp'), :name => 'yahoo', :identifier => 'yahoo.com'
+
+The `:name` option lets you specify the name for use in the auth URL (the example above would be accessed at `/auth/yahoo` while the `:identifier` parameter should be a discovery URL for an OpenID.
+
+# Google Apps
 
 Google Apps accounts have a special kind of OpenID discovery that is supported by OmniAuth. In order to allow people to log in to your application using Google Apps accounts, simply use the Google Apps strategy:
 

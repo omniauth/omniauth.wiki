@@ -11,8 +11,13 @@
 
 * [[Auth Hash Schema]] - Learn what the contents of the auth hash returned by OmniAuth will include.
 * [[Using Multiple Providers]] - The easiest way to use multiple providers from a single application.
-* [[Using LDAP|LDAP Authentication]] - How to configure the OmniAuth LDAP strategy.
-* [[Using OpenID and Google Apps|OpenID and Google Apps]] - More information about the OpenID and Google Apps strategies.
+* [[Contributing to OmniAuth]] - Some instructions for setting up an environment to contribute to OmniAuth.
+
+### Provider-Specific Docs
+
+* [[LDAP|LDAP Authentication]]
+* [[OpenID|OpenID and Google Apps]]
+* [[Google Apps|OpenID and Google Apps]]
 
 ### Tutorials / Blog Posts
 
