@@ -4,11 +4,14 @@
 
 * [Identi.ca](http://identi.ca/) [#45](http://github.com/intridea/omniauth/issues/closed#issue/45)
 
+### New Features
+
+* Easy means of creating specific OpenID providers. [#47](http://github.com/intridea/omniauth/issues/closed#issue/50)
+
 ### Bug Fixes
 
 * OAuth2 strategy checks for errors in callback URI. [#48](http://github.com/intridea/omniauth/issues/closed#issue/48)
 * Google Apps discovery performed **after** regular discovery. [#50](http://github.com/intridea/omniauth/issues/closed#issue/50)
-* Easy means of creating specific OpenID providers. [#47](http://github.com/intridea/omniauth/issues/closed#issue/50)
 * `Gemfile.lock` no longer under source control. [#39](http://github.com/intridea/omniauth/issues/closed#issue/39)
 * `Content-Type` header added to redirect to conform with Rack SPEC. [#46](http://github.com/intridea/omniauth/issues/closed#issue/46)
 
