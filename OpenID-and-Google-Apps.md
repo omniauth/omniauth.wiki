@@ -23,7 +23,7 @@ The `:name` option lets you specify the name for use in the auth URL (the exampl
 
 For Google OpenID, you can do this:
 
-use OmniAuth::Strategties::OpenID, :name => 'google', :identifier => 'https://www.google.com/accounts/o8/id'
+    use OmniAuth::Strategties::OpenID, :name => 'google', :identifier => 'https://www.google.com/accounts/o8/id'
 
 # Google Apps
 
