@@ -21,6 +21,10 @@ If you (for some reason) want users to only authenticate through a specific Open
 
 The `:name` option lets you specify the name for use in the auth URL (the example above would be accessed at `/auth/yahoo` while the `:identifier` parameter should be a discovery URL for an OpenID.
 
+For Google OpenID, you can do this:
+
+use OmniAuth::Strategties::OpenID, :name => 'google', :identifier => 'https://www.google.com/accounts/o8/id'
+
 # Google Apps
 
 Google Apps accounts have a special kind of OpenID discovery that is supported by OmniAuth. In order to allow people to log in to your application using Google Apps accounts, simply use the Google Apps strategy:
