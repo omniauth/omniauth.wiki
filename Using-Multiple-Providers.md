@@ -17,5 +17,5 @@ An example of specifying OpenID service providers would look like:
     end
 
 You would then direct your users to the following urls:
-* **Google** myapp.com/auth/**google**?openid_url=https://www.google.com/accounts/o8/id
-* **Yahoo**  myapp.com/auth/**yahoo**?openid_url=https://me.yahoo.com 
+* Google myapp.com/auth/**google**?openid_url=https://www.google.com/accounts/o8/id
+* Yahoo  myapp.com/auth/**yahoo**?openid_url=https://me.yahoo.com 
