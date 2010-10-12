@@ -17,7 +17,7 @@
 
 <h2 id='version_0_1_3'>0.1.3 (October 11, 2010)</h2>
 
-* The `rack.auth` parameter is deprecated in favor of `omniauth.auth` (will be removed in 0.2.0).
+* The `rack.auth` parameter is deprecated in favor of `omniauth.auth` (will be removed in 0.2.0). [#37](http://github.com/intridea/omniauth/issues/unreads#issue/37)
 * The `rack.auth.error` parameter is deprecated in favor of `omniauth.error`.
 * Fixed ArgumentError preventing proper usage of OpenID strategy.
 * Added [Gowalla](http://www.gowalla.com/) OAuth 2.0 support.
