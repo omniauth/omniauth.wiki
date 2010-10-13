@@ -23,7 +23,9 @@ The `:name` option lets you specify the name for use in the auth URL (the exampl
 
 For Google OpenID, you can do this:
 
-    use OmniAuth::Strategties::OpenID, :name => 'google', :identifier => 'https://www.google.com/accounts/o8/id'
+    use OmniAuth::Strategties::OpenID, nil, :name => 'google', :identifier => 'https://www.google.com/accounts/o8/id'
+
+The nil instructs OpenID to use the default store, which is the Memory store ([[list of all OpenID stores|http://github.com/openid/ruby-openid/tree/master/lib/openid/store/]]).
 
 # Google Apps
 
