@@ -25,7 +25,7 @@ For Google OpenID, you can do this:
 
     use OmniAuth::Strategties::OpenID, nil, :name => 'google', :identifier => 'https://www.google.com/accounts/o8/id'
 
-The nil instructs OpenID to use the default store, which is the Memory store ([[list of all OpenID stores|http://github.com/openid/ruby-openid/tree/master/lib/openid/store/]]).
+The `nil` instructs OpenID to use the default store, which is the Memory store ([[list of all OpenID stores|http://github.com/openid/ruby-openid/tree/master/lib/openid/store/]]).
 
 # Google Apps
 
