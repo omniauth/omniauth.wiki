@@ -6,6 +6,7 @@
 * [[Philosophy]] - An explanation of the philosophy behind OmniAuth.
 * [[Roadmap]] - A plan for upcoming features for OmniAuth. 
 * [Mailing List](http://groups.google.com/group/omniauth) - Google Group for questions and discussion of OmniAuth.
+* [API Documentation](http://intridea.github.com/omniauth) - YARD-generated documentation for the OmniAuth code.
 
 ### Documentation
 
