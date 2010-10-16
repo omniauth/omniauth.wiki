@@ -24,6 +24,7 @@
 
 * [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
 * [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - Announcement post, covers some philosophy behind OmniAuth and brief tech intro.
+* [Railscasts: OmniAuth Screencast Part 1](http://railscasts.com/episodes/235-omniauth-part-1) and [Part 2](http://railscasts.com/episodes/236-omniauth-part-2) - A two-part video walkthrough of installing, configuring and using OmniAuth in existing Rails application.
 
 ### Examples
 
