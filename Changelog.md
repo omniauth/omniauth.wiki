@@ -1,3 +1,20 @@
+<h2 id='version_0_1_5'>0.1.5 (October 19, 2010)</h2>
+
+### New Providers
+
+* [TripIt](http://www.tripit.com) [#60](http://github.com/intridea/omniauth/issues/closed#issue/60)
+* [Dopplr](http://www.dopplr.com) [#60](http://github.com/intridea/omniauth/issues/closed#issue/60)
+
+### Bug Fixes
+
+* Better OAuth2 error checking for Facebook. [#58](http://github.com/intridea/omniauth/issues/closed#issue/58)
+* Don't delete options from OpenID strategy. [#61](http://github.com/intridea/omniauth/issues/closed#issue/)
+
+## New Features
+
+* LDAP authentication is now correctly utilizing SASL.
+* Improvements to documentation and release process, documentation now powered by YARD and [available online](http://intridea.github.com/omniauth).
+
 <h2 id='version_0_1_4'> 0.1.4 (October 12, 2010)</h2>
 
 ### New Providers
