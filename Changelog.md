@@ -10,7 +10,7 @@
 * Better OAuth2 error checking for Facebook. [#58](http://github.com/intridea/omniauth/issues/closed#issue/58)
 * Don't delete options from OpenID strategy. [#61](http://github.com/intridea/omniauth/issues/closed#issue/)
 
-## New Features
+### New Features
 
 * LDAP authentication is now correctly utilizing SASL.
 * Improvements to documentation and release process, documentation now powered by YARD and [available online](http://intridea.github.com/omniauth).
