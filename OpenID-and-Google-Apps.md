@@ -42,3 +42,26 @@ If you're building an app, you may want to utilize Google Apps for the domain to
     use OmniAuth::Strategies::GoogleApps, OpenID::Store::Filesystem.new('/tmp'), :name => 'admin', :domain => 'intridea.com'
 
 Now if you send a user to `/auth/admin` it will automatically redirect them to login with their Intridea Google Apps account. Not only that, but your `omniauth.auth` hash will have a `provider` value of "admin" (or whatever else you name it) allowing you to easily find out when someone has logged in with admin priveleges.
+
+<h3 id='howto_google_apps_market'>Google Apps Marketplace</h3>
+
+With OmniAuth it's easy to integrate with the one-click application install of the [Google Apps Marketplace](http://www.google.com/enterprise/marketplace/). First you need to do is add the `:google_apps` provider to your application:
+
+    use OmniAuth::Builder do
+      provider :google_apps, OpenID::Store::Filesystem.new('/tmp')
+    end
+
+Next, simply add a template to your Google Apps Marketplace manifest that looks like this:
+
+    <Extension id="navLink" type="link">
+      <Name>Example Link</Name>
+      <Url>http://omniauth.example.com/auth/google_apps?domain=${DOMAIN_NAME}</Url>
+    </Extension>
+
+Make sure you also add your OpenID realm so that the sign-in won't require an additional authorization step:
+
+    <Extension id="realm" type="openIdRealm">
+      <Url>http://omniauth.example.com</Url>
+    </Extension>
+
+Once you've done this and someone has installed the app from the Google Apps Marketplace, they will be able to click to login to your app with one step. Pretty cool, huh?
