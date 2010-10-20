@@ -8,3 +8,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [JustArrangeIt](http://justarrangeit.com/) - Take the pain out of coordinating your event.
 * [letitfree.me](http://letitfree.me) - A portal to freecyling, freegiving, freesharing, reduce, reusing, recycling, etc
 * [BeerCheck.in](http://beercheck.in) - Collect and share every beer you drink.
+* [WarSquare](http://warsquare.r10.railsrumble.com) - Foursquare & jQuery Mobile Powered War Games.
