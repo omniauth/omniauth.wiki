@@ -64,4 +64,9 @@ Make sure you also add your OpenID realm so that the sign-in won't require an ad
       <Url>http://omniauth.example.com</Url>
     </Extension>
 
-Once you've done this and someone has installed the app from the Google Apps Marketplace, they will be able to click to login to your app with one step. Pretty cool, huh?
+Once you've done this and someone has installed the app from the Google Apps Marketplace, they will be able to click to login to your app with one step.  If you want to then automatically create or manage accounts by domain, you can simply parse the UID passed back from OpenID in your Google Apps callback:
+
+    require 'uri'
+    account_domain = URI.parse(request.env['omniauth.auth']['uid']).domain
+
+That's all you need to do to integrate with the Google Apps Marketplace. Pretty cool, huh?
