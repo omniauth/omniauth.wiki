@@ -6,3 +6,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [AgileMeeting](http://agilemeeting.com/) - Face to face for distributed teams.
 * [RunHero](http://runhero.com/) - Create training schedules to prepare for a race.
 * [JustArrangeIt](http://justarrangeit.com/) - Take the pain out of coordinating your event.
+* [letitfree.me](http://letitfree.me) - A portal to freecyling, freegiving, freesharing, reduce, reusing, recycling, etc
