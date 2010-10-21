@@ -9,3 +9,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [letitfree.me](http://letitfree.me) - A portal to freecyling, freegiving, freesharing, reduce, reusing, recycling, etc
 * [BeerCheck.in](http://beercheck.in) - Collect and share every beer you drink.
 * [WarSquare](http://warsquare.r10.railsrumble.com) - Foursquare & jQuery Mobile Powered War Games.
+* [Decaf Sucks](http://decafsucks.com/) - There’s a lot of coffee out there. We want to help you find the good and avoid the bad.
