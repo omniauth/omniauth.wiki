@@ -12,3 +12,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Decaf Sucks](http://decafsucks.com/) - There’s a lot of coffee out there. We want to help you find the good and avoid the bad.
 * [Spotcard](http://spotcardapp.com/) - Send postcards from your Gowalla check-ins.
 * [Inviite](http://inviite.com/) - Create online invitations with or without an account.
+* [Go vs Go](http://govsgo.com/) - Play the board game Go online with other players or against the computer.
