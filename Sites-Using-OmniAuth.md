@@ -14,3 +14,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Inviite](http://inviite.com/) - Create online invitations with or without an account.
 * [Go vs Go](http://govsgo.com/) - Play the board game Go online with other players or against the computer.
 * [SlowHunch](http://slowhunch.com/) - Idea-sharing app based on @stevenbjohnson 's new book, "Where Good Ideas Come From"
+* [call4paperz](http://call4paperz.com/) - manage call for papers phase on any kind on event.
