@@ -1,3 +1,4 @@
+```ruby
     require 'rubygems'
     require 'sinatra'
     require 'omniauth'
@@ -26,3 +27,4 @@
       auth = request.env['omniauth.auth']
       # do whatever you want with the information!
     end
+```
