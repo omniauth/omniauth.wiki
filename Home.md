@@ -27,6 +27,8 @@
 * [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - Announcement post, covers some philosophy behind OmniAuth and brief tech intro.
 * [Railscasts: OmniAuth Screencast Part 1](http://railscasts.com/episodes/235-omniauth-part-1) and [Part 2](http://railscasts.com/episodes/236-omniauth-part-2) - A two-part video walkthrough of installing, configuring and using OmniAuth in existing Rails application.
 
+* [Railscasts: Simple OmniAuth Screencast](http://railscasts.com/episodes/241-simple-omniauth) - A follow up screencast in the Railscasts series that demonstrates a simpler approach to using OmniAuth
+
 ### Examples
 
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.

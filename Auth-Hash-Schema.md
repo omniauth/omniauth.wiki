@@ -6,6 +6,7 @@ OmniAuth will always return a hash of information after authenticating with an e
 * `uid` (required) - An identifier unique to the given provider, such as a Twitter user ID
 * `user_info` (required) - A hash containing information about the user
   * `name` (required) - The best display name known to the strategy. Usually a concatenation of first and last name, but may also be an arbitrary designator or nickname from some systems
+  * `email` - The e-mail of the authenticating user. Should be provided if at all possible (but some sites such as Twitter do not provide this information)
   * `nickname` - The username of an authenticating user (such as your @-name from Twitter or GitHub account name)
   * `first_name`
   * `last_name`
