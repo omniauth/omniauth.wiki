@@ -1,3 +1,51 @@
+<h2 id='version_0_2_0_beta1'>0.2.0.beta1 (November 29, 2010)</h2>
+
+### New Providers
+
+* [SmugMug](http://smugmug.com) \#78
+
+### Bug Fixes
+
+* Identi.ca strategy now has uid set. \#104
+* LinkedIn uses `'name'` key instead of `:name`. \#98
+* Attribute Exchange OpenID name is now stripped to give proper blank. \#103
+* URL field doesn't force validation anymore on OpenID form. \#106
+* Cleanup to LDAP and enterprise strategies. \#105
+* Dopplr now retrieves basic user info. \#102
+
+### New Features
+
+* Pull in LinkedIn profile URL. \#81
+* Better support for Facebook iFrame applicaitons. \#75
+* E-Mail and profile image added to Facebook `user_info`. \#85
+* OAuth 1.0 support in addition to 1.0a
+* Everything can now be initialized with a self-yielding block instead of arguments. \#56
+* All defined strategies are accessible via `OmniAuth.strategies`
+* All strategies can define custom `:callback_path` and `:prefix_path` in options.
+* Call app before running `request_phase` for run-time config. \#62
+* Support mobile, authorize etc. in Foursquare and Twitter. \#29, \#36, \#40
+
+### Refactors, Etc.
+
+* The `on_failure` block now conforms to Rack SPEC. \#55
+* Now utilizing RSpec 2.0
+
+<h2 id='version_0_1_6'>0.1.6 (October 25, 2010)</h2>
+
+### New Providers
+
+* [SoundCloud](http://soundcloud.com)
+* [Meetup](http://meetup.com) \#66
+
+### Bug Fixes
+
+* Raise oauth2 gem dependency version. \#70 \#71 \#72
+* Fixed broken URL encoding in Ruby 1.9x
+
+### Other
+
+* Added LICENSE. \#64
+
 <h2 id='version_0_1_5'>0.1.5 (October 19, 2010)</h2>
 
 ### New Providers
