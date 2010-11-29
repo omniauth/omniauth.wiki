@@ -1,5 +1,13 @@
 <h2 id='version_0_2_0_beta1'>0.2.0.beta1 (November 29, 2010)</h2>
 
+### API Changes
+
+* The `on_failure` block now conforms to the Rack spec (meaning it takes only one argument, the Rack environment). Instead of passing the message key along, OmniAuth now sets `omniauth.error.type` and `omniauth.error.strategy` instead.
+* All strategies must accept an options hash as their last argument. This paves the way for univeral options including:
+  * `:callback_path`: specify a custom path for this strategy's callback.
+  * `:prefix_path`: specify a custom prefix for this strategy.
+  * `:request_path`: specify a custom request path for this strategy.
+
 ### New Providers
 
 * [SmugMug](http://smugmug.com) [#78](https://github.com/intridea/omniauth/issues/closed#issue/78)
