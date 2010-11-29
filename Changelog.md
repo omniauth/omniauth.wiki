@@ -2,32 +2,32 @@
 
 ### New Providers
 
-* [SmugMug](http://smugmug.com) \#78
+* [SmugMug](http://smugmug.com) [#78](https://github.com/intridea/omniauth/issues/closed#issue/78)
 
 ### Bug Fixes
 
-* Identi.ca strategy now has uid set. \#104
-* LinkedIn uses `'name'` key instead of `:name`. \#98
-* Attribute Exchange OpenID name is now stripped to give proper blank. \#103
-* URL field doesn't force validation anymore on OpenID form. \#106
-* Cleanup to LDAP and enterprise strategies. \#105
-* Dopplr now retrieves basic user info. \#102
+* Identi.ca strategy now has uid set. [#104](https://github.com/intridea/omniauth/issues/closed#issue/104)
+* LinkedIn uses `'name'` key instead of `:name`. [#98](https://github.com/intridea/omniauth/issues/closed#issue/98)
+* Attribute Exchange OpenID name is now stripped to give proper blank. [#103](https://github.com/intridea/omniauth/issues/closed#issue/103)
+* URL field doesn't force validation anymore on OpenID form. [#106](https://github.com/intridea/omniauth/issues/closed#issue/106)
+* Cleanup to LDAP and enterprise strategies. [#105](https://github.com/intridea/omniauth/issues/closed#issue/105)
+* Dopplr now retrieves basic user info. [#102](https://github.com/intridea/omniauth/issues/closed#issue/102)
 
 ### New Features
 
-* Pull in LinkedIn profile URL. \#81
-* Better support for Facebook iFrame applicaitons. \#75
-* E-Mail and profile image added to Facebook `user_info`. \#85
+* Pull in LinkedIn profile URL. [#81](https://github.com/intridea/omniauth/issues/closed#issue/81)
+* Better support for Facebook iFrame applicaitons. [#75](https://github.com/intridea/omniauth/issues/closed#issue/75)
+* E-Mail and profile image added to Facebook `user_info`. [#85](https://github.com/intridea/omniauth/issues/closed#issue/85)
 * OAuth 1.0 support in addition to 1.0a
-* Everything can now be initialized with a self-yielding block instead of arguments. \#56
+* Everything can now be initialized with a self-yielding block instead of arguments. [#56](https://github.com/intridea/omniauth/issues/closed#issue/56)
 * All defined strategies are accessible via `OmniAuth.strategies`
 * All strategies can define custom `:callback_path` and `:prefix_path` in options.
-* Call app before running `request_phase` for run-time config. \#62
-* Support mobile, authorize etc. in Foursquare and Twitter. \#29, \#36, \#40
+* Call app before running `request_phase` for run-time config. [#62](https://github.com/intridea/omniauth/issues/closed#issue/62)
+* Support mobile, authorize etc. in Foursquare and Twitter. [#29](https://github.com/intridea/omniauth/issues/closed#issue/29), [#36](https://github.com/intridea/omniauth/issues/closed#issue/36), [#40](https://github.com/intridea/omniauth/issues/closed#issue/40)
 
 ### Refactors, Etc.
 
-* The `on_failure` block now conforms to Rack SPEC. \#55
+* The `on_failure` block now conforms to Rack SPEC. [#55](https://github.com/intridea/omniauth/issues/closed#issue/55)
 * Now utilizing RSpec 2.0
 
 <h2 id='version_0_1_6'>0.1.6 (October 25, 2010)</h2>
@@ -35,28 +35,28 @@
 ### New Providers
 
 * [SoundCloud](http://soundcloud.com)
-* [Meetup](http://meetup.com) \#66
+* [Meetup](http://meetup.com) [#66](https://github.com/intridea/omniauth/issues/closed#issue/66)
 
 ### Bug Fixes
 
-* Raise oauth2 gem dependency version. \#70 \#71 \#72
+* Raise oauth2 gem dependency version. [#70](https://github.com/intridea/omniauth/issues/closed#issue/70) [#71](https://github.com/intridea/omniauth/issues/closed#issue/71) [#72](https://github.com/intridea/omniauth/issues/closed#issue/72)
 * Fixed broken URL encoding in Ruby 1.9x
 
 ### Other
 
-* Added LICENSE. \#64
+* Added LICENSE. [#64](https://github.com/intridea/omniauth/issues/closed#issue/64)
 
 <h2 id='version_0_1_5'>0.1.5 (October 19, 2010)</h2>
 
 ### New Providers
 
-* [TripIt](http://www.tripit.com) [#60](http://github.com/intridea/omniauth/issues/closed#issue/60)
-* [Dopplr](http://www.dopplr.com) [#60](http://github.com/intridea/omniauth/issues/closed#issue/60)
+* [TripIt](http://www.tripit.com) [#60](https://github.com/intridea/omniauth/issues/closed#issue/60)
+* [Dopplr](http://www.dopplr.com) [#60](https://github.com/intridea/omniauth/issues/closed#issue/60)
 
 ### Bug Fixes
 
-* Better OAuth2 error checking for Facebook. [#58](http://github.com/intridea/omniauth/issues/closed#issue/58)
-* Don't delete options from OpenID strategy. [#61](http://github.com/intridea/omniauth/issues/closed#issue/)
+* Better OAuth2 error checking for Facebook. [#58](https://github.com/intridea/omniauth/issues/closed#issue/58)
+* Don't delete options from OpenID strategy. [#61](https://github.com/intridea/omniauth/issues/closed#issue/)
 
 ### New Features
 
@@ -67,22 +67,22 @@
 
 ### New Providers
 
-* [Identi.ca](http://identi.ca/) [#45](http://github.com/intridea/omniauth/issues/closed#issue/45)
+* [Identi.ca](http://identi.ca/) [#45](https://github.com/intridea/omniauth/issues/closed#issue/45)
 
 ### New Features
 
-* Easy means of creating specific OpenID providers. [#47](http://github.com/intridea/omniauth/issues/closed#issue/50)
+* Easy means of creating specific OpenID providers. [#47](https://github.com/intridea/omniauth/issues/closed#issue/50)
 
 ### Bug Fixes
 
-* OAuth2 strategy checks for errors in callback URI. [#48](http://github.com/intridea/omniauth/issues/closed#issue/48)
-* Google Apps discovery performed **after** regular discovery. [#50](http://github.com/intridea/omniauth/issues/closed#issue/50)
-* `Gemfile.lock` no longer under source control. [#39](http://github.com/intridea/omniauth/issues/closed#issue/39)
-* `Content-Type` header added to redirect to conform with Rack SPEC. [#46](http://github.com/intridea/omniauth/issues/closed#issue/46)
+* OAuth2 strategy checks for errors in callback URI. [#48](https://github.com/intridea/omniauth/issues/closed#issue/48)
+* Google Apps discovery performed **after** regular discovery. [#50](https://github.com/intridea/omniauth/issues/closed#issue/50)
+* `Gemfile.lock` no longer under source control. [#39](https://github.com/intridea/omniauth/issues/closed#issue/39)
+* `Content-Type` header added to redirect to conform with Rack SPEC. [#46](https://github.com/intridea/omniauth/issues/closed#issue/46)
 
 <h2 id='version_0_1_3'>0.1.3 (October 11, 2010)</h2>
 
-* The `rack.auth` parameter is deprecated in favor of `omniauth.auth` (will be removed in 0.2.0). [#37](http://github.com/intridea/omniauth/issues/unreads#issue/37)
+* The `rack.auth` parameter is deprecated in favor of `omniauth.auth` (will be removed in 0.2.0). [#37](https://github.com/intridea/omniauth/issues/unreads#issue/37)
 * The `rack.auth.error` parameter is deprecated in favor of `omniauth.error`.
 * Fixed ArgumentError preventing proper usage of OpenID strategy.
 * Added [Gowalla](http://www.gowalla.com/) OAuth 2.0 support.
