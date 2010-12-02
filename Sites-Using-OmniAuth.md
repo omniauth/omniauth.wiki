@@ -15,3 +15,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Go vs Go](http://govsgo.com/) - Play the board game Go online with other players or against the computer.
 * [SlowHunch](http://slowhunch.com/) - Idea-sharing app based on @stevenbjohnson 's new book, "Where Good Ideas Come From"
 * [call4paperz](http://call4paperz.com/) - manage call for papers phase on any kind on event.
+* [GitHub](http://fi.github.com) - GitHub Firewall Install uses OmniAuth for authentication and we like it.
