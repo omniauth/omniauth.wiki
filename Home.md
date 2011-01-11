@@ -14,6 +14,7 @@
 * [[Auth Hash Schema]] - Learn what the contents of the auth hash returned by OmniAuth will include.
 * [[Using Multiple Providers]] - The easiest way to use multiple providers from a single application.
 * [[Contributing to OmniAuth]] - Some instructions for setting up an environment to contribute to OmniAuth.
+* [[Integration Testing]] - OmniAuth has some facilities for easing integration testing. Learn about them here!
 
 ### Provider-Specific Docs
 
