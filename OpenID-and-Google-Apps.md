@@ -9,7 +9,14 @@ You will need to provide some kind of storage solution for the data transferred 
     use OmniAuth::Strategies::OpenID, OpenID::Store::Filesystem.new('/tmp')
 ```
 
-However, for hosting providers that have read-only filesystems (like Heroku) this may not be the case. You will have to find and utilize some other kind of store (for example, [an ActiveRecord Store](http://github.com/cnicolaou/openid_active_record_store)).
+However, for hosting providers that have read-only filesystems this may not be the case. You will have to find and utilize some other kind of store (for example, [an ActiveRecord Store](http://github.com/cnicolaou/openid_active_record_store)). On Heroku you can [[change the path to "./tmp"|http://kent.posterous.com/omniauth-rails-3-heroku-google-apps-tempfile]] or [[use Memcached|http://groups.google.com/group/omniauth/browse_thread/thread/1c7a28d3ea31d9f7]].
+
+If you get "openid/store/filesystem (LoadError)" then you may need to add this to your Gemfile:
+```ruby
+gem "oa-openid"
+```
+
+
 
 ## Specifying a Provider
 
