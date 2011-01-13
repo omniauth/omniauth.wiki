@@ -17,3 +17,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [call4paperz](http://call4paperz.com/) - manage call for papers phase on any kind on event.
 * [GitHub](http://fi.github.com) - GitHub Firewall Install uses OmniAuth for authentication and we like it.
 * [Hurravideo.com](http://www.hurravideo.com) - Save and share videos you enjoy
+* [Ohours.org](http://ohours.org) - Meet and host Office Hours with interesting people.
