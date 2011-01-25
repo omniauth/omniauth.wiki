@@ -19,3 +19,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Hurravideo.com](http://www.hurravideo.com) - Save and share videos you enjoy
 * [Ohours.org](http://ohours.org) - Meet and host Office Hours with interesting people.
 * [Railscasts](http://railscasts.com) - Ruby on Rails Screencasts (OmniAuth used when commenting)
+* [Remind-á-Mail](http://remindamail.it) - Remind-á-Mail, send emails to yourself or others in the future, or use our API in your application!
