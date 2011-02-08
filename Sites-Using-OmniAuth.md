@@ -22,3 +22,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Remind-á-Mail](http://remindamail.it) - Remind-á-Mail, send emails to yourself or others in the future, or use our API in your application!
 * [Pdfcv.com](http://pdfcv.com) - A handy web app to create Curriculum Vitae/Resume in pdf file.
 * [de Ballet](http://deballet.com) - A social content network for ballet.
+* [Artenlinea](http://artenlinea.com) - A network of portfolios for visual artists, with services for online curatory and a artwork marketplace.
