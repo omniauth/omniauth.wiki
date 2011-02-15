@@ -21,8 +21,7 @@
 ### Provider-Specific Docs
 
 * [[LDAP|LDAP Authentication]]
-* [[OpenID|OpenID and Google Apps]]
-* [[Google Apps|OpenID and Google Apps]]
+* [[OpenID and Google Apps|OpenID and Google Apps]]
 
 ### Tutorials / Blog Posts
 
