@@ -20,3 +20,19 @@ The `mock_auth` configuration allows you to set per-provider (or default) authen
     }
 
 You can set the `:default` key to return a hash for providers that haven't been specified. Once you set the mock auth hash and turn on test mode, all requests to OmniAuth will return an auth hash from the mock.
+
+## OmniAuth.config.add_mock
+
+You can also use the shortcut `#add_mock` method to quickly add a new mock provider. This information will automatically be merged with the default info so it will be a valid response.
+
+```ruby
+OmniAuth.config.add_mock(:twitter, {:uid => '12345'})
+```
+
+## Mocking Failure
+
+If you set a provider's mock to a symbol instead of a hash, it will fail with that message.
+
+```ruby
+OmniAuth.config.mock_auth[:twitter] = :invalid_credentials
+```
