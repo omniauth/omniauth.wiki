@@ -19,4 +19,4 @@ These middleware all follow a consistent pattern in that they initiate the **req
 * `'credentials'` - A hash of credentials for access to protected resources from the authentication provider (OAuth, Facebook)
 * `'user_info'` - Additional information about the user
 
-What this means is that, for all intents and purposes, your application needs only be concerned with *directing the user to the requesst phase* and *managing user information and session upon authentication callback*. All of the implementation details of the different authentication providers can be treated as a black box.
+What this means is that, for all intents and purposes, your application needs only be concerned with *directing the user to the request phase* and *managing user information and session upon authentication callback*. All of the implementation details of the different authentication providers can be treated as a black box.
