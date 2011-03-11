@@ -1,5 +1,3 @@
-**NOTE:** These features have not been released as of yet. They will be available for the `0.2.0` release of OmniAuth.
-
 OmniAuth has some facilities for mocking its authentication flow when you are performing integration tests. Here's how it works.
 
 ## OmniAuth.config.test_mode
