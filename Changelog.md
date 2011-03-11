@@ -1,3 +1,40 @@
+<h2 id='version_0_2_0'>0.2.0 (March 11, 2011)</h2>
+
+It's been a long, long, very very long road to get to 0.2.0 but it's finally here. From here one out, patch versions will be released much more frequently and there won't be interminable betas leading up to a new release.
+
+### API Changes
+
+There are, well, a lot of API changes since 0.1.6. The wiki has been oriented to 0.2.0 for some time so the information there should be accurate, but here are some changes of particular note:
+
+* OmniAuth calls through to the app before running the `request_phase` and renders the app's response if the status is non-404. This may break some setups.
+* [[Dynamic Providers]] are now nicely supported via the [[Setup Phase]].
+* [[Integration Testing]] modes have been added for easy Cuking.
+* By popular request, OmniAuth now thinks about [[Saving User Location]]
+* The failure proc is now Rack-compliant and sets keys.
+* Much, much more.
+
+### Providers (Since 0.1.6)
+
+* Bit.ly
+* DailyMile
+* Doit.im
+* Flickr
+* GoodReads
+* Gowalla
+* Hyves
+* Identi.ca
+* Instagram
+* Instapaper
+* Meetup
+* Miso
+* Netflix
+* SmugMug
+* SoundCloud
+* TradeMe
+* TripIt
+* Vimeo
+* YouTube
+
 <h2 id='version_0_2_0_beta1'>0.2.0.beta1 (November 29, 2010)</h2>
 
 ### API Changes
