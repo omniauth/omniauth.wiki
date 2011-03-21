@@ -33,7 +33,7 @@
 * [Railscasts: Simple OmniAuth Screencast](http://railscasts.com/episodes/241-simple-omniauth) - A follow up screencast in the Railscasts series that demonstrates a simpler approach to using OmniAuth
 * [An OmniAuth Provider for Everything Else](http://dira.ro/2010/11/30/omniauth-strategy-for-everything-else) - Great workup of how to write additional providers for OmniAuth.
 * [Writing acceptance tests for OmniAuth](http://blog.plataformatec.com.br/2010/12/acceptance-tests-for-omniauth/) - A blog post with a tutorial explaining how to write an acceptance test for OmniAuth, including how to stub the Provider responses. 
-
+* [Easy Rails OAuth integration testing with OmniAuth](http://blog.zerosum.org/2011/03/19/easy-rails-oauth-integration-testing.html) - A blog post detailing how to test authentication workflow with Capybara
 ### Examples
 
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
