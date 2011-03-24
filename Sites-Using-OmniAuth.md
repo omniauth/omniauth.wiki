@@ -28,3 +28,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [freshnews.org](http://www.freshnews.org) - A tech news aggregation site
 * [BlackRiverPoets.com](http://blackriverpoets.com) - A site for collaborative poetry. Poets can compete by contributing stanzas to create poems. Poets can start, join or browse poem wars.
 * [Rails Debutant](http://railsdebutant.org) A site for french beginners who wants to learn Ruby on Rails.
+* [Harlow Radio Club](https://www.g6ut.com) My Local Amateur Radio Club
