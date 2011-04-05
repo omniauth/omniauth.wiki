@@ -1,3 +1,7 @@
+<h2 id='version_0_2_1'>0.2.1 (April 5, 2011)</h2>
+
+Some community additions, bugfixes, and a Salesforce OAuth2 strategy. [Detailed log here](https://github.com/intridea/omniauth/compare/v0.2.0...v0.2.1)
+
 <h2 id='version_0_2_0'>0.2.0 (March 11, 2011)</h2>
 
 It's been a long, long, very very long road to get to 0.2.0 but it's finally here. From here one out, patch versions will be released much more frequently and there won't be interminable betas leading up to a new release.
