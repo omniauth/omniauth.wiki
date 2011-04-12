@@ -16,3 +16,7 @@ if it is already set:
     end
 
 How convenient!
+
+You can also customize the return URL by providing the `origin` query parameter in your initial omniauth URL:
+
+    /auth/twitter?origin=%2Fusers%2Fshow%2F24
