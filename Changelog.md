@@ -1,3 +1,7 @@
+<h2>Releases</h2>
+
+* [Version 0.2.2](https://github.com/intridea/omniauth/compare/v0.2.1...v0.2.2) (April 16, 2011)
+
 <h2 id='version_0_2_1'>0.2.1 (April 5, 2011)</h2>
 
 Some community additions, bugfixes, and a Salesforce OAuth2 strategy. [Detailed log here](https://github.com/intridea/omniauth/compare/v0.2.0...v0.2.1)
