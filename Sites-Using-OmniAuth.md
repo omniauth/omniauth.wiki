@@ -30,3 +30,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Rails Debutant](http://railsdebutant.org) A site for french beginners who wants to learn Ruby on Rails.
 * [Harlow Radio Club](https://www.g6ut.com) My Local Amateur Radio Club
 * [Wompt](http://wompt.com) Group Web Chat for everyone
+* [OER Glue](http://www.oerglue.com) Remix the web into educational experiences. 
