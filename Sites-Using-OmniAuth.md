@@ -31,4 +31,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Harlow Radio Club](https://www.g6ut.com) My Local Amateur Radio Club
 * [Wompt](http://wompt.com) Group Web Chat for everyone
 * [OER Glue](http://www.oerglue.com) Remix the web into educational experiences
-* [TwHistory) (http://www.twhistory.org) Historical re-enactments via Twitter
+* [TwHistory] (http://www.twhistory.org) Historical re-enactments via Twitter
