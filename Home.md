@@ -22,6 +22,7 @@
 
 ### Provider-Specific Docs
 
+* [[Developer Credentials List]] - Need to find out where to sign up for that consumer key and secret? Check here.
 * [[LDAP|LDAP Authentication]]
 * [[OpenID and Google Apps|OpenID and Google Apps]]
 
