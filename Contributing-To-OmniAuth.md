@@ -8,23 +8,15 @@ If you would like to contribute to OmniAuth, here's the process you should follo
 
 ## Development Environment
 
-### RVM
-
-Setup an `.rvmrc`
-
-    rvm gemset use omniauth
-
-If you have not set the create flag, you will need to create the gemset manually.
-
 ### Bootstrap gems
 
-You need the `bundler` and `term-ansicolor` gems to get started
+You need `bundler` to get started:
 
     gem install bundler
 
 ### Install all dependencies
 
-There is a rake task that loads all the required gems
+Once you have bundler installed, you can install all development dependencies with:
 
     bundle install
 
