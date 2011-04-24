@@ -4,13 +4,11 @@
     require 'omniauth'
     require 'openid/store/filesystem'
     
+    use Rack::Session::Cookie
     use OmniAuth::Builder do
       provider :open_id, OpenID::Store::Filesystem.new('/tmp')
       provider :twitter, 'consumerkey', 'consumersecret'
     end
-    
-    enable :sessions
-    enable :run
 
     get '/' do
       <<-HTML
