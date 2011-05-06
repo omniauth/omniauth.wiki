@@ -15,6 +15,18 @@ Your certificates folder may not be `/etc/ssl/certs`.  Linux users can type in t
 
 Note that this fix is written specifically for Omniauth 0.2.2.  If you have an earlier version, you will have to update in order to specify your SSL certificates path.
 
+
+### On Heroku
+
+Omniauth has been confirmed to work with the following settings on Heroku:
+
+    Rails.application.config.middleware.use OmniAuth::Builder do
+      provider :facebook, 'YOUR_APP_ID', 'YOUR_SECRET_KEY',
+               {:scope => 'PERMISSION_1, PERMISSION_2, ETC', :client_options => {:ssl => {:ca_file => '/usr/lib/ssl/certs/ca-certificates.crt'}}}
+    end
+
+Ensure that any permissions are in the same hash as `:client_options`.
+
 ##Solutions to avoid
 
 Some online posts suggest disabling SSL with a command similar to the following: 
