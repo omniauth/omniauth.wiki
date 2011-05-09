@@ -27,7 +27,7 @@
 * [[OpenID and Google Apps|OpenID and Google Apps]]
 
 ### Tutorials / Blog Posts
-
+* [Completely Logout from Facebook](https://github.com/intridea/omniauth/wiki/Completely-Log-Out-From-Facebook) 
 * [Detailed Tutorial for Rails 3 + Mongoid + Omniauth](https://github.com/fortuity/rails3-mongoid-omniauth/wiki/Tutorial) by Daniel Kehoe
 * [Ruby on Rails CommunityGuides: Omniauth pure - Authentication with Facebook, Google, Google Apps, Twitter, Github, AOL, MyOpenID, ...](http://www.communityguides.eu/articles/16) [March 2011] with demo application on [Github](http://github.com/markusproske/omniauth_pure).
 * [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
