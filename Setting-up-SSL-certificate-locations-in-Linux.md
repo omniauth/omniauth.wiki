@@ -16,16 +16,18 @@ Your certificates folder may not be `/etc/ssl/certs`.  Linux users can type in t
 Note that this fix is written specifically for Omniauth 0.2.2.  If you have an earlier version, you will have to update in order to specify your SSL certificates path.
 
 
-### On Heroku
+### Heroku, Fedora, CentOS
 
-Omniauth has been confirmed to work with the following settings on Heroku:
+Users reported having to point to a specific file on these systems (example for Heroku)
 
     Rails.application.config.middleware.use OmniAuth::Builder do
       provider :facebook, 'YOUR_APP_ID', 'YOUR_SECRET_KEY',
                {:scope => 'PERMISSION_1, PERMISSION_2, ETC', :client_options => {:ssl => {:ca_file => '/usr/lib/ssl/certs/ca-certificates.crt'}}}
     end
 
-Ensure that any permissions are in the same hash as `:client_options`.
+Ensure that any Facebook permissions you require are in the same hash as `:client_options`.
+
+On Fedora and CentOS, use `/etc/pki/tls/certs/ca-bundle.crt` instead, or find your system path with `openssl version -a`.
 
 ##Solutions to avoid
 
