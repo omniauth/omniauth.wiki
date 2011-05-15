@@ -1,8 +1,14 @@
 ```ruby
-    require 'rubygems'
-    require 'sinatra'
-    require 'omniauth'
-    require 'openid/store/filesystem'
+    begin
+      require 'sinatra'
+      require 'omniauth'
+      require 'openid/store/filesystem'
+    rescue LoadError
+      require 'rubygems'
+      require 'sinatra'
+      require 'omniauth'
+      require 'openid/store/filesystem'
+    end
     
     use Rack::Session::Cookie
     use OmniAuth::Builder do
