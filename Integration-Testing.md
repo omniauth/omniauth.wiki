@@ -38,3 +38,5 @@ If you set a provider's mock to a symbol instead of a hash, it will fail with th
 ```ruby
 OmniAuth.config.mock_auth[:twitter] = :invalid_credentials
 ```
+
+You will be redirected back to /auth/failure?message=invalid_credentials
