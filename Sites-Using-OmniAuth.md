@@ -32,3 +32,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Wompt](http://wompt.com) Group Web Chat for everyone
 * [OER Glue](http://www.oerglue.com) Remix the web into educational experiences
 * [TwHistory] (http://www.twhistory.org) Historical re-enactments via Twitter
+* [Clinicbook] (http://www.clinicbook.ca) Online booking for health-care appointments
