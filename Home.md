@@ -43,3 +43,5 @@
 * [Using Omniauth with 2-Deep Wildcard Routes](http://stackoverflow.com/questions/5931439/rails-3-routing-constraint-and-regex/5931751#5931751)
 * [Example app using Rails 3 + Mongoid + Omniauth](https://github.com/fortuity/rails3-mongoid-omniauth) by Daniel Kehoe
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
+* Example Omniauth [Provider](https://github.com/joshsoftware/sso-devise-omniauth-provider) and [Client](https://github.com/joshsoftware/sso-devise-omniauth-client) including devise
+
