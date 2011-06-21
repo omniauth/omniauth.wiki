@@ -33,3 +33,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [OER Glue](http://www.oerglue.com) Remix the web into educational experiences
 * [TwHistory] (http://www.twhistory.org) Historical re-enactments via Twitter
 * [Clinicbook] (http://www.clinicbook.ca) Online booking for health-care appointments
+* [QuickerBuy] (http://www.quickerbuy.com/) An FREE integrated trading platform. We simplify selling across multiple online channels to help managing all your stores and offer best deals to international buyers.
