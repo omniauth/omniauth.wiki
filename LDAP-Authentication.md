@@ -1,7 +1,7 @@
 Example:
 
 ```ruby
-    use OmniAuth::Strategies::LDAP, :host => '10.101.10.1', :port => 389, :method => :plain, :base => 'dc=intridea, dc=com', :uid => 'sAMAccountName', :try_sasl => true, :sasl_mechanisms => [ "GSS-SPNEGO" ], :bind_dn => "cn=John Smith,ou=LA Office,dc=intridea,dc=com"
+    use OmniAuth::Strategies::LDAP, :host => '10.101.10.1', :port => 389, :method => :plain, :base => 'dc=intridea, dc=com', :uid => 'sAMAccountName', :try_sasl => true, :sasl_mechanisms => [ "GSS-SPNEGO" ], :bind_dn => "cn=John Smith,ou=LA Office,dc=intridea,dc=com", :password => "JOHN_SMITH_SECRET"
 ```
 		    
 Options:
@@ -14,3 +14,4 @@ Options:
 * `:try_sasl` - Try to use SASL connection to server.
 * `:sasl_mechanisms` - Mechanisms supported are 'DIGEST-MD5' and 'GSS-SPNEGO'
 * `:bind_dn` - Optional DN to use when authenticating. Default use is anonymous
+* `:password` - Password for binding
