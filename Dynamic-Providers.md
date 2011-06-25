@@ -33,8 +33,14 @@ one) with a `setup` action:
 ```ruby
 class SessionsController < ApplicationController
   def setup
+    # for OAuth strategies
     request.env['omniauth.strategy'].consumer_key = current_user.consumer_key
     request.env['omniauth.strategy'].consumer_secret = current_user.consumer_secret
+
+    # the following works for OAuth2 strategies such as GitHub
+    # request.env['omniauth.strategy'].client_id = current_user.consumer_key
+    # request.env['omniauth.strategy'].client_secret = current_user.consumer_secret
+
     render :text => "Setup complete.", :status => 404
   end
 end
