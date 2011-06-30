@@ -11,3 +11,7 @@ On any OmniAuth provider, you can set the `:setup` option to any of these values
 ### Configuring the Setup Path
 
 You can configure the setup path using the `:setup_path` option on your provider. It will also respond to any `:path_prefix` option set on the provider.
+
+### Gotchas
+
+I'm not sure how my team ended up doing this, but we added a `setup_phase` method in our custom strategy.  This is a ***very*** bad idea as it causes the setup_phase endpoint URL to be bypassed completely.  Morale of this story is: Do NOT add `def setup_phase` in your dynamic provider file unless you don't want to invoke the setup_phase endpoint.
