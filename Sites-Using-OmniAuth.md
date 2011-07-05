@@ -24,6 +24,7 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [de Ballet](http://deballet.com) - A social content network for ballet.
 * [Artenlinea](http://artenlinea.com) - A network of portfolios for visual artists, with services for online curatory and a artwork marketplace.
 * [Red Dirt Ruby Conf](http://reddirtrubyconf.com) - A Ruby conference in Oklahoma uses OmniAuth for its registration system.
+* [Chemicalonline.info](http://www.chemicalonline.info) - Wholesale - Buy Chemical Products Online from China Wholesalers at ChemicalOnline.info.
 * [Wombie.com](http://wombie.com) - A hostel booking engine.
 * [freshnews.org](http://www.freshnews.org) - A tech news aggregation site
 * [BlackRiverPoets.com](http://blackriverpoets.com) - A site for collaborative poetry. Poets can compete by contributing stanzas to create poems. Poets can start, join or browse poem wars.
