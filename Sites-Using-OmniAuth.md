@@ -1,5 +1,6 @@
 This is a community-curated lists of sites that are using OmniAuth to handle authentication. Feel free to add your own site to this list if you're using OmniAuth in production.
 
+* [Zivvys](http://zivvys.com) - Follow and Share local news just like you follow people on twitter.
 * [RailsWizard](http://railswizard.org) - A step-by-step template generator for Ruby on Rails applications.
 * [Foosleague](http://foosleague.com/) - A Foosball "league" tracker for offices and bars.
 * [Stipple](http://stippleit.com/) - Simple photo annotation.
