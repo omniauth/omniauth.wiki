@@ -4,6 +4,6 @@ Looking to integrate with a service, but not so sure where to sign up for an acc
 * [Foursquare](https://foursquare.com/oauth/)
 * [GitHub](https://github.com/account/applications)
 * [Gowalla](http://gowalla.com/api/keys)
-* [Twitter](https://developer.twitter.com/apps)
+* [Twitter](https://dev.twitter.com/apps/new)
 * [GoodReads](http://www.goodreads.com/api/keys)
 * [LinkedIn](https://www.linkedin.com/secure/developer)
