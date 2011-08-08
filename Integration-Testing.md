@@ -40,3 +40,26 @@ OmniAuth.config.mock_auth[:twitter] = :invalid_credentials
 ```
 
 You will be redirected back to /auth/failure?message=invalid_credentials
+
+## Setting up the controller
+
+When you trying to test the OmniAuth, you need to set two env variables, see the sample below using RSpec and Twitter OmniAuth:
+
+```ruby
+before do 
+  request.env["devise.mapping"] = Devise.mappings[:user] 
+  request.env["omniauth.auth"] = OmniAuth.config.mock_auth[:twitter] 
+end
+```
+
+This prevents the route error, see the sample below
+
+```ruby
+  Failure/Error: get :twitter
+  AbstractController::ActionNotFound:
+    Could not find devise mapping for path "/users/auth/twitter/callback".
+    Maybe you forgot to wrap your route inside the scope block? For example:
+      devise_scope :user do
+        match "/some/route" => "some_devise_controller"
+      end
+```
