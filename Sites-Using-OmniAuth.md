@@ -37,3 +37,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Clinicbook] (http://www.clinicbook.ca) Online booking for health-care appointments
 * [QuickerBuy] (http://www.quickerbuy.com/) An FREE integrated trading platform. We simplify selling across multiple online channels to help managing all your stores and offer best deals to international buyers.
 * [FreeRADIUS project](http://www.freeradius.org) Integrates omniauth and [gollum](http://github.com/github/gollum) using omniauth and [omnigollum](http://github.com/arr2036/omnigollum) to provide login services for its wiki.
+* [Deploy Tracking](http://deploytracking.com) - Keep track of deployments of all your projects and easily find out who did what, when and where on your projects.
