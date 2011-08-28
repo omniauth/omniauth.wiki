@@ -39,3 +39,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [FreeRADIUS project](http://www.freeradius.org) Integrates omniauth and [gollum](http://github.com/github/gollum) using omniauth and [omnigollum](http://github.com/arr2036/omnigollum) to provide login services for its wiki.
 * [Deploy Tracking](http://deploytracking.com) - Keep track of deployments of all your projects and easily find out who did what, when and where on your projects.
 * [Diffdiff.com](http://www.diffdiff.com) - Social Differentiation platform. 
+* [Bookchem.com](http://www.bookchem.com) - Buy Chemical Products Online from China Wholesalers at bookchem.com.
