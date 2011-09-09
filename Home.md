@@ -28,7 +28,7 @@
 * [[OpenID and Google Apps|OpenID and Google Apps]]
 
 ### Tutorials / Blog Posts
-* [Detailed Tutorial for Rails 3 + Mongoid + Omniauth](https://github.com/fortuity/rails3-mongoid-omniauth/wiki/Tutorial) by Daniel Kehoe
+* [Detailed Tutorial for Rails 3 + Mongoid + Omniauth](https://github.com/railsapps/rails3-mongoid-omniauth) by Daniel Kehoe
 * [Ruby on Rails CommunityGuides: Omniauth pure - Authentication with Facebook, Google, Google Apps, Twitter, Github, AOL, MyOpenID, ...](http://www.communityguides.eu/articles/16) [March 2011] with demo application on [Github](http://github.com/markusproske/omniauth_pure).
 * [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
 * [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - Announcement post, covers some philosophy behind OmniAuth and brief tech intro.
@@ -45,4 +45,3 @@
 * [Example app using Rails 3 + Mongoid + Omniauth](https://github.com/fortuity/rails3-mongoid-omniauth) by Daniel Kehoe
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
 * Example Omniauth [Provider](https://github.com/joshsoftware/sso-devise-omniauth-provider) and [Client](https://github.com/joshsoftware/sso-devise-omniauth-client) including devise
-
