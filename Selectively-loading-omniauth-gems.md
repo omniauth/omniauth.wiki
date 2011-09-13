@@ -6,10 +6,5 @@ In your *Gemfile*, change
   
 To
 
-    gem 'oa-core'
-    gem 'oa-oauth'
-
-And in your *config/initializers/omniauth.rb* (or somewhere else in your environment), replicate the relevant "require" magic that was found in *omniauth/lib/omniauth.rb*:
-
-    require 'omniauth/core'
-    require 'omniauth/oauth'
+    gem 'oa-core', :require => 'omniauth/core'
+    gem 'oa-oauth', :require => 'omniauth/oauth'
