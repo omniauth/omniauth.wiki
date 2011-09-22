@@ -1,5 +1,7 @@
 ![OmniAuth Logo](http://img.skitch.com/20101004-gs9pa4nfui7kmsmfit7cf9akhs.png)
 
+* [[OmniAuth 1.0]] - Learn about the upcoming release and how it differs from 0.3.
+
 ### Resources
 
 * [[Changelog]] - A list of the changes between versions of OmniAuth.
