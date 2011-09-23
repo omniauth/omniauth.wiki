@@ -64,3 +64,7 @@ use OmniAuth::Builder do
   provider :example, :form => SessionsController.action(:new)
 end
 ```
+
+## Authoring Strategies
+
+We are trying to clarify a process to author strategies so that newcomers can do so without as much code reading headaches. Part of this is to vastly improve the YARD documentation of the core OmniAuth classes, and the second half of this is the work-in-progess [[Strategy Contribution Guide]] which will serve as a kind of how-to manual for writing custom OmniAuth strategies.
