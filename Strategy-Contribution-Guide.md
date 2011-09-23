@@ -23,3 +23,30 @@ module OmniAuth
   end
 end
 ```
+
+## The Authentication Lifecycle
+
+OmniAuth strategies can essentially be broken into a number of "phases" that happen sequentially to authenticate a user and garner any necessary information. These steps are:
+
+1. **The Setup Phase:** This optional phase allows developers to configure a strategy dynamically at runtime.
+   You should never assume when creating a strategy that it will be static (i.e. don't use class variables or   
+   other mechanisms that can't be safely changed on a request-to-request basis). Luckily, you don't need to do
+   anything to enable this phase since OmniAuth takes care of it for you.
+2. **The Request Phase:** This can be considered an "information gathering" phase where the end user is asked 
+   to provide information or redirected to an external site to authenticate. You will be implementing this 
+   phase by overriding the `request_phase` method in the strategy (we'll cover that in the next section).
+3. **The Callback Phase:** This phase is used to take the information gathered in the request phase, transform 
+   it into the standardized schema required by OmniAuth, and then present it back to the underlying 
+   application. OmniAuth has some convenience methods to help this phase go as smoothly as possible.
+
+And that's it! Every strategy must have a request and callback phase to function properly, and the setup phase is taken care of automatically, so you really only have two things to worry about when constructing your strategy. Lucky you!
+
+## Defining the Request Phase
+
+### OmniAuth::Form
+
+## Defining the Callback Phase
+
+### Working With The AuthHash
+
+### Fetching External Data
