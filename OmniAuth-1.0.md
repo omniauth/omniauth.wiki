@@ -68,3 +68,7 @@ end
 ## Authoring Strategies
 
 We are trying to clarify a process to author strategies so that newcomers can do so without as much code reading headaches. Part of this is to vastly improve the YARD documentation of the core OmniAuth classes, and the second half of this is the work-in-progess [[Strategy Contribution Guide]] which will serve as a kind of how-to manual for writing custom OmniAuth strategies.
+
+## Adapting Existing Strategies
+
+If you are working on gemifying an existing OmniAuth strategy to get it to work with 1.0, you should check out the [[Adapting Strategies for 1.0]] page.
