@@ -28,18 +28,40 @@ end
 
 OmniAuth strategies can essentially be broken into a number of "phases" that happen sequentially to authenticate a user and garner any necessary information. These steps are:
 
-1. **The Setup Phase:** This optional phase allows developers to configure a strategy dynamically at runtime.
-   You should never assume when creating a strategy that it will be static (i.e. don't use class variables or   
-   other mechanisms that can't be safely changed on a request-to-request basis). Luckily, you don't need to do
-   anything to enable this phase since OmniAuth takes care of it for you.
-2. **The Request Phase:** This can be considered an "information gathering" phase where the end user is asked 
-   to provide information or redirected to an external site to authenticate. You will be implementing this 
-   phase by overriding the `request_phase` method in the strategy (we'll cover that in the next section).
-3. **The Callback Phase:** This phase is used to take the information gathered in the request phase, transform 
-   it into the standardized schema required by OmniAuth, and then present it back to the underlying 
-   application. OmniAuth has some convenience methods to help this phase go as smoothly as possible.
+1. **The Setup Phase:** This optional phase allows developers to configure a strategy dynamically at runtime. You should never assume when creating a strategy that it will be static (i.e. don't use class variables or other mechanisms that can't be safely changed on a request-to-request basis). Luckily, you don't need to do anything to enable this phase since OmniAuth takes care of it for you.
+2. **The Request Phase:** This can be considered an "information gathering" phase where the end user is asked to provide information or redirected to an external site to authenticate. You will be implementing this phase by overriding the `request_phase` method in the strategy (we'll cover that in the next section).
+3. **The Callback Phase:** This phase is used to take the information gathered in the request phase, transform it into the standardized schema required by OmniAuth, and then present it back to the underlying application. OmniAuth has some convenience methods to help this phase go as smoothly as possible.
 
 And that's it! Every strategy must have a request and callback phase to function properly, and the setup phase is taken care of automatically, so you really only have two things to worry about when constructing your strategy. Lucky you!
+
+## Declarative Configuration
+
+As of OmniAuth 1.0 you are strongly encouraged to store any and all configuration for your strategy directly in the Options object provided to you by OmniAuth. This will provide maximum consistency across strategies for end users as well as allowing you to use the simple but powerful built-in tools like declarative configuration. For our Developer strategy, for instance, why don't we make it possible to configure which OmniAuth fields will be asked of the authenticating user, and default it to only requiring an E-Mail and a Name.
+
+```ruby
+module OmniAuth
+  module Strategies
+    class Developer
+      include OmniAuth::Strategy
+
+      option :fields, [:name, :email]
+      option :uid_field, :email
+    end
+  end
+end
+```
+
+What we've just done is declared two **default options** for our strategy. The first says that we want a `:name` and `:email` from the user by default, the second says that we will use `:email` as a fake unique identifier for the purposes of this developer strategy.
+
+Now, if I initialize the strategy, these values will automatically be set. Additionally, however, I get the added benefit of being able to override them at initialization by default. Let's see how that works:
+
+```ruby
+app = lambda{|env| [200, {}, ["Hello World."]]}
+OmniAuth::Strategies::Developer.new(app).options.uid_field                      # => :email
+OmniAuth::Strategies::Developer.new(app, :uid_field => :name).options.uid_field # => :name
+```
+
+Not only are the declared options configurable upon instantiation of the strategy, but they are also inherited by subclasses! This means that creating specific strategies for a generic template such as OAuth will become far simpler in the future.
 
 ## Defining the Request Phase
 
