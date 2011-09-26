@@ -6,8 +6,7 @@ Awesome! It's actually really quite easy to do, but can be a daunting task for p
 
 Our goal will be to walk through the construction of the `Developer` strategy included with OmniAuth as both an example and a handy tool for times when you might want to worry about the real-world strategies "later." The developer strategy is essentially a "fake" strategy, one that simply pipes user input straight back out the other side to create "users" that have no database or external service backing them up. This is obviously something that should **never** be used in a production environment, but serves as a useful kickstart if your authentication has some complexities that you'd rather not deal with at the outset.
 
-<a name='creating-a-strategy'></a>
-## Creating a Strategy
+## <a name='creating-a-strategy'>Creating a Strategy</a>
 
 All OmniAuth strategies are simply Ruby classes that include the `OmniAuth::Strategy` mixin module. This is a heavyweight module that adds quite a bit of functionality to your class, so while it is **possible** to use this on an existing class, the common use case will be including it in a bare class (think of it as being similar to MongoMapper, DataMapper and other include-based ORMs).
 
@@ -25,8 +24,7 @@ module OmniAuth
 end
 ```
 
-<a name='lifecycle'></a>
-## The Authentication Lifecycle
+## <a name='lifecycle'>The Authentication Lifecycle</a>
 
 OmniAuth strategies can essentially be broken into a number of "phases" that happen sequentially to authenticate a user and garner any necessary information. These steps are:
 
@@ -36,8 +34,7 @@ OmniAuth strategies can essentially be broken into a number of "phases" that hap
 
 And that's it! Every strategy must have a request and callback phase to function properly, and the setup phase is taken care of automatically, so you really only have two things to worry about when constructing your strategy. Lucky you!
 
-<a name='declarative-configuration'></a>
-## Declarative Configuration
+## <a name='declarative-configuration'>Declarative Configuration</a>
 
 As of OmniAuth 1.0 you are strongly encouraged to store any and all configuration for your strategy directly in the Options object provided to you by OmniAuth. This will provide maximum consistency across strategies for end users as well as allowing you to use the simple but powerful built-in tools like declarative configuration. For our Developer strategy, for instance, why don't we make it possible to configure which OmniAuth fields will be asked of the authenticating user, and default it to only requiring an E-Mail and a Name.
 
