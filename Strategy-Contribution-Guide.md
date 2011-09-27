@@ -63,11 +63,11 @@ OmniAuth::Strategies::Developer.new(app, :uid_field => :name).options.uid_field 
 
 Not only are the declared options configurable upon instantiation of the strategy, but they are also inherited by subclasses! This means that creating specific strategies for a generic template such as OAuth will become far simpler in the future.
 
-## Defining the Request Phase
+## <a name='request-phase'>Defining the Request Phase</a>
 
 ### OmniAuth::Form
 
-## Defining the Callback Phase
+## <a name='callback-phase'>Defining the Callback Phase</a>
 
 In OmniAuth, you don't necessarily need to define a `callback_phase` method. The goal of the callback phase is simply to set `omniauth.auth` to an AuthHash and then call through to the app. By default, OmniAuth will take care of this for you if you define two methods:
 
