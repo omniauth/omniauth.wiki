@@ -31,14 +31,14 @@ Previously the hash that OmniAuth returned was simply that: a hash with a common
 * Indifferent Access: `env['omniauth.auth'][:uid] == env['omniauth.auth']['uid']`
 * Intelligent "name" assignment: will check first for `:name` key, then concatenate first and last names, then email if nothing else works.
 
-Along with this is a minor change to the schema. Since `uid`, `name`, and `provider` are the only required attributes, those will all be available at the root level. Additionally, the `user_info` hash will now just be `info`. Example:
+Along with this is a minor change to the schema: the `user_info` hash will now just be `info`. Example:
 
 ```ruby
 {
   provider: 'twitter',
   uid: '12345',
-  name: 'Michael Bleigh',
   info: {
+    name: 'Michael Bleigh',
     location: 'Kansas City, MO',
     image: 'http://example.com/imagejpg'
   }
