@@ -65,10 +65,30 @@ use OmniAuth::Builder do
 end
 ```
 
-## Authoring Strategies
+## Changes to Strategies
+
+### Strategy Initialization Yield
+
+Because strategy authors will be encouraged as of 1.0 to be driven 100% by the options hash instead of instance variables, etc, the Strategy initialization method now yields the options hash instead of the strategy object. This means that if you previously did something like this:
+
+```ruby
+MyStrategy.new do |strategy|
+  strategy.options[:my_option] = 'abc'
+end
+```
+
+You will now need to do this instead (method access is provided because Options is now a Mash instead of a bare Hash:
+
+```ruby
+MyStrategy.new do |config|
+  config.my_option = 'abc'
+end
+```
+
+### Authoring Strategies
 
 We are trying to clarify a process to author strategies so that newcomers can do so without as much code reading headaches. Part of this is to vastly improve the YARD documentation of the core OmniAuth classes, and the second half of this is the work-in-progess [[Strategy Contribution Guide]] which will serve as a kind of how-to manual for writing custom OmniAuth strategies.
 
-## Adapting Existing Strategies
+### Adapting Existing Strategies
 
 If you are working on gemifying an existing OmniAuth strategy to get it to work with 1.0, you should check out the [[Adapting Strategies for 1.0]] page.
