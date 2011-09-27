@@ -26,6 +26,10 @@ Other than needing to require the gems separately, OmniAuth will otherwise work 
 
 To serve as a bridge between the old system and the new, an [omniauth-contrib](https://github.com/intridea/omniauth-contrib) gem will be created (and hosted via git only) and will be a holding zone for OmniAuth strategies that have been quickly converted to the 1.0 style without being fully extracted, tested, and made better. Note that OmniAuth Contrib will be a *temporary bridge only* and will eventually go away. It is being created to encourage rapid adoption of 1.0 but is not going to be a permanent home for *any* strategy.
 
+### Legacy Support
+
+Once OmniAuth 1.0.0 is officially released, the 0.3.x version of OmniAuth will be locked down except for bugfixes. No further new strategies or features will be accepted as issues and will be closed out immediately. My hope is that the stronger documentation, simpler API, and general benefits of 1.0 will make the transition of many strategies come sooner than later and obviate the need for a long-term split.
+
 ## Changes to the Auth Hash
 
 Previously the hash that OmniAuth returned was simply that: a hash with a common schema as defined on the [[Auth Hash Schema]] page of the wiki. As of OmniAuth 1.0 we will be providing a slightly more powerful mechanism for the Auth Hash in the form of a custom Hash subclass powered by [Hashie](https://github.com/intridea/hashie). This will allow a few new things including:
