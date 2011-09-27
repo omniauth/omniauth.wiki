@@ -37,3 +37,7 @@ Note that this doesn't do *precisely* the same thing that the previous code did,
 1. Instead of overriding `initialize` and calling out to `super`, we use the `args` method to declare a list of argument keys that will be optionally passed into the strategy. The corresponding keys in the `options` object will then be set accordingly. This gives us the same basic functionality as overriding the constructor but lets us do so in a safer, more predictable fashion.
 2. We declare default options with the `option` class method. This will simply add defaults to the `options` object on each instantiated strategy that will be overridden by anything the user passes in.
 3. As a result of 1 and 2, **everything** that is unique configuration for our strategy is now stored in options instead of in instance variables, etc. This makes it maximally easy for the user to customize the strategy dynamically (for instance, altering consumer keys and secrets at runtime).
+
+### Name is Optioned
+
+As of OmniAuth 1.0 the required `name` argument is no more. Instead a `:name` option can optionally be passed in, and the name defaults to a downcased (not underscored) class name. You can also declare a default name for your strategy with `option :name, 'mystrategyname'`. Since you should have removed any custom constructor, the refactoring necessary there should already be handled.
