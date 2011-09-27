@@ -69,6 +69,27 @@ Not only are the declared options configurable upon instantiation of the strateg
 
 ## Defining the Callback Phase
 
-### Working With The AuthHash
+In OmniAuth, you don't necessarily need to define a `callback_phase` method. The goal of the callback phase is simply to set `omniauth.auth` to an AuthHash and then call through to the app. By default, OmniAuth will take care of this for you if you define two methods:
+
+* **uid:** this is a unique *string* identifier that is globally unique to the provider you're writing
+* **info:** this method should return a hash of information about the user with keys taken from the [[Auth Hash Schema]]
+
+For our simple Developer strategy, this is easy! Since we're posting directly to the callback phase and simply passing through posted information, we can just define methods to construct information based on the passed parameters:
+
+```ruby
+def uid
+  request.params[options.uid_field]
+end
+
+def info
+  hash = {}
+  options.fields.each do |field|
+    hash[field] = request.params[field]
+  end
+  hash
+end
+```
+
+What we've done here is first defined the UID as the field specified in the `:uid_field` option passed on initialization. Next, we create a hash and set each of the fields defined in the `:fields` to a key on the info hash. That's all we have to do!
 
 ### Fetching External Data
