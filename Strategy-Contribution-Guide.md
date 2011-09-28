@@ -93,3 +93,12 @@ end
 What we've done here is first defined the UID as the field specified in the `:uid_field` option passed on initialization. Next, we create a hash and set each of the fields defined in the `:fields` to a key on the info hash. That's all we have to do!
 
 ### Fetching External Data
+
+For the vast majority of providers, you may need to make some kind of API call to an external resource to populate the user info hash. Here are a few things to keep in mind:
+
+1. If you possibly can, write your strategy such that the `uid` method is not dependent upon a second API call. This may not be possible in all circumstances, but will allow users to make more efficient apps by passing a `:skip_info` option to the strategy which will avoid calling the `info` method if a `uid` is already in the system, for example.
+2. As much as possible, try to avoid using external API library gems to fetch user info. While it may be convenient, it simply adds additional dependencies to the strategy when OmniAuth strategies should be focused purely on authentication, not API access.
+3. The "default stack" for external API fetching and response parsing should the following gems. Please don't use other gems unless your strategy has a compelling reason to do so:
+  * [faraday](https://github.com/technoweenie/faraday) for HTTP fetching
+  * [multi_json](https://github.com/intridea/multi_json) for JSON parsing
+  * [multi_xml](https://github.com/sferik/multi_xml) for XML parsing
