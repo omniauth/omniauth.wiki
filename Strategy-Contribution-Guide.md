@@ -69,24 +69,25 @@ Not only are the declared options configurable upon instantiation of the strateg
 
 ## <a name='callback-phase'>Defining the Callback Phase</a>
 
-In OmniAuth, you don't necessarily need to define a `callback_phase` method. The goal of the callback phase is simply to set `omniauth.auth` to an AuthHash and then call through to the app. By default, OmniAuth will take care of this for you if you define two methods:
+In OmniAuth, you don't necessarily need to define a `callback_phase` method. The goal of the callback phase is simply to set `omniauth.auth` to an AuthHash and then call through to the app. By default, OmniAuth will take care of this for you by exposing some DSL methods:
 
 * **uid:** this is a unique *string* identifier that is globally unique to the provider you're writing
 * **info:** this method should return a hash of information about the user with keys taken from the [[Auth Hash Schema]]
+* **credentials:** if your strategy has a by-product of some kind of API credentials, this should return a hash with them included. Default keys to be used are `'token'` and `'secret'` (if that maps to your strategy).
+* **extra:** this is where you can store extra information that might be useful to someone using your strategy but doesn't fit anywhere else. Examples could be the raw user hash from an API call, an access token object for API access, or other things.
 
 For our simple Developer strategy, this is easy! Since we're posting directly to the callback phase and simply passing through posted information, we can just define methods to construct information based on the passed parameters:
 
 ```ruby
-def uid
+uid do
   request.params[options.uid_field]
 end
 
-def info
-  hash = {}
-  options.fields.each do |field|
+info do
+  options.fields.inject({}) do |hash, field|
     hash[field] = request.params[field]
+    hash
   end
-  hash
 end
 ```
 
