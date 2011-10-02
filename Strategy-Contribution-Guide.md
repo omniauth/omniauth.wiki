@@ -65,7 +65,33 @@ Not only are the declared options configurable upon instantiation of the strateg
 
 ## <a name='request-phase'>Defining the Request Phase</a>
 
+The request phase of an OmniAuth strategy will usually either redirect the user to a third-party site (for strategies such as OAuth, OAuth2) or prompt the user for more information (such as LDAP), or sometimes both (such as OpenID). If it's a redirect you need, it's very simple to build. Here's OAuth2's `request_phase`:
+
+```ruby
+def request_phase
+  redirect client.auth_code.authorize_url({:redirect_uri => callback_url}.merge(options.authorize_params))
+end
+```
+
+Just return the `redirect` method called with the URI of your choice and OmniAuth will handle the rest. If you need to prompt the user for additional information, however, you will likely want to use `OmniAuth::Form`.
+
 ### OmniAuth::Form
+
+OmniAuth has a *very simple* form builder built into it so that you can easily prompt the user for information that's needed for your strategy. These forms are really not meant to be shown to end users but rather work as a stopgap for developers until they implement custom forms or other forms of indirection to get to the auth endpoints. So let's build the request phase for our Developer strategy:
+
+```ruby
+def request_phase
+  form = OmniAuth::Form.new(:title => "User Info", :url => callback_path)
+  options.fields.each do |field|
+    form.label_field field.to_s.capitalize.gsub("_", " "), field.to_s
+    form.text_field field.to_s
+  end
+  form.button "Sign In"
+  form.to_response
+end
+```
+
+In this request phase, we've created a new form that will prompt the user with a title of "User Info" that will `POST` through directly to the strategy's callback path. We can do this since we're not actually relying on an external authentication provider for this strategy. The form will prompt the user for each of the fields specified in the strategy configuration.
 
 ## <a name='callback-phase'>Defining the Callback Phase</a>
 
