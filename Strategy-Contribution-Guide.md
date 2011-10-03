@@ -129,3 +129,16 @@ For the vast majority of providers, you may need to make some kind of API call t
   * [faraday](https://github.com/technoweenie/faraday) for HTTP fetching
   * [multi_json](https://github.com/intridea/multi_json) for JSON parsing
   * [multi_xml](https://github.com/sferik/multi_xml) for XML parsing
+
+## <a name='packaging'>Packaging Your Strategy</a>
+
+When you are ready to release your strategy for others to use, the best way to do so is by packaging it as a Ruby gem. One of the easiest ways to build a gem is with the [Bundler Gem Helpers](http://asciicasts.com/episodes/245-new-gem-with-bundler). That's how OmniAuth is packaged and might be a good solution for your strategy, as well. Some things to keep in mind when creating your gem:
+
+* The gem's name should be `omniauth-your-strategy` where `your-strategy` is the same as the file name your strategy inhabits with dashes instead of underscores.
+* You should provide a `lib/omniauth-your-strategy.rb` file that will load your strategy and make it ready to use, including requiring OmniAuth and any other dependencies.
+* It is recommended that you put your strategy in the location `lib/omniauth/strategies/your_strategy.rb`.
+* If your strategy has a filename that can't be turned into a class through simple substitution (for example `oauth` should camelize to `OAuth` not `Oauth`) you will need to add a custom camelization rule to OmniAuth like so: `OmniAuth.config.add_camelization('oauth', 'OAuth')`. This will make your strategy usable in `OmniAuth::Builder` via the `provider :your_strategy` convenience implementation.
+* OmniAuth follows semantic versioning, so you can depend on any release in the major version you're developing off of (for example, `gem.add_dependency 'omniauth', '~> 1.0').
+* As stated above, it is strongly preferred that you use `faraday` for an HTTP client, `multi_json` for JSON parsing/encoding and `multi_xml` for XML parsing/encoding.
+
+Of course a great way to see how strategies are packaged up is to look at existing gems (for example, [omniauth-oauth](https://github.com/intridea/omniauth-oauth) or [omniauth-identity](https://github.com/intridea/omniauth-identity)).
