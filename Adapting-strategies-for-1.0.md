@@ -41,3 +41,35 @@ Note that this doesn't do *precisely* the same thing that the previous code did,
 ### Name is Optioned
 
 As of OmniAuth 1.0 the required `name` argument is no more. Instead a `:name` option can optionally be passed in, and the name defaults to a downcased (not underscored) class name. You can also declare a default name for your strategy with `option :name, 'mystrategyname'`. Since you should have removed any custom constructor, the refactoring necessary there should already be handled.
+
+## Step Two: Convert your `auth_hash` method into DSL methods
+
+If you wrote a strategy, there's probably an `auth_hash` method that merges more info into a superclass strategy or just returns info. In OmniAuth 1.0 this functionality has been broken out into DSL methods: `info`, `uid`, `extra`, and `credentials`. To implement them, just call them with blocks in your class definition:
+
+```ruby
+class OmniAuth::Strategies::MyStrategy < OmniAuth::Strategies::OAuth
+  uid { access_token.params['user_id'] }
+
+  info do
+    {
+      :first_name => raw_info['firstName'],
+      :last_name => raw_info['lastName'],
+      :email => raw_info['email']
+    }
+  end
+
+  extra do
+    {'raw_info' => raw_info}
+  end
+
+  def raw_info
+    access_token.get('/info')
+  end
+end
+```
+
+The above is a best-practice example of implementing the various DSL methods (in this case based on an [omniauth-oauth](https://github.com/intridea/omniauth-oauth) strategy). If possible, `uid` should be determined without making additional calls to an API (this may not always be possible).
+
+## Step Three: Packaging
+
+If you're just doing a quick conversion of a strategy, you can still make it public by putting it in [omniauth-contrib](https://github.com/intridea/omniauth-contrib). All you have to do is submit a pull request including your strategy and it will be rolled into the repository by a maintainer. However, if you're creating a production-ready strategy, you should write robust tests and package it as its own gem. See [Packaging OmniAuth Strategies](https://github.com/intridea/omniauth/wiki/Strategy-Contribution-Guide#wiki-packaging) for more details.
