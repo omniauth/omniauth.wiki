@@ -3,7 +3,7 @@
 ### OmniAuth 1.0
 
 * [[OmniAuth 1.0]] - Learn about the upcoming release and how it differs from 0.3.
-* [[List of Strategies]] - A list of OmniAuth 1.0 strategies that have been released. Community maintained.
+* [[List of Strategies]] - A list of available OmniAuth 1.0 strategies. Community maintained.
 * [[Frequently Asked Questions]] - Common questions about OmniAuth and answers for them.
 
 ### Resources
