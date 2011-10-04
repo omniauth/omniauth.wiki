@@ -1,0 +1,15 @@
+### Can I Use OmniAuth Instead of [Devise, AuthLogic, Clearance, etc.]?
+
+Yes! OmniAuth is built to handle any kind of authentication you might want to do in an application and it can be used in place of other solutions. Note that OmniAuth's philosophy is that of doing as little as possible and staying out of developers' way, so OmniAuth does not provide many of the conveniences of other authentication solutions like automatic model creation, pre-built controllers, etc. The advantage of using OmniAuth as your application's primary solution is that you will completely understand every part of the authentication code that is important to your application.
+
+### Can I Use OmniAuth With [Devise, AuthLogic, Clearance, etc.]?
+
+Probably! OmniAuth is a simple, flexible system and would likely be able to integrate with any but the most inflexible of existing authentication solutions. In fact, OmniAuth is built in to Devise, and they have documentation for using OmniAuth and Devise together.
+
+### Does OmniAuth Have a Strategy for [insert provider here]?
+
+The [[List of Strategies]] page contains a community-curated list of OmniAuth strategies. While not necessarily 100% comprehensive, it's a good place to start. If you don't find it on there, maybe you could implement it yourself! Take a look at the [[Strategy Contribution Guide]] for a quick start on implementing your own provider.
+
+### Does OmniAuth Allow for Username/Password Login?
+
+Yes! Since OmniAuth is just a collection of strategies, it is fully possible to implement a username/password system on top of OmniAuth. [OmniAuth Identity](https://github.com/intridea/omniauth-identity) is one such implementation.
