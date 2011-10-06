@@ -43,3 +43,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [AnsiProject] (http://ansi.loli.tw) - Pixiv-like Chinese ANSI arts collecting site.
 * [Pollmill.com] (http://pollmill.com) - Online survey site supporting embedded videos, pictures & extensive data analysis.
 * [ScienceCard] (http://sciencecard.org) - Profile pages and article-level metrics for scientists.
+* [Arms Dealer] (http://www.armsdealer.net/) - Gun shop & shooting range business directory.
