@@ -1,5 +1,9 @@
 OmniAuth is in the process of shedding its minor versions and heading for 1.0. However, along with this upcoming major release will be a complete re-evaluation of everything OmniAuth does from the ground up. This wiki page is a central hub for an ongoing description of what those changes will be.
 
+## <a name='preview'>Developer Preview</a>
+
+OmniAuth 1.0 is now in developer preview! If you're a strategy developer, please check out the preview version and give feed back. For more, see [[OmniAuth Developer Preview]].
+
 ## <a name='gems'>Separate Gems</a>
 
 The largest change in OmniAuth 1.0 is that OmniAuth will no longer adopt a centralized model for its strategies. Until now, if you had the `omniauth` gem you had access to 50+ strategies that were maintained in the central OmniAuth repository. As the project has grown this has become a maintenance problem and so, with 1.0, we are jettisoning the old model and adopting a new, one-gem-per-provider model.
