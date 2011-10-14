@@ -9,7 +9,7 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td></tr>
 </table>
 
-## Requested Strategies
+## <a name='requested'>Requested Strategies</a>
 
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
