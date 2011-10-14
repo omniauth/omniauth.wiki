@@ -1,3 +1,5 @@
+## General
+
 ### Can I Use OmniAuth Instead of [Devise, AuthLogic, Clearance, etc.]?
 
 Yes! OmniAuth is built to handle any kind of authentication you might want to do in an application and it can be used in place of other solutions. Note that OmniAuth's philosophy is that of doing as little as possible and staying out of developers' way, so OmniAuth does not provide many of the conveniences of other authentication solutions like automatic model creation, pre-built controllers, etc. The advantage of using OmniAuth as your application's primary solution is that you will completely understand every part of the authentication code that is important to your application.
@@ -13,3 +15,18 @@ The [[List of Strategies]] page contains a community-curated list of OmniAuth st
 ### Does OmniAuth Allow for Username/Password Login?
 
 Yes! Since OmniAuth is just a collection of strategies, it is fully possible to implement a username/password system on top of OmniAuth. [OmniAuth Identity](https://github.com/intridea/omniauth-identity) is one such implementation.
+
+## Rails
+
+### My session has been wiped out in my authentication callback! What do I do? <a name='session-wipe'>&nbsp;</a>
+
+You need to disable cross-site forgery protection for your callback action since you may be accepting a `POST` from an external server's website. To do this add this at the top of your controller:
+
+```ruby
+class SessionsController < ApplicationController
+  protect_from_forgery :except => [:callback]
+  def callback; 
+    # your callback here 
+  end
+end
+```
