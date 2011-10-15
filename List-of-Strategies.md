@@ -1,6 +1,7 @@
 This is a list of the strategies that are available for OmniAuth version 1.0 and later. Visit the linked website for additional information about the individual strategies. If you have implemented a strategy and would like to link to it here, feel free!
 
 <table>
+  <tr><th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th><td>Authenticate to Concur using the OAuth API.</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Facebook</a></th><td>Authenticate to Facebook using the OAuth 2 Graph API.</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>GitHub</a></th><td>Authenticate to GitHub using its OAuth 2 API.</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td></tr>
