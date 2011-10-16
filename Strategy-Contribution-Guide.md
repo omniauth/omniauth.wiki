@@ -83,8 +83,7 @@ OmniAuth has a *very simple* form builder built into it so that you can easily p
 def request_phase
   form = OmniAuth::Form.new(:title => "User Info", :url => callback_path)
   options.fields.each do |field|
-    form.label_field field.to_s.capitalize.gsub("_", " "), field.to_s
-    form.text_field field.to_s
+    form.text_field field.to_s.capitalize.gsub("_", " "), field.to_s
   end
   form.button "Sign In"
   form.to_response
