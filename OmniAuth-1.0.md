@@ -1,8 +1,15 @@
 OmniAuth is in the process of shedding its minor versions and heading for 1.0. However, along with this upcoming major release will be a complete re-evaluation of everything OmniAuth does from the ground up. This wiki page is a central hub for an ongoing description of what those changes will be.
 
-## <a name='preview'>Developer Preview</a>
+## <a name='schedule'>Release Schedule</a>
 
-OmniAuth 1.0 is now in developer preview! If you're a strategy developer, please check out the preview version and give feed back. For more, see [[OmniAuth Developer Preview]].
+OmniAuth 1.0 is now in developer preview! If you're a strategy developer, please check out the preview version and give feedback. For more, see [[OmniAuth Developer Preview]]. <a name='preview'>&nbsp;</a>
+
+We are now on a track to move towards the final release of OmniAuth 1.0. The schedule is currently as follows:
+
+* **Developer Preview** on **October 13, 2011**
+* **Beta** on **October 18, 2011**
+* **Release Candidate** on or before **October 27, 2011**
+* **Public Release** on or before **November 3, 2011**
 
 ## <a name='gems'>Separate Gems</a>
 
