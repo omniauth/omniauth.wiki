@@ -1,16 +1,16 @@
-OmniAuth 1.0 is now in developer preview. We'd love to see especially strategy developers try out the new setup to see how it's working and start reporting any bugs you find or any suggestions you have to improve the API before it gets locked down in a beta.
+OmniAuth 1.0 is now in Beta! We'd love to see especially strategy developers try out the new setup to see how it's working and start reporting any bugs you find or any suggestions you have to improve the API before it gets locked down in a beta.
 
 ## To Use 1.0
 
 To use OmniAuth 1.0 you will need to require the proper gems. The gems that the OmniAuth core team has released can be utilized as follows:
 
 ```ruby
-gem 'omniauth',          '1.0.0.pr2'
-gem 'omniauth-oauth',    '1.0.0.pr2'
-gem 'omniauth-oauth2',   '1.0.0.pr2'
-gem 'omniauth-identity', '1.0.0.pr2'
+gem 'omniauth',          '1.0.0.beta1'
+gem 'omniauth-oauth',    '1.0.0.beta1'
+gem 'omniauth-oauth2',   '1.0.0.beta1'
+gem 'omniauth-identity', '1.0.0.beta1'
 
-gem 'omniauth-contrib',  '1.0.0.pr2', :git => 'git://github.com/intridea/omniauth-contrib.git'
+gem 'omniauth-contrib',  '1.0.0.beta1', :git => 'git://github.com/intridea/omniauth-contrib.git'
 ```
 
 OmniAuth Contrib will never be released as an actual gem since it's meant to be a stopgap not a real part of the OmniAuth ecosystem, so you have to use git. For documentation about each individual gem take a look at their GitHub project pages.
