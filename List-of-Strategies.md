@@ -9,6 +9,7 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td><td><a href='/intridea'>intridea</a></td><td><i>Prerelease</i></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth'>OAuth</a></th><td>An abstract strategy that allows developers to quickly implement OAuth strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Prerelease</i></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Prerelease</i></td></tr>
+  <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Broken (HELP!)</i></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/intridea'>intridea</a></td><td><i>Contrib</i></td></tr>
   </tbody>
 </table>
