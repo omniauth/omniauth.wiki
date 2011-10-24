@@ -20,3 +20,5 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
 * [Picplz](http://picplz.com)
+* [RenRen](http://www.renren.com/)
+* [Kaixin001](http://www.kaixin001.com/)
