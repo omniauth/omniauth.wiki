@@ -1,5 +1,8 @@
 Thanks to the GitHub Compare View, the Changelog is moving format to simply link to the relevant changes. Examine the commit messages for an idea of what's changed.
 
+* [Version 0.3.2](https://github.com/intridea/omniauth/compare/v0.3.1...v0.3.2) (October 21, 2011)
+* [Version 0.3.1](https://github.com/intridea/omniauth/compare/v0.3.0...v0.3.1) (October 21, 2011)
+* [Version 0.3.0](https://github.com/intridea/omniauth/compare/v0.2.6...v0.3.0) (September 22, 2011)
 * [Version 0.2.6](https://github.com/intridea/omniauth/compare/v0.2.5...v0.2.6) (May 20, 2011)
 * [Version 0.2.5](https://github.com/intridea/omniauth/compare/v0.2.4...v0.2.5) (April 28, 2011)
 * [Version 0.2.4](https://github.com/intridea/omniauth/compare/v0.2.3...v0.2.4) (April 22, 2011)
