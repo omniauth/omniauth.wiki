@@ -23,3 +23,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [LinkedIn](http://www.linkedin.com/)
+* [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
