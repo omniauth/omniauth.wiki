@@ -12,6 +12,7 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Prerelease</i></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Prerelease</i></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/intridea'>intridea</a></td><td><i>Contrib</i></td></tr>
+  <tr><th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th><td>Authenticate to LinkedIn using its OAuth 1.0a API.</td><td><a href='/skorks'>skorks</a></td><td><i>Unreleased</i></td></tr>
   </tbody>
 </table>
 
@@ -22,5 +23,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Picplz](http://picplz.com)
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
-* [LinkedIn](http://www.linkedin.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
