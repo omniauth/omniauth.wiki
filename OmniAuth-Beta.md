@@ -9,6 +9,8 @@ gem 'omniauth',          '1.0.0.beta1'
 gem 'omniauth-oauth',    '1.0.0.beta1'
 gem 'omniauth-oauth2',   '1.0.0.beta1'
 gem 'omniauth-identity', '1.0.0.beta1'
+gem 'omniauth-openid',   '1.0.0.beta1'
+gem 'omniauth-ldap',     '1.0.0.beta1'
 
 gem 'omniauth-contrib',  '1.0.0.beta1', :git => 'git://github.com/intridea/omniauth-contrib.git'
 ```
