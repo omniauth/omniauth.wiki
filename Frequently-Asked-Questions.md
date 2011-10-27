@@ -16,9 +16,9 @@ The [[List of Strategies]] page contains a community-curated list of OmniAuth st
 
 Yes! Since OmniAuth is just a collection of strategies, it is fully possible to implement a username/password system on top of OmniAuth. [OmniAuth Identity](https://github.com/intridea/omniauth-identity) is one such implementation.
 
-## Rails
+## Troubleshooting
 
-### My session has been wiped out in my authentication callback! What do I do? <a name='session-wipe'>&nbsp;</a>
+### My Rails session has been wiped out in my authentication callback! What do I do? <a name='session-wipe'>&nbsp;</a>
 
 You need to disable cross-site forgery protection for your callback action since you may be accepting a `POST` from an external server's website. To do this add this at the top of your controller:
 
@@ -29,4 +29,13 @@ class SessionsController < ApplicationController
     # your callback here 
   end
 end
+```
+
+### I'm getting an `OpenSSL::SSL::SSLError` when I try to authenticate. What do I do?
+
+You may need to specify a path to an SSL certificate authority. Check the documentation for the strategy that you're using. A common example for an OAuth2 strategy would be something like this:
+
+```ruby
+Rails.application.config.middleware.use OmniAuth::Strategies::Facebook, 'APP_ID', 'APP_SECRET', 
+  {:client_options => {:ssl => {:ca_path => "/etc/ssl/certs"}}}
 ```
