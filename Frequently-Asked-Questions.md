@@ -39,3 +39,5 @@ You may need to specify a path to an SSL certificate authority. Check the docume
 Rails.application.config.middleware.use OmniAuth::Strategies::Facebook, 'APP_ID', 'APP_SECRET', 
   {:client_options => {:ssl => {:ca_path => "/etc/ssl/certs"}}}
 ```
+
+You can see some extensive discussion about these errors in issues [#404](https://github.com/intridea/omniauth/issues/404) and [#479](https://github.com/intridea/omniauth/issues/479).
