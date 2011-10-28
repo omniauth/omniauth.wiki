@@ -1,4 +1,4 @@
-OmniAuth 1.0 is now in Beta! We'd love to see especially strategy developers try out the new setup to see how it's working and start reporting any bugs you find or any suggestions you have to improve the API before it gets locked down in a beta.
+OmniAuth 1.0 is now in **Release Candidate**! We'd love to see especially strategy developers try out the new setup to see how it's working and start reporting any bugs you find or any suggestions you have to improve the API before it gets locked down in a beta.
 
 ## To Use 1.0
 
