@@ -1,0 +1,8 @@
+* [[Auth Hash Schema]] - Learn what the contents of the auth hash returned by OmniAuth will include.
+* [[Using Multiple Providers]] - The easiest way to use multiple providers from a single application.
+* [[Contributing to OmniAuth]] - Some instructions for setting up an environment to contribute to OmniAuth.
+* [[Integration Testing]] - OmniAuth has some facilities for easing integration testing. Learn about them here!
+* [[Setup Phase]] - Information on the per-request setup phase.
+* [[Dynamic Providers]] - How to modify the credentials of a provider at runtime.
+* [[Saving User Location]] - Redirect users back to where they came upon login.
+* [[Selectively loading Omniauth gems]] - e.g. if you're only using OAuth and don't want LDAP dependencies et al
