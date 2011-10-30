@@ -1,23 +1,38 @@
 ![OmniAuth Logo](http://www.omniauth.org/images/logo_whitebg.png)
 
-### OmniAuth 1.0
+**[[OmniAuth 1.0]] - Learn about the upcoming release and how it differs from 0.3.**
 
-* [[OmniAuth 1.0]] - Learn about the upcoming release and how it differs from 0.3.
-* [[List of Strategies]] - A list of available OmniAuth 1.0 strategies. Community maintained.
-* [[Frequently Asked Questions]] - Common questions about OmniAuth and answers for them.
+OmniAuth is a Ruby authentication framework aimed to abstract away the difficulties of working with various types of authentication providers. It is meant to be hooked up to just about any system, from social networks to enterprise systems to simple username and password authentication.
 
-### Resources
+## Getting Started
 
-* [[Changelog]] - A list of the changes between versions of OmniAuth.
-* [[Philosophy]] - An explanation of the philosophy behind OmniAuth.
-* [[Roadmap]] - A plan for upcoming features for OmniAuth. 
-* [Mailing List](http://groups.google.com/group/omniauth) - Google Group for questions and discussion of OmniAuth.
-* [API Documentation](http://intridea.github.com/omniauth) - YARD-generated documentation for the OmniAuth code.
-* [[FAQ]] - Check if someone resolved your problem already.
-* [[Sites Using OmniAuth]] - A community-curated list of sites that are using OmniAuth for authentication.
+To use OmniAuth in a project with a Gemfile, just add each of the strategies you want to use individually:
 
-### Provider-Specific Docs
+```ruby
+gem 'omniauth-github'
+gem 'omniauth-identity'
+```
 
-* [[Developer Credentials List]] - Need to find out where to sign up for that consumer key and secret? Check here.
-* [[LDAP|LDAP Authentication]]
-* [[OpenID and Google Apps|OpenID and Google Apps]]
+Now you can use the `OmniAuth::Builder` Rack middleware to build up your list of OmniAuth strategies for use in your application:
+
+```ruby
+use OmniAuth::Builder do
+  provider :github, ENV['GITHUB_KEY'], ENV['GITHUB_SECRET']
+  provider :openid, :store => OpenID::Store::Filesystem.new('/tmp')
+end
+```
+
+By default, OmniAuth will return auth information to the path `/auth/:provider/callback` inside the Rack environment. In Sinatra, for example, a callback might look something like this:
+
+```ruby
+# Support both GET and POST for callbacks
+%w(get post).each do |method|
+  send(method, "/auth/:provider/callback") do
+    env['omniauth.auth'] # => OmniAuth::AuthHash
+  end
+end
+```
+
+## In-Depth Documentation
+
+This wiki is the home for all official project documentation. Use the sidebar on the right to navigate to various documentation topics for more specific information.
