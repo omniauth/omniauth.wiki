@@ -1,4 +1,4 @@
-![OmniAuth Logo](http://img.skitch.com/20101004-gs9pa4nfui7kmsmfit7cf9akhs.png)
+![OmniAuth Logo](http://www.omniauth.org/images/logo_whitebg.png)
 
 ### OmniAuth 1.0
 
