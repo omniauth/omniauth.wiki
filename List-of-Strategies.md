@@ -1,5 +1,9 @@
 This is a list of the strategies that are available for OmniAuth version 1.0 and later. Visit the linked website for additional information about the individual strategies. If you have implemented a strategy and would like to link to it here, feel free!
 
+## Provider Strategies
+
+These providers are meant to be used directly by developers to authenticate to various services. *Official* designates that the strategy is maintained by developers of the service itself.
+
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
@@ -9,11 +13,21 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th><td>Authenticate to LinkedIn using its OAuth 1.0a API.</td><td><a href='/skorks'>skorks</a></td><td><i>Unreleased</i></td><td></td></tr>
-  <tr><th><a href='https://github.com/intridea/omniauth-oauth'>OAuth</a></th><td>An abstract strategy that allows developers to quickly implement OAuth strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
-  <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/intridea'>intridea</a></td><td><i>Contrib</i></td><td>No</td></tr>
+  </tbody>
+</table>
+
+## Developer Strategies
+
+These strategies are meant to be used by people building their own strategies to easily leverage open standards or other common authentication systems.
+
+<table>
+  <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
+  <tbody>
+  <tr><th><a href='https://github.com/intridea/omniauth-oauth'>OAuth</a></th><td>An abstract strategy that allows developers to quickly implement OAuth strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   </tbody>
 </table>
 
