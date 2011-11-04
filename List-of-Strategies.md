@@ -9,6 +9,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tbody>
   <tr><th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th><td>Authenticate to Concur using the OAuth API.</td><td><a href='/dkastner'>dkastner</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mkdynamic/omniauth-facebook'>Facebook</a></th><td>Authenticate to Facebook using the OAuth 2 Graph API.</td><td><a href='/mkdynamic'>mkdynamic</a></td><td><i>Release Candidate</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/geoloqi/omniauth-geoloqi'>Geoloqi</a></th><td>Authenticate to <a href="http://geoloqi.com">Geoloqi</a> using its OAuth 2 API.</td><td><a href='/kyledrake'>kyledrake</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-github'>GitHub</a></th><td>Authenticate to GitHub using its OAuth 2 API.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/zquestz/omniauth-google-oauth2'>Google</a></th><td>Authenticate to Google using its OAuth 2 API.</td><td><a href='http://github.com/zquestz'>Josh Ellithorpe</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
@@ -17,7 +18,6 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/intridea'>intridea</a></td><td><i>Contrib</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/geoloqi/omniauth-geoloqi'>Geoloqi</a></th><td>Authenticate to <a href="http://geoloqi.com">Geoloqi</a> using its OAuth 2 API.</td><td><a href='/kyledrake'>kyledrake</a></td><td><i>Released</i></td><td>Yes</td></tr>
   </tbody>
 </table>
 
