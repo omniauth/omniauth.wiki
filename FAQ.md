@@ -12,7 +12,7 @@ http://127.0.0.1:3000/auth/twitter/callback
 
 OpenId callbacks are sent using POST request, so remember to disable forgery protection for given action, otherwise session will be clobbered by rails.
 
-## Problems wit CA certificates during OpenID request (google, yahoo)
+## Problems with CA certificates during OpenID request (google, yahoo)
 
 If you see warning like this one:
 `WARNING: making https request to https://www.google.com/accounts/o8/id?id=someid without verifying server certificate; no CA path was specified`
