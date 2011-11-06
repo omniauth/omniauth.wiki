@@ -17,7 +17,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th><td>Authenticate to LinkedIn using its OAuth 1.0a API.</td><td><a href='/skorks'>skorks</a></td><td><i>Unreleased</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
-  <tr><th><a href='https://github.com/intridea/omniauth-contrib'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/intridea'>intridea</a></td><td><i>Contrib</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/arunagw/omniauth-twitter'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th><td>Authenticate a Yubikey OTP using the Yubico (or custom) API.</td><td><a href='/steveh'>steveh</a></td><td><i>Released</i></td><td>No</td></tr>
   </tbody>
