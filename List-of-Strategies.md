@@ -9,6 +9,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tbody>
   <tr><th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th><td>Authenticate to Concur using the OAuth API.</td><td><a href='/dkastner'>dkastner</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mkdynamic/omniauth-facebook'>Facebook</a></th><td>Authenticate to Facebook using the OAuth 2 Graph API.</td><td><a href='/mkdynamic'>mkdynamic</a></td><td><i>Release Candidate</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/arunagw/omniauth-foursquare'>Foursquare</a></th><td>Authenticate to Foursquare using the OAuth 2 Graph API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/geoloqi/omniauth-geoloqi'>Geoloqi</a></th><td>Authenticate to <a href="http://geoloqi.com">Geoloqi</a> using its OAuth 2 API.</td><td><a href='/kyledrake'>kyledrake</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-github'>GitHub</a></th><td>Authenticate to GitHub using its OAuth 2 API.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/zquestz/omniauth-google-oauth2'>Google</a></th><td>Authenticate to Google using its OAuth 2 API.</td><td><a href='http://github.com/zquestz'>Josh Ellithorpe</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -43,5 +44,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [Foursquare](https://developer.foursquare.com/docs/oauth.html)
 * [Shopify](http://api.shopify.com/authentication.html)
