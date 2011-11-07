@@ -45,3 +45,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Shopify](http://api.shopify.com/authentication.html)
+* [Mail.ru](http://api.mail.ru/)
