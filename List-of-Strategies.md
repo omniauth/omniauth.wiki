@@ -49,3 +49,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Shopify](http://api.shopify.com/authentication.html)
 * [Mail.ru](http://api.mail.ru/)
 * CAS
+* [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
