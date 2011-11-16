@@ -1,5 +1,7 @@
 When utilizing the OpenID and Google Apps strategies with OmniAuth, there are a few extra things to keep in mind.
 
+_NOTE: This information seems to only apply to pre 1.0 versions._
+
 ## OpenID Store
 
 You will need to provide some kind of storage solution for the data transferred during the OpenID authentication process. For many hosting providers you could use a simple filesystem store like so:
