@@ -18,6 +18,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th><td>Authenticate to LinkedIn using its OAuth 1.0a API.</td><td><a href='/skorks'>skorks</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/gumayunov/omniauth-mailru'>Mail.ru</a></th><td>Authenticate to Mail.ru using its OAuth 2.0 API.</td><td><a href='/gumayunov'>gumayunov</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/soundcloud/omniauth-soundcloud'>SoundCloud</a></th><td>Authenticate to SoundCloud's API.</td><td><a href='/soundcloud'>soundcloud</a></td><td><i>Released</i></td><td>Yes</td></tr>
@@ -52,6 +53,5 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Shopify](http://api.shopify.com/authentication.html)
-* [Mail.ru](http://api.mail.ru/)
 * CAS
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
