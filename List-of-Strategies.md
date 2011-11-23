@@ -7,6 +7,7 @@ These providers are meant to be used directly by developers to authenticate to v
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
+  <tr><th><a href='https://github.com/robdimarco/omniauth_crowd'>Crowd</a></th><td>Authenticate to an Atlassian Crowd Server using the Crowd REST API.</td><td><a href='/robdimarco'>robdimarco</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th><td>Authenticate to Concur using the OAuth API.</td><td><a href='/dkastner'>dkastner</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mkdynamic/omniauth-facebook'>Facebook</a></th><td>Authenticate to Facebook using the OAuth 2 Graph API.</td><td><a href='/mkdynamic'>mkdynamic</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-foursquare'>Foursquare</a></th><td>Authenticate to Foursquare using the OAuth 2 Graph API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
