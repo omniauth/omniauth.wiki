@@ -1,52 +1,17 @@
 # Dynamic Providers
 
-In some cases you may run across the need to dynamically modify aspects
-of a provider's strategy, such as the consumer key and secret or other
-information. This will occur primarily in applications that allow users
-to specify their own application's credentials. OmniAuth provides simple
-facilities to accomplish just that.
-
-Whenever a call is made to an OmniAuth endpoint (by default
-this would be a path such as `/auth/twitter` or `/auth/twitter/callback`), 
-OmniAuth will call through to a special setup phase if the `:setup` option
-is set. You can learn more about the [[Setup Phase]] elsewhere.
-
-Let's say we have a Rails application and want to dynamically change the
-credentials for a Twitter provider based on the current user. First we
-would add the setup option to our provider:
+If you wish to dynamically set up a provider, the proper way as of 1.0 is to use the setup phase. The setup phase is a Rack endpoint that is called but not rendered to the user before both the request and callback phases of the OmniAuth lifecycle. For instance, if I wanted to dynamically set the `:foo` option on the strategy based on the session, I could do something like this:
 
 ```ruby
-Rails.application.config.middleware.use OmniAuth::Builder do
-  provider :twitter, nil, nil, :setup => true
+use OmniAuth::Builder do
+  provider :example, :setup => lambda{|env| env['omniauth.strategy'].options[:foo] = env['rack.session']['foo'] }
 end
 ```
 
-Next we add a route to our application to perform the setup:
+If you are looking to simply replace the default OmniAuth forms with something more friendly to your particular application, you will be able to simply pass a `:form` option with a Rack endpoint that will render in place of the OmniAuth default form. For example, in a Rails application you might do something like this:
 
 ```ruby
-match '/auth/twitter/setup', :to => 'sessions#setup'
-```
-
-Next we would need a `SessionsController` (if you don't already have
-one) with a `setup` action:
-
-```ruby
-class SessionsController < ApplicationController
-  def setup
-    # for OAuth strategies
-    request.env['omniauth.strategy'].consumer_key = current_user.consumer_key
-    request.env['omniauth.strategy'].consumer_secret = current_user.consumer_secret
-
-    # the following works for OAuth2 strategies such as GitHub
-    # request.env['omniauth.strategy'].client_id = current_user.consumer_key
-    # request.env['omniauth.strategy'].client_secret = current_user.consumer_secret
-
-    render :text => "Setup complete.", :status => 404
-  end
+use OmniAuth::Builder do
+  provider :example, :form => SessionsController.action(:new)
 end
 ```
-
-So what we do here is modify the strategy's consumer key and secret from
-the hash key in the environment, then we render a response with a `404`
-status to let OmniAuth know that it should continue on with the
-authentication flow.
