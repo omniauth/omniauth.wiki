@@ -44,7 +44,7 @@ You will be redirected back to /auth/failure?message=invalid_credentials
 
 ## Setting up the controller
 
-When you trying to test the OmniAuth, you need to set two env variables, see the sample below using RSpec and Twitter OmniAuth:
+When you try to test the OmniAuth, you need to set two env variables, see the sample below using RSpec and Twitter OmniAuth:
 
 ```ruby
 before do 
