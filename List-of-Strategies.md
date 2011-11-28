@@ -29,6 +29,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th><td>Authenticate a Yubikey OTP using the Yubico (or custom) API.</td><td><a href='/steveh'>steveh</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/kirs/omniauth-yandex'>Yandex</a></th><td>Authenticate a Yandex using its OAuth 2 API.</td><td><a href='/kirs'>kirs</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/ropiku/omniauth-instagram'>Instagram</a></th><td>Authenticate to Instagram using its OAuth 2 API.</td><td><a href='/ropiku'>ropiku</a></td><td><i>Released</i></td><td>No</td></tr>
   </tbody>
 </table>
 
@@ -57,4 +58,3 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Shopify](http://api.shopify.com/authentication.html)
 * CAS
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
-* [Instagram](http://instagram.com/developer/auth/)
