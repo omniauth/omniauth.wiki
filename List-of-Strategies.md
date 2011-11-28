@@ -57,4 +57,5 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Shopify](http://api.shopify.com/authentication.html)
 * CAS
+* [Shibboleth](http://shibboleth.internet2.edu/) (relateed: [omniauth_shibboleth](https://github.com/toyokazu/omniauth_shibboleth/wiki), [rack-shibolleth](https://github.com/alexcrichton/rack-shibboleth), 
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
