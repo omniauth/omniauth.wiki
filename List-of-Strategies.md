@@ -26,11 +26,13 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/soundcloud/omniauth-soundcloud'>SoundCloud</a></th><td>Authenticate to SoundCloud's API.</td><td><a href='/soundcloud'>soundcloud</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href="https://github.com/tallgreentree/omniauth-37signals">37signals</a></th><td>A strategy for authenticating to 37signals using its OAuth 2 API.</td><td><a href="/tallgreentree">tallgreentree</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/jamiew/omniauth-tumblr'>Tumblr</a></th><td>Authenticate to the <a href='http://tumblr.com/docs/en/api/v2'>Tumblr</a> OAuth API (v2)</td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-twitter'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/lomography/omniauth-vimeo'>Vimeo</a></th><td>Authenticate to the Vimeo OAuth API.</td><td><a href='/lomography'>lomography</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th><td>Authenticate a Yubikey OTP using the Yubico (or custom) API.</td><td><a href='/steveh'>steveh</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/kirs/omniauth-yandex'>Yandex</a></th><td>Authenticate a Yandex using its OAuth 2 API.</td><td><a href='/kirs'>kirs</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/jamiew/omniauth-youtube'>YouTube</a></th><td>Authenticate to the <a href='http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html'>YouTube</a> OAuth1 API.</td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
   </tbody>
 </table>
 
