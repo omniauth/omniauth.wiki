@@ -34,6 +34,8 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/arunagw/omniauth-twitter'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/lomography/omniauth-vimeo'>Vimeo</a></th><td>Authenticate to the Vimeo OAuth API.</td><td><a href='/lomography'>lomography</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/roccoblues/omniauth-xing'>XING</a></th><td>Authenticate to the XING OAuth1 API.</td><td><a href='https://github.com/roccoblues'>roccoblues</a></td><td><i>Unreleased</i></td><td>No</td></tr>
+
   <tr><th><a href='https://github.com/le0pard/omniauth-yammer'>Yammer</a></th><td>Authenticate to the <a href='https://developer.yammer.com/api/oauth2.html'>Yammer</a> OAuth2 API.</td><td><a href='https://github.com/le0pard'>le0pard</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th><td>Authenticate a Yubikey OTP using the Yubico (or custom) API.</td><td><a href='/steveh'>steveh</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/kirs/omniauth-yandex'>Yandex</a></th><td>Authenticate a Yandex using its OAuth 2 API.</td><td><a href='/kirs'>kirs</a></td><td><i>Released</i></td><td>No</td></tr>
