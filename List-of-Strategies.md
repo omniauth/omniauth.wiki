@@ -66,6 +66,7 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Picplz](http://picplz.com)
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
+* [weibo] (http://weibo.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Shopify](http://api.shopify.com/authentication.html)
 * [CAS](http://www.jasig.org/cas) (related: [rubycas-client](http://rubycas-client.rubyforge.org/))
