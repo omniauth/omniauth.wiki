@@ -16,8 +16,8 @@ The `mock_auth` configuration allows you to set per-provider (or default) authen
 
 ```ruby
     OmniAuth.config.mock_auth[:twitter] = {
-      'provider' => 'twitter',
-      'uid' => '123545'
+      :provider => 'twitter',
+      :uid => '123545'
       # etc.
     }
 ```
