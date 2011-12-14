@@ -73,3 +73,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [CAS](http://www.jasig.org/cas) (related: [rubycas-client](http://rubycas-client.rubyforge.org/))
 * [Shibboleth](http://shibboleth.internet2.edu/) (related: [omniauth_shibboleth](https://github.com/toyokazu/omniauth_shibboleth/wiki), [rack-shibolleth](https://github.com/alexcrichton/rack-shibboleth), 
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
+* [Last.fm] (http://last.fm)
