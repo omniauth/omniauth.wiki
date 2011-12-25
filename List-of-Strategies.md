@@ -47,6 +47,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/evrone/omniauth-yandex'>Yandex</a></th><td>Authenticate a Yandex using its OAuth 2 API.</td><td><a href='/kirs'>kirs</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jamiew/omniauth-youtube'>YouTube</a></th><td>Authenticate to the <a href='http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html'>YouTube</a> OAuth1 API.</td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/lucasallan/omniauth-podio'>Podio</a></th><td>Authenticate a Podio using its OAuth 2 API.</td><td><a href='/lucasallan'>lucasallan</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/jihao/omniauth-weibo'>Weibo</a></th><td>Authenticate a Sina Weibo App using its OAuth 2 API.</td><td><a href='/jihao'>jihao</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   </tbody>
 </table>
 
