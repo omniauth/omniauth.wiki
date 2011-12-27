@@ -14,7 +14,7 @@ gem 'omniauth-openid', :git => 'git://github.com/intridea/omniauth-openid.git'
 Now you can use the `OmniAuth::Builder` Rack middleware to build up your list of OmniAuth strategies for use in your application:
 
 ```ruby
-use OmniAuth::Builder do
+Rails.application.config.middleware.use OmniAuth::Builder do
   provider :github, ENV['GITHUB_KEY'], ENV['GITHUB_SECRET']
   provider :openid, :store => OpenID::Store::Filesystem.new('/tmp')
 end
