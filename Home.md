@@ -20,6 +20,14 @@ use OmniAuth::Builder do
 end
 ```
 
+When using OmniAuth in a Rails application you can add it to your middleware:
+```ruby
+Rails.application.config.middleware.use OmniAuth::Builder do
+  provider :github, ENV['GITHUB_KEY'], ENV['GITHUB_SECRET']
+  provider :openid, :store => OpenID::Store::Filesystem.new('/tmp')
+end
+```
+
 By default, OmniAuth will return auth information to the path `/auth/:provider/callback` inside the Rack environment. In Sinatra, for example, a callback might look something like this:
 
 ```ruby
