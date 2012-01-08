@@ -9,6 +9,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tbody>
   <tr><th><a href='https://github.com/intridea/omniauth-browserid'>BrowserID</a></th><td>Authenticate using Mozilla's BrowserID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th><td>Authenticate to Concur using the OAuth API.</td><td><a href='/dkastner'>dkastner</a></td><td><i>Unreleased</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/calebclark/omniauth-constantcontact'>ConstantContact</a></th><td>Authenticate to ConstantContact using the OAuth API.</td><td><a href='/calebclark'>calebclark</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/robdimarco/omniauth_crowd'>Crowd</a></th><td>Authenticate to an Atlassian Crowd Server using the Crowd REST API.</td><td><a href='/robdimarco'>robdimarco</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jeffersongirao/omniauth-dwolla'>Dwolla</a></th><td>Authenticate to <a href='https://www.dwolla.com/developers'>Dwolla</a> using its OAuth 2 API.</td><td><a href='/jeffersongirao'>jeffersongirao</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/spagalloco/omniauth-dropbox'>Dropbox</a></th><td>Authenticate to the <a href='https://www.dropbox.com/developers'>Dropbox</a> REST API (v1).</td><td><a href='/spagalloco'>spagalloco</a></td><td><i>Released</i></td><td>No</td></tr>
