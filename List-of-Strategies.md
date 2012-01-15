@@ -76,7 +76,6 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
 * [Getglue](http://getglue.com)
-* [Picplz](http://picplz.com)
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
