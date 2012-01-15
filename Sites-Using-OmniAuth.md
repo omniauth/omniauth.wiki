@@ -46,3 +46,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Arms Dealer] (http://www.armsdealer.net/) - Gun shop & shooting range business directory.
 * [CMP.LY] (http://cmp.ly) - Social media compliance made simple.
 * [Shopseen] (http://shopseen.com) - Discover the best deals picked by people who share your tastes.
+* [Vimpusher] (http://www.vimpusher.com/) - Social vim plugin service.
