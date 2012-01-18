@@ -30,7 +30,6 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/spagalloco/omniauth-netflix'>Netflix</a></th><td>Authenticate to Netflix using its OAuth 1.0a API.</td><td><a href='/spagalloco'>spagalloco</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/incubus/omniauth-odnoklassniki'>Odnoklassniki</a></th><td>Authenticate to Odnoklassniki using its OAuth 2.0 API.</td><td><a href='/incubus'>incubus</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/RodrigoAyala/omniauth-ohloh'>Ohloh</a></th><td>Strategy for auth to Ohloh using it's OAuth 1.0a API.</td><td><a href='/RodrigoAyala'>RodrigoAyala</a></td><td><i>Released</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/sozialhelden/omniauth-osm'>OpenStreetMap</a></th><td>A strategy for authenticating to OpenStreetMap.</td><td><a href='/sozialhelden'>sozialhelden</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-picplz'>Picplz</a></th><td>Strategy for auth to Picplz</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -64,6 +63,7 @@ These strategies are meant to be used by people building their own strategies to
   <tbody>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth'>OAuth</a></th><td>An abstract strategy that allows developers to quickly implement OAuth strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   </tbody>
 </table>
