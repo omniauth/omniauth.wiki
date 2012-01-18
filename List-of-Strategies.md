@@ -23,7 +23,6 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/zquestz/omniauth-google-oauth2'>Google OAuth2</a></th><td>Authenticate to Google using its OAuth 2 API.</td><td><a href='http://github.com/zquestz'>Josh Ellithorpe</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
 <tr><th><a href='https://github.com/ropiku/omniauth-instagram'>Instagram</a></th><td>Authenticate to Instagram using its OAuth 2 API.</td><td><a href='/ropiku'>ropiku</a></td><td><i>Released</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th><td>Authenticate to LinkedIn using its OAuth 1.0a API.</td><td><a href='/skorks'>skorks</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nono/omniauth-linuxfr.org'>LinuxFr.org</a></th><td>Authenticate to LinuxFr.org using its OAuth 2.0 API.</td><td><a href='/nono'>nono</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/gumayunov/omniauth-mailru'>Mail.ru</a></th><td>Authenticate to Mail.ru using its OAuth 2.0 API.</td><td><a href='/gumayunov'>gumayunov</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -65,6 +64,7 @@ These strategies are meant to be used by people building their own strategies to
   <tbody>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth'>OAuth</a></th><td>An abstract strategy that allows developers to quickly implement OAuth strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   </tbody>
 </table>
 
