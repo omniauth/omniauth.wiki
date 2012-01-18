@@ -39,6 +39,15 @@ By default, OmniAuth will return auth information to the path `/auth/:provider/c
 end
 ```
 
+Also of note, by default, if user authentication fails on the provider side, OmniAuth will catch the response and then redirect the request to the path `/auth/failure`, passing a corresponding error message in a parameter named `message`.  You may want to add an action to catch these cases.  Continuing with the previous Sinatra example, you could add an action like this:
+
+```ruby
+get '/auth/failure' do
+  flash[:notice] = params[:message] # if using sinatra-flash or rack-flash
+  redirect '/'
+end
+```
+
 ## In-Depth Documentation
 
 This wiki is the home for all official project documentation. Use the sidebar on the right to navigate to various documentation topics for more specific information.
