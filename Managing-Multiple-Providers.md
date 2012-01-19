@@ -111,16 +111,16 @@ def create
       # this user. So let's display an error message.
       redirect_to root_url, notice: "Already linked that account!"
     else
-      # The identity is not associated with the current_user so lets associate 
-      # the identity
+      # The identity is not associated with the current_user so lets 
+      # associate the identity
       @identity.user = current_user
       @identity.save()
       redirect_to root_url, notice: "Successfully linked that account!"
     end
   else
     if @identity.user.present?
-      # The identity we found had a user associated with it so let's just log 
-      # them in here
+      # The identity we found had a user associated with it so let's 
+      # just log them in here
       self.current_user = @identity.user
       redirect_to root_url, notice: "Signed in!"
     else
