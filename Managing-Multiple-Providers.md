@@ -6,71 +6,73 @@ Typically authentication systems have a User model which handles most of the aut
 
 So to start you will want to create both User and Identity models. We will also add some convenience methods for creating identities and users when the OmniAuth callback is invoked:
 
-    # app/models/user.rb
-    class User < ActiveRecord::Base
-      has_many :identities
+```ruby
+# app/models/user.rb
+class User < ActiveRecord::Base
+  has_many :identities
 
-      def self.create_with_omniauth(info)
-        create(name: info['name'])
-      end
-    end
+  def self.create_with_omniauth(info)
+    create(name: info['name'])
+  end
+end
    
-    # app/models/identity.rb
-    class Identity < ActiveRecord::Base
-      belongs_to :user
+# app/models/identity.rb
+class Identity < ActiveRecord::Base
+  belongs_to :user
 
-      def self.find_with_omniauth(auth)
-        find_by_provider_and_uid(auth['provider'], auth['uid'])
-      end
+  def self.find_with_omniauth(auth)
+    find_by_provider_and_uid(auth['provider'], auth['uid'])
+  end
 
-      def self.create_with_omniauth(auth)
-        Identity.create(uid: auth['uid'], provider: auth['provider'])
-      end
-    end
+  def self.create_with_omniauth(auth)
+    Identity.create(uid: auth['uid'], provider: auth['provider'])
+  end
+end
+```
 
 So a user can have multiple identities and each identity belongs to a single user.
 
 Next we need to handle logging in and logging out. This is managing session data since a logged in user is simply a person who has some session data confirming that they have been logged in. The OmniAuth callback which a provider will redirect to upon authenticating a user is `/auth/:provider/callback` so lets setup a route and a controller to handle this. We should also setup some helper methods on our Application Controller for handling the current user:
 
-    # config/routes.rb
-    YourAppName::Application.routes.draw do
-      match '/auth/:provider/callback', to: 'sessions#create'
-      match '/logout', to: 'sessions#destroy'
-    end
+```ruby
+# config/routes.rb
+YourAppName::Application.routes.draw do
+  match '/auth/:provider/callback', to: 'sessions#create'
+  match '/logout', to: 'sessions#destroy'
+end
 
-    # app/controllers/sessions_controller.rb
-    class SessionsController < ApplicationController
-      def create
-        # Login the User here
-      end
+# app/controllers/sessions_controller.rb
+class SessionsController < ApplicationController
+  def create
+    # Login the User here
+  end
+  def destroy
+    # Logout the User here
+  end
+end
 
-      def destroy
-        # Logout the User here
-      end
-    end
+# app/controllers/application_controller.rb
+class ApplicationController < ActionController::Base
+  protect_from_forgery
 
-    # app/controllers/application_controller.rb
-    class ApplicationController < ActionController::Base
-      protect_from_forgery
+  protected
 
-      protected
+  def current_user
+    @current_user ||= User.find_by_id(session[:user_id])
+  end
 
-      def current_user
-        @current_user ||= User.find_by_id(session[:user_id])
-      end
+  def signed_in?
+    !!current_user
+  end
 
-      def signed_in?
-        !!current_user
-      end
+  helper_method :current_user, :signed_in?
 
-      helper_method :current_user, :signed_in?
-
-      def current_user=(user)
-        @current_user = user
-        session[:user_id] = user.nil? ? user : user.id
-      end
-    end
-
+  def current_user=(user)
+    @current_user = user
+    session[:user_id] = user.nil? ? user : user.id
+  end
+end
+```
 
 Now to login, all a user needs to do is go to `/auth/provider` and they will get redirected to Sessions Controller create method after authenticating. So there are a number of possibilities when they hit this action:
 
@@ -90,37 +92,39 @@ If they are logged in then we treat there request like they are trying to link a
 
 So at this point our skeleton create method looks like this:
 
-    def create
-      auth = request.env['omniauth.auth']
-      # Find an identity here
-      @identity = Identity.find_with_omniauth(auth)
+```ruby
+def create
+  auth = request.env['omniauth.auth']
+  # Find an identity here
+  @identity = Identity.find_with_omniauth(auth)
 
-      @identity.nil?
-        # If no identity was found, create a brand new one here
-        @identity = Identity.create_with_omniauth(auth)
-      end
+  @identity.nil?
+    # If no identity was found, create a brand new one here
+    @identity = Identity.create_with_omniauth(auth)
+  end
 
-      if signed_in?
-        if @identity.user == current_user
-          # User is signed in so they are trying to link an identity with their account. But we found the identity and the user associated with it is the current user. So the identity is already associated with this user. So let's display an error message.
-          redirect_to root_url, notice: "You have already linked that #{@identity.provider} account with your profile"
-        else
-          # The identity is not associated with the current_user so lets associate the identity
-          @identity.user = current_user
-          @identity.save()
-          redirect_to root_url, notice: "Successfully linked that #{@identity.provider} account with your profile"
-        end
-      else
-        if @identity.user.present?
-          # The identity we found had a user associated with it so let's just log them in here
-          self.current_user = @identity.user
-          redirect_to root_url, notice: "Signed in!"
-        else
-          # No user associated with the identity so we need to create a new one
-          redirect_to new_user_url, notice: "Please finish registering"
-        end
-      end
+  if signed_in?
+    if @identity.user == current_user
+      # User is signed in so they are trying to link an identity with their account. But we found the identity and the user associated with it is the current user. So the identity is already associated with this user. So let's display an error message.
+      redirect_to root_url, notice: "You have already linked that #{@identity.provider} account with your profile"
+    else
+      # The identity is not associated with the current_user so lets associate the identity
+      @identity.user = current_user
+      @identity.save()
+      redirect_to root_url, notice: "Successfully linked that #{@identity.provider} account with your profile"
     end
+  else
+    if @identity.user.present?
+      # The identity we found had a user associated with it so let's just log them in here
+      self.current_user = @identity.user
+      redirect_to root_url, notice: "Signed in!"
+    else
+      # No user associated with the identity so we need to create a new one
+      redirect_to new_user_url, notice: "Please finish registering"
+    end
+  end
+end
+```
 
 So at this point, there are a couple of further considerations. Firstly on the signed in/identity not associated with user branch, there are two reasons why an identity might not be associated with a user. It could be that the identity is brand new, having never been used to sign in before. However, it could be that it has been used and so is already associated with a different user, although not necessarily a different person. Given that this user knew the login credentials for that identity, I think it is probably sufficiently prudent to assume that they are, in fact, the same person who also created the previous user. However, by simply reassigning the user to which the identity is associated with to the current one, you not only leave a user model potentially dangling with no identities to sign in with but also prevent the user from merging their data from their previous account in with this one. Resolving this will be dependent entirely on how much data, and the nature of that data, you have stored for each user but for sufficiently simple applications, you could at this point check to see if the old user has any identities left and, if not, delete that user. If the person using your site is likely to lose any data from this process then you would either need to make this sufficiently clear to them before proceeding or provide them with a way to migrate that data over (or handle it automatically, if possible).
 
@@ -128,26 +132,30 @@ Secondly, on the not signed in/no user model branch, you may need more registrat
 
 Finally, a few lose ends. Here is the destroy method for logging users out:
 
-    def destroy
-      self.current_user = nil
-      redirect_to root_url, notice: "Signed out!"
-    end
+```ruby
+def destroy
+  self.current_user = nil
+  redirect_to root_url, notice: "Signed out!"
+end
+```
 
 You'll also find that the OmniAuth callback url does not correctly verify the rails authenticity token and so will destroy any session data upon returning, thereby logging your current user out. This will prevent them from associating a new identity with their current account. You can get around this by adding `skip_before_filter :verify_authenticity_token, only: :create` to your sessions controller but I am unsure of the security implications of this.
 
 You'll also need some migrations:
 
-    class CreateUsers < ActiveRecord::Migration
-      def change
-        create_table :users
-      end
-    end
+```ruby
+class CreateUsers < ActiveRecord::Migration
+  def change
+    create_table :users
+  end
+end
 
-    class CreateIdentities < ActiveRecord::Migration
-      def change
-        create_table :identities do |t|
-          t.references :user
-          t.index :user_id
-        end
-      end
+class CreateIdentities < ActiveRecord::Migration
+  def change
+    create_table :identities do |t|
+      t.references :user
+      t.index :user_id
     end
+  end
+end
+```
