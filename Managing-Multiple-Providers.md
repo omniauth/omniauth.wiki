@@ -98,7 +98,7 @@ def create
   # Find an identity here
   @identity = Identity.find_with_omniauth(auth)
 
-  @identity.nil?
+  if @identity.nil?
     # If no identity was found, create a brand new one here
     @identity = Identity.create_with_omniauth(auth)
   end
