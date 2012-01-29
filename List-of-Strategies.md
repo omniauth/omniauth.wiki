@@ -71,6 +71,7 @@ These strategies are meant to be used by people building their own strategies to
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/janx/omniauth-http-basic'>LDAP</a></th><td>Strategy for http basic authentication.</td><td><a href='/janx'>janx</a></td><td><i>Released</i></td><td></td></tr>
   </tbody>
 </table>
 
