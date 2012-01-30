@@ -105,7 +105,7 @@ For our simple Developer strategy, this is easy! Since we're posting directly to
 
 ```ruby
 uid do
-  request.params[options.uid_field]
+  request.params[options.uid_field.to_s]
 end
 
 info do
