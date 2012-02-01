@@ -7,6 +7,7 @@ These providers are meant to be used directly by developers to authenticate to v
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
+  <tr><th><a href='https://github.com/mbleigh/omniauth-box'>Box.net</a></th><td>Authenticate using the Box.net REST API.</td><td><a href='/mbleigh'>mbleigh</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-browserid'>BrowserID</a></th><td>Authenticate using Mozilla's BrowserID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/janx/omniauth-broadworks'>BroadWorks</a></th><td>Pull user's profile from Broadsoft's BroadWorks system through http basic authentication.</td><td><a href='/janx'>janx</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th><td>Authenticate to Concur using the OAuth API.</td><td><a href='/dkastner'>dkastner</a></td><td><i>Unreleased</i></td><td>No</td></tr>
