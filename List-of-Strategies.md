@@ -74,6 +74,7 @@ These strategies are meant to be used by people building their own strategies to
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/janx/omniauth-http-basic'>Http Basic</a></th><td>Strategy for http basic authentication.</td><td><a href='/janx'>janx</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/dlindahl/omniauth-cas'>CAS</a></th><td>A strategy for authenticating to a CAS server.</td><td><a href='/dlindahl'>dlindahl</a></td><td><i>Released</i></td><td></td></tr>
   </tbody>
 </table>
 
@@ -88,7 +89,6 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Shopify](http://api.shopify.com/authentication.html)
-* [CAS](http://www.jasig.org/cas) (related: [rubycas-client](http://rubycas-client.rubyforge.org/))
 * [Shibboleth](http://shibboleth.internet2.edu/) (related: [omniauth_shibboleth](https://github.com/toyokazu/omniauth_shibboleth/wiki), [rack-shibolleth](https://github.com/alexcrichton/rack-shibboleth), 
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
 * [Last.fm] (http://last.fm)
