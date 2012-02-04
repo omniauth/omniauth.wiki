@@ -39,6 +39,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/arunagw/omniauth-picplz'>Picplz</a></th><td>Strategy for auth to Picplz</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/m4i/omniauth-runkeeper'>RunKeeper</a></th><td>Authenticate to RunKeeper using its OAuth 2 API.</td><td><a href='/m4i'>m4i</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/toyokazu/omniauth-shibboleth'>Shibboleth</a></th><td>A strategy for authenticating through Shibboleth (SAML).</td><td><a href='/toyokazu'>toyokazu</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/yevgenko/omniauth-shopify'>Shopify</a></th><td>Strategy for authenticating to Shopify API using OmniAuth.</td><td><a href='/yevgenko'>yevgenko</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/soundcloud/omniauth-soundcloud'>SoundCloud</a></th><td>Authenticate to SoundCloud's API.</td><td><a href='/soundcloud'>soundcloud</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/richardvanhook/omniauth-salesforce'>salesforce</a></th><td>Authenticate to salesforce using it's OAuth 2 API.</td><td><a href='/richardvanhook'>richardvanhook</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href="https://github.com/tallgreentree/omniauth-37signals">37signals</a></th><td>A strategy for authenticating to 37signals using its OAuth 2 API.</td><td><a href="/tallgreentree">tallgreentree</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -88,7 +89,6 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [Shopify](http://api.shopify.com/authentication.html)
 * [Shibboleth](http://shibboleth.internet2.edu/) (related: [omniauth_shibboleth](https://github.com/toyokazu/omniauth_shibboleth/wiki), [rack-shibolleth](https://github.com/alexcrichton/rack-shibboleth), 
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
 * [Last.fm] (http://last.fm)
