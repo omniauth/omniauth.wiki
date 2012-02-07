@@ -83,12 +83,12 @@ These strategies are meant to be used by people building their own strategies to
 
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
+* [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
 * [Getglue](http://getglue.com)
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [Shibboleth](http://shibboleth.internet2.edu/) (related: [omniauth_shibboleth](https://github.com/toyokazu/omniauth_shibboleth/wiki), [rack-shibolleth](https://github.com/alexcrichton/rack-shibboleth), 
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
 * [Last.fm] (http://last.fm)
