@@ -4,6 +4,8 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
 
 These providers are meant to be used directly by developers to authenticate to various services. *Official* designates that the strategy is maintained by developers of the service itself. If you want to live on the edge and search for strategies that people haven't felt confident enough to post on this list, check out [this RubyGems.org search](https://rubygems.org/search?utf8=%E2%9C%93&query=omniauth-).
 
+**Please keep the list in alphabetical order.**
+
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
@@ -38,6 +40,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/sozialhelden/omniauth-osm'>OpenStreetMap</a></th><td>A strategy for authenticating to OpenStreetMap.</td><td><a href='/sozialhelden'>sozialhelden</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-picplz'>Picplz</a></th><td>Strategy for auth to Picplz</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/lucasallan/omniauth-podio'>Podio</a></th><td>Authenticate a Podio using its OAuth 2 API.</td><td><a href='/lucasallan'>lucasallan</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/m4i/omniauth-runkeeper'>RunKeeper</a></th><td>Authenticate to RunKeeper using its OAuth 2 API.</td><td><a href='/m4i'>m4i</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/toyokazu/omniauth-shibboleth'>Shibboleth</a></th><td>A strategy for authenticating through Shibboleth (SAML).</td><td><a href='/toyokazu'>toyokazu</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/yevgenko/omniauth-shopify'>Shopify</a></th><td>Strategy for authenticating to Shopify API using OmniAuth.</td><td><a href='/yevgenko'>yevgenko</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -45,14 +48,12 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/richardvanhook/omniauth-salesforce'>salesforce</a></th><td>Authenticate to salesforce using it's OAuth 2 API.</td><td><a href='/richardvanhook'>richardvanhook</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href="https://github.com/tallgreentree/omniauth-37signals">37signals</a></th><td>A strategy for authenticating to 37signals using its OAuth 2 API.</td><td><a href="/tallgreentree">tallgreentree</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/reu/omniauth-steam'>Steam</a></th><td>Authenticate to Steam using its OpenID API.</td><td><a href='/reu'>reu</a></td><td><i>Released</i></td><td>No</td></tr>
-
-
-
   <tr><th><a href='https://github.com/jamiew/omniauth-tumblr'>Tumblr</a></th><td>Authenticate to the <a href='http://tumblr.com/docs/en/api/v2'>Tumblr</a> OAuth API (v2)</td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-twitter'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/Pasta/omniauth-viadeo'>Viadeo</a></th><td>Authenticate to the <a href='http://dev.viadeo.com/'>Viadeo</a> OAuth2 API</td><td><a href='https://github.com/Pasta'>Pasta</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/lomography/omniauth-vimeo'>Vimeo</a></th><td>Authenticate to the Vimeo OAuth API.</td><td><a href='/lomography'>lomography</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/jihao/omniauth-weibo'>Weibo</a></th><td>Authenticate a Sina Weibo App using its OAuth 2 API.</td><td><a href='/jihao'>jihao</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/joel/omniauth-windowslive'>Windows Live ID</a></th><td>Authenticate to Windows Live ID using the OAuth 2 API.</td><td><a href='/joel'>joel</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/roccoblues/omniauth-xing'>XING</a></th><td>Authenticate to the XING OAuth1 API.</td><td><a href='https://github.com/roccoblues'>roccoblues</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/timbreitkreutz/omniauth-yahoo'>Yahoo</a></th><td>Authenticate to Yahoo Social API using OAuth.</td><td><a href='/timbreitkreutz'>timbreitkreutz</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -60,8 +61,6 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th><td>Authenticate a Yubikey OTP using the Yubico (or custom) API.</td><td><a href='/steveh'>steveh</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/evrone/omniauth-yandex'>Yandex</a></th><td>Authenticate a Yandex using its OAuth 2 API.</td><td><a href='/kirs'>kirs</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jamiew/omniauth-youtube'>YouTube</a></th><td>Authenticate to the <a href='http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html'>YouTube</a> OAuth1 API.</td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
-<tr><th><a href='https://github.com/lucasallan/omniauth-podio'>Podio</a></th><td>Authenticate a Podio using its OAuth 2 API.</td><td><a href='/lucasallan'>lucasallan</a></td><td><i>Released</i></td><td>No</td></tr>
-<tr><th><a href='https://github.com/jihao/omniauth-weibo'>Weibo</a></th><td>Authenticate a Sina Weibo App using its OAuth 2 API.</td><td><a href='/jihao'>jihao</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   </tbody>
 </table>
 
