@@ -10,7 +10,7 @@ http://127.0.0.1:3000/auth/twitter/callback
 
 The error might also be due to your server time being out of sync with the time on twitters server.
 
-## Rails session is clobbered after callback on OpendID providers
+## Rails session is clobbered after callback on OpenID providers
 
 OpenId callbacks are sent using POST request, so remember to disable forgery protection for given action, otherwise session will be clobbered by rails.
 
