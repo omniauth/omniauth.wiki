@@ -81,6 +81,7 @@ These strategies are meant to be used by people building their own strategies to
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/PracticallyGreen/omniauth-saml'>SAML</a></th><td>A strategy for authenticating via SAML.</td><td><a href='/rajiv'>rajiv</a> (maintainer) and <a href='/raecoo'>raecoo</a></td><td><i>Pre-release</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/aereal/omniauth-xauth'>XAuth</a></th><td>An abstract strategy that allows developers to quickly implement XAuth strategies.</td><td><a href='/aereal'>aereal</a></td><td><i>Pre-release</i></td><td></td></tr>
   </tbody>
 </table>
 
