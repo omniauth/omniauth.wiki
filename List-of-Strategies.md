@@ -25,6 +25,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/timbreitkreutz/omniauth-flickr'>Flickr</a></th><td>Authenticate to Flickr using OAuth.</td><td><a href='/timbreitkreutz'>timbreitkreutz</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-foursquare'>Foursquare</a></th><td>Authenticate to Foursquare using the OAuth 2 Graph API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/geoloqi/omniauth-geoloqi'>Geoloqi</a></th><td>Authenticate to <a href="http://geoloqi.com">Geoloqi</a> using its OAuth 2 API.</td><td><a href='/kyledrake'>kyledrake</a></td><td><i>Released</i></td><td>Yes</td></tr>
+  <tr><th><a href='https://github.com/JCBarry/omniauth-getglue'>GetGlue</a></th><td>Authenticate to <a href="http://getglue.com/api">GetGlue</a> using its OAuth 1.0a API.</td><td><a href='/JCBarry'>JCBarry</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-github'>GitHub</a></th><td>Authenticate to GitHub using its OAuth 2 API.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/Yesware/omniauth-google'>Google</a></th><td>Authenticate to Google using the original OAuth API.</td><td><a href='http://github.com/Yesware'>Yesware</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/zquestz/omniauth-google-oauth2'>Google OAuth2</a></th><td>Authenticate to Google using its OAuth 2 API.</td><td><a href='http://github.com/zquestz'>Josh Ellithorpe</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -93,7 +94,6 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
-* [Getglue](http://getglue.com)
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
