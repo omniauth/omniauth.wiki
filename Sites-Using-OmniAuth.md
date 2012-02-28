@@ -1,5 +1,6 @@
 This is a community-curated lists of sites that are using OmniAuth to handle authentication. Feel free to add your own site to this list if you're using OmniAuth in production.
 
+* [Hall](https://hall.com) - More than a chat room, create a War Room (chat,video,files)
 * [uQuery.com](http://uquery.com) - The AppStore Search Engine
 * [Zivvys](http://zivvys.com) - Follow and Share local news just like you follow people on twitter.
 * [RailsWizard](http://railswizard.org) - A step-by-step template generator for Ruby on Rails applications.
