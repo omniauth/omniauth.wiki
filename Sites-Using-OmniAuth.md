@@ -48,4 +48,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [CMP.LY] (http://cmp.ly) - Social media compliance made simple.
 * [Shopseen] (http://shopseen.com) - Discover the best deals picked by people who share your tastes.
 * [Vimpusher] (http://www.vimpusher.com/) - Social vim plugin service.
-* [Samplaid] (http://www.samplaid.com0 - Simple way to share sample code.
+* [Samplaid] (http://www.samplaid.com/) - Simple way to share sample code.
