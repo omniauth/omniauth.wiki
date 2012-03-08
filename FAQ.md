@@ -2,13 +2,19 @@
 
 ## How to fix OAuth::Unauthorized error for Twitter provider?
 
-You need to set Callback URL in Twitter settings. Example configuration for development environment can look like:
+First and foremost, check your system clock, especially if you're finding this issue in a virtualized environment. Try:
+
+```
+$ date
+```
+
+If the system date is wrong, either set it manually or install NTP.
+
+Also, you may need to set the Callback URL in Twitter settings. Example configuration for development environment can look like:
 
 ```
 http://127.0.0.1:3000/auth/twitter/callback
 ```
-
-The error might also be due to your server time being out of sync with the time on twitters server.
 
 ## Rails session is clobbered after callback on OpenID providers
 
