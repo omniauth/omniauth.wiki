@@ -1,4 +1,4 @@
-### Disclaimer - This is only tested for Rails 3 and is very specific. I'm adding this because I felt many users were looking for a solution and although this isn't something that is built into omniauth, it's something I thought was useful for to know. 
+Disclaimer - *This is only tested for Rails 3 and is very specific. I'm adding this because I felt many users were looking for a solution and although this isn't something that is built into omniauth, it's something I thought was useful for to know.*
 
 Say for example your are using the facebook omniauth and would like to direct users to a registration page if they have the "state" parameter set (maybe to an invitation token or something) and direct them to your sessions create page if the state parameter isn't set. You can do that like this. 
 
