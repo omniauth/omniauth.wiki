@@ -84,6 +84,7 @@ These strategies are meant to be used by people building their own strategies to
   <tbody>
   <tr><th><a href='https://github.com/dlindahl/omniauth-cas'>CAS</a></th><td>A strategy for authenticating to a CAS server.</td><td><a href='/dlindahl'>dlindahl</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/janx/omniauth-http-basic'>Http Basic</a></th><td>Strategy for http basic authentication.</td><td><a href='/janx'>janx</a></td><td><i>Released</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/naffis/omniauth-krb5'>Kerberos</a></th><td>A strategy for authenticating via Kerberos.</td><td><a href='/naffis'>naffis</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-ldap'>LDAP</a></th><td>Strategy for authenticating through LDAP and Active Directory.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth'>OAuth</a></th><td>An abstract strategy that allows developers to quickly implement OAuth strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
