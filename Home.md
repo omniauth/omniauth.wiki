@@ -1,5 +1,7 @@
 ![OmniAuth Logo](http://www.omniauth.org/images/logo_whitebg.png)
 
+Hack the Planet!
+
 OmniAuth is a Ruby authentication framework aimed to abstract away the difficulties of working with various types of authentication providers. It is meant to be hooked up to just about any system, from social networks to enterprise systems to simple username and password authentication.
 
 ## Getting Started
