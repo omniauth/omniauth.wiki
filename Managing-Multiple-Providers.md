@@ -25,7 +25,10 @@ class Identity < ActiveRecord::Base
   end
 
   def self.create_with_omniauth(auth)
-    Identity.create(uid: auth['uid'], provider: auth['provider'])
+    create do |identity|
+      identity.uid = auth['uid']
+      identity.provider=  auth['provider']
+    end
   end
 end
 ```
