@@ -22,6 +22,7 @@ end
 ```
 
 When using OmniAuth in a Rails application you can add it to your middleware:
+
 ```ruby
 Rails.application.config.middleware.use OmniAuth::Builder do
   provider :github, ENV['GITHUB_KEY'], ENV['GITHUB_SECRET']
