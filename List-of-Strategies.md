@@ -108,3 +108,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
 * [Last.fm] (http://last.fm)
 * [500px] (http://developers.500px.com/docs/oauth)
+* [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
