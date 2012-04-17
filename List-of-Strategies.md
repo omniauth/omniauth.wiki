@@ -52,7 +52,6 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/nixme/omniauth-rdio'>Rdio</a></th><td>Authenticate to the Rdio OAuth 1.0a API.</td><td><a href='/nixme'>nixme</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nicck/omniauth-rtm'>Remember The Milk</a></th><td>Authenticate to Remember The Milk</td><td><a href='/nicck'>nicck</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/m4i/omniauth-runkeeper'>RunKeeper</a></th><td>Authenticate to RunKeeper using its OAuth 2 API.</td><td><a href='/m4i'>m4i</a></td><td><i>Released</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/toyokazu/omniauth-shibboleth'>Shibboleth</a></th><td>A strategy for authenticating through Shibboleth (SAML).</td><td><a href='/toyokazu'>toyokazu</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/Shopify/omniauth-shopify-oauth2'>Shopify</a></th><td>Authentication to Shopify's API using OAuth 2.</td><td><a href='/Shopify'>Shopify</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/soundcloud/omniauth-soundcloud'>SoundCloud</a></th><td>Authenticate to SoundCloud's API.</td><td><a href='/soundcloud'>soundcloud</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/richardvanhook/omniauth-salesforce'>salesforce</a></th><td>Authenticate to salesforce using it's OAuth 2 API.</td><td><a href='/richardvanhook'>richardvanhook</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -91,6 +90,7 @@ These strategies are meant to be used by people building their own strategies to
   <tr><th><a href='https://github.com/intridea/omniauth-oauth2'>OAuth2</a></th><td>An abstract strategy that allows developers to quickly implement OAuth2 strategies.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-openid'>OpenID</a></th><td>A strategy for authenticating to OpenID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/PracticallyGreen/omniauth-saml'>SAML</a></th><td>A strategy for authenticating via SAML.</td><td><a href='/rajiv'>rajiv</a> (maintainer) and <a href='/raecoo'>raecoo</a></td><td><i>Pre-release</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/toyokazu/omniauth-shibboleth'>Shibboleth</a></th><td>A strategy for authenticating through Shibboleth (SAML).</td><td><a href='/toyokazu'>toyokazu</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/aereal/omniauth-xauth'>XAuth</a></th><td>An abstract strategy that allows developers to quickly implement XAuth strategies.</td><td><a href='/aereal'>aereal</a></td><td><i>Pre-release</i></td><td></td></tr>
   </tbody>
 </table>
