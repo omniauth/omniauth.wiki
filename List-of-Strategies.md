@@ -9,6 +9,7 @@ These providers are meant to be used directly by developers to authenticate to v
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
+  <tr><th><a href='https://github.com/arthurnn/omniauth-500px'>500px</a></th><td>Authenticate using the 500px OAuth API.</td><td><a href='/arthurnn'>arthurnn</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/mbleigh/omniauth-box'>Box.net</a></th><td>Authenticate using the Box.net REST API.</td><td><a href='/mbleigh'>mbleigh</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-browserid'>BrowserID</a></th><td>Authenticate using Mozilla's BrowserID.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/janx/omniauth-broadworks'>BroadWorks</a></th><td>Pull user's profile from Broadsoft's BroadWorks system through http basic authentication.</td><td><a href='/janx'>janx</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -107,5 +108,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
 * [Last.fm] (http://last.fm)
-* [500px] (http://developers.500px.com/docs/oauth)
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
