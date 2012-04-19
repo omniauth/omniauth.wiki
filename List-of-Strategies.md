@@ -47,6 +47,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/RodrigoAyala/omniauth-ohloh'>Ohloh</a></th><td>Strategy for auth to Ohloh using it's OAuth 1.0a API.</td><td><a href='/RodrigoAyala'>RodrigoAyala</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/sozialhelden/omniauth-osm'>OpenStreetMap</a></th><td>A strategy for authenticating to OpenStreetMap.</td><td><a href='/sozialhelden'>sozialhelden</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/origo/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
+<tr><th><a href='https://github.com/surferdwa/omniauth-paypal'>PayPal</a></th><td>Strategy for PayPal Access identity using OAuth</td><td><a href='/surferdwa'>surferdwa</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-picplz'>Picplz</a></th><td>Strategy for auth to Picplz</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/lucasallan/omniauth-podio'>Podio</a></th><td>Authenticate a Podio using its OAuth 2 API.</td><td><a href='/lucasallan'>lucasallan</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/beenhero/omniauth-qq'>QQ</a></th><td>Authenticates to QQ SNS(include TQQ and QQ-Connect).</td><td><a href='https://github.com/beenhero'>beenhero</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -106,6 +107,5 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [PayPal Access a.k.a. Identity](https://www.x.com/developers/x.commerce/products/paypal-access)
 * [Last.fm] (http://last.fm)
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
