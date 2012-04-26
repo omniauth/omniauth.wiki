@@ -30,7 +30,10 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/intridea/omniauth-github'>GitHub</a></th><td>Authenticate to GitHub using its OAuth 2 API.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/Yesware/omniauth-google'>Google</a></th><td>Authenticate to Google using the original OAuth API.</td><td><a href='http://github.com/Yesware'>Yesware</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/zquestz/omniauth-google-oauth2'>Google OAuth2</a></th><td>Authenticate to Google using its OAuth 2 API.</td><td><a href='http://github.com/zquestz'>Josh Ellithorpe</a></td><td><i>Released</i></td><td>No</td></tr>
-<tr><th><a href='https://github.com/socialreferral/omniauth-hyves'>Hyves</a></th><td>Authenticate to <a href="http://www.hyves.nl">Hyves</a> using its Oauth 1 API.</td><td><a href='/socialreferral'>socialreferral</a></td><td><i>Released</i></td><td></td></tr>
+
+  <tr><th><a href='https://github.com/stvp/omniauth-heroku-sso'>Heroku Provider SSO</a></th><td>Allow SSO from Heroku.</td><td><a href='http://github.com/tysontate'>tysontate</a></td><td><i>Released</i></td><td>No</td></tr>
+
+  <tr><th><a href='https://github.com/socialreferral/omniauth-hyves'>Hyves</a></th><td>Authenticate to <a href="http://www.hyves.nl">Hyves</a> using its Oauth 1 API.</td><td><a href='/socialreferral'>socialreferral</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th><td>Strategy for traditional login/password based authentication with OmniAuth.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/nationallibrarynz/omniauth-igovt'>igovt</a></th><td>Strategy for the New Zealand Government's igovt service.</td><td><a href='/nationallibrarynz'>National Library of New Zealand</a></td><td><i>Released</i></td><td></td></tr>
 <tr><th><a href='https://github.com/ropiku/omniauth-instagram'>Instagram</a></th><td>Authenticate to Instagram using its OAuth 2 API.</td><td><a href='/ropiku'>ropiku</a></td><td><i>Released</i></td><td>No</td></tr>
