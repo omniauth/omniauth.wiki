@@ -50,3 +50,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Shopseen] (http://shopseen.com) - Discover the best deals picked by people who share your tastes.
 * [Vimpusher] (http://www.vimpusher.com/) - Social vim plugin service.
 * [Samplaid] (http://www.samplaid.com/) - Simple way to share sample code.
+* [RubyMonk] (http://rubymonk.com/) - Interactive tutorials for learning Ruby.
