@@ -16,3 +16,4 @@
 * [Example app using Rails 3 + Mongoid + Omniauth](https://github.com/RailsApps/rails3-mongoid-omniauth) by Daniel Kehoe
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
 * Example Omniauth [Provider](https://github.com/joshsoftware/sso-devise-omniauth-provider) and [Client](https://github.com/joshsoftware/sso-devise-omniauth-client) including devise
+* Example [Rails 3.2 + OmniAuth app](https://github.com/jamiew/omniauth-rails-app), configured to work out-of-box with Facebook, GitHub, Twitter, Tumblr, Google, YouTube, Vimeo and more. 
