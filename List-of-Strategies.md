@@ -40,6 +40,7 @@ These providers are meant to be used directly by developers to authenticate to v
 <tr><th><a href='https://github.com/ropiku/omniauth-instagram'>Instagram</a></th><td>Authenticate to Instagram using its OAuth 2 API.</td><td><a href='/ropiku'>ropiku</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/spagalloco/omniauth-instapaper'>Instapaper</a></th><td>Authenticate to Instapaper using its OAuth API.</td><td><a href='/spagalloco'>spagalloco</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/manalang/omniauth-jira'>JIRA</a></th><td>Authenticate to Atlassian JIRA using its OAuth 1.0a API.</td><td><a href='/manalang'>manalang</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/masterkain/omniauth-lastfm'>Last.FM</a></th><td>Authenticate to Last.FM using it's JSON API.</td><td><a href='/masterkain'>masterkain</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th><td>Authenticate to LinkedIn using its OAuth 1.0a API.</td><td><a href='/skorks'>skorks</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nono/omniauth-linuxfr.org'>LinuxFr.org</a></th><td>Authenticate to LinuxFr.org using its OAuth 2.0 API.</td><td><a href='/nono'>nono</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/floomoon/omniauth-mailchimp'>Mailchimp</a></th><td>Authenticate to Mailchimp using its OAuth 2.0 API.</td><td><a href='/floomoon'>floomoon</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -116,5 +117,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [Last.fm] (http://last.fm)
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
