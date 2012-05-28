@@ -33,3 +33,13 @@ OpenID.fetcher.ca_file = "/etc/ssl/certs/ca-certificates.crt"
 ```
 
 Change certificate path if you need.
+
+## OmniAuth::FailureEndpoint does not redirect in development mode
+
+By default, OmniAuth 1.1.0 and later raises an exception in development mode when authentication fails.  If you'd prefer it to redirect to a failure page instead, you can include the following code to your omniauth configuration:
+
+```ruby
+OmniAuth.config.on_failure = Proc.new { |env|
+  OmniAuth::FailureEndpoint.new(env).redirect_to_failure
+}
+```
