@@ -15,7 +15,7 @@ Once you have enabled test mode, all requests to OmniAuth will be short circuite
 The `mock_auth` configuration allows you to set per-provider (or default) authentication hashes to return during integration testing. You can set it like so:
 
 ```ruby
-    OmniAuth.config.mock_auth[:twitter] = {
+    OmniAuth.config.mock_auth[:twitter] = OmniAuth::AuthHash.new {
       :provider => 'twitter',
       :uid => '123545'
       # etc.
