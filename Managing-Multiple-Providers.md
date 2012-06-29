@@ -161,8 +161,8 @@ class CreateIdentities < ActiveRecord::Migration
       t.string :uid
       t.string :provider
       t.references :user
-      t.index :user_id
     end
+    add_index :identities, :user_id
   end
 end
 ```
