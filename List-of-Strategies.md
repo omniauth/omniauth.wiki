@@ -125,4 +125,3 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
 * [Freshbooks](http://developers.freshbooks.com/authentication-2/), some work was done in [this fork](https://github.com/joeharris76/omniauth/commit/4694af72b9549e0490d5efa0da1c46ce845ea36a)
-* [Buffer](http://www.bufferapp.com/), almost done in [this repo](https://github.com/rdsoze/omniauth-buffer)
