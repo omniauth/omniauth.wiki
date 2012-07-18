@@ -5,6 +5,8 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Zivvys](http://zivvys.com) - Follow and Share local news just like you follow people on twitter.
 * [RailsWizard](http://railswizard.org) - A step-by-step template generator for Ruby on Rails applications.
 * [Foosleague](http://foosleague.com/) - A Foosball "league" tracker for offices and bars.
+* [Monday Calendar](http://mondayapp.com) -- The most advanced calendar on the planet. Handles todos, appointments and events side by side super conveniently.  
+  Using OmniAuth with [Devise](https://github.com/plataformatec/devise) from [@plataformatec](https://github.com/plataformatec) for user signup and signin via Twitter and Facebook. And using [omniauth-google-oauth2](https://github.com/zquestz/omniauth-google-oauth2) by [@zquestz](https://github.com/zquestz) for connecting to Google for full calendar sync.
 * [Stipple](http://stippleit.com/) - Simple photo annotation.
 * [AgileMeeting](http://agilemeeting.com/) - Face to face for distributed teams.
 * [RunHero](http://runhero.com/) - Create training schedules to prepare for a race.
