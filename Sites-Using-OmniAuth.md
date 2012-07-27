@@ -54,3 +54,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Samplaid] (http://www.samplaid.com/) - Simple way to share sample code.
 * [RubyMonk] (http://rubymonk.com/) - Interactive tutorials for learning Ruby.
 * [IndieAuth] (http://indieauth.com/) - Sign in with your domain name, authenticating against multiple backend authentication providers using OmniAuth.
+* [TestingBot] (http://testingbot.com/) - Online Selenium Grid.
