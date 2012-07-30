@@ -67,6 +67,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/lucasallan/omniauth-podio'>Podio</a></th><td>Authenticate a Podio using its OAuth 2 API.</td><td><a href='/lucasallan'>lucasallan</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/beenhero/omniauth-qq'>QQ</a></th><td>Authenticates to QQ SNS(include TQQ and QQ-Connect).</td><td><a href='https://github.com/beenhero'>beenhero</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nixme/omniauth-rdio'>Rdio</a></th><td>Authenticate to the Rdio OAuth 1.0a API.</td><td><a href='/nixme'>nixme</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/lastomato/omniauth-renren'>Renren</a></th><td>Authenticate to the Renren Oauth 2 API.</td><td><a href='/lastomato'>lastomato</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/BookingSync/omniauth-roomorama'>Roomorama</a></th><td>Authenticate to Roomorama using its OAuth 2 API.</td><td><a href='/BookingSync'>BookingSync</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nicck/omniauth-rtm'>Remember The Milk</a></th><td>Authenticate to Remember The Milk</td><td><a href='/nicck'>nicck</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/m4i/omniauth-runkeeper'>RunKeeper</a></th><td>Authenticate to RunKeeper using its OAuth 2 API.</td><td><a href='/m4i'>m4i</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -124,7 +125,6 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
-* [RenRen](http://www.renren.com/)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
