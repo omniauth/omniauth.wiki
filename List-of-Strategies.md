@@ -22,6 +22,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/slainer68/omniauth-dailymotion'>Dailymotion</a></th><td>Authenticate to <a href='http://www.dailymotion.com/doc/api/reference.html'>Dailymotion</a> using its OAuth 2 API.</td><td><a href='/slainer68'>slainer68</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/geoffroymontel/omniauth-deezer'>Deezer</a></th><td>Authenticate a Deezer user using <a href="http://www.deezer.com/en/developers/simpleapi/oauth">Deezer</a> OAuth like API.</td><td><a href='/geoffroymontel'>Geoffroy Montel</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/tstachl/omniauth-desk'>Desk.com</a></th><td>Authorize a Desk.com user using its <a href='http://dev.desk.com/docs/api/oauth'>OAuth 1.0a</a> API.</td><td><a href='/tstachl'>Thomas Stachl</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/Zeeraw/omniauth-deviantart'>DeviantART</a></th><td>Authenticate with DeviantART through their oAuth 2 API to gain access to <a href='sta.sh'>sta.sh</a></td><td><a href='https://github.com/Zeeraw'>Zeeraw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jeffersongirao/omniauth-dwolla'>Dwolla</a></th><td>Authenticate to <a href='https://www.dwolla.com/developers'>Dwolla</a> using its OAuth 2 API.</td><td><a href='/jeffersongirao'>jeffersongirao</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/spagalloco/omniauth-dropbox'>Dropbox</a></th><td>Authenticate to the <a href='https://www.dropbox.com/developers'>Dropbox</a> REST API (v1).</td><td><a href='/spagalloco'>spagalloco</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/TheGiftsProject/omniauth-ebay'>eBay</a></th><td>Authenticates to <a href='http://developer.ebay.com/DevZone/open-ebay-apps/Concepts/OpeneBayUGDev.html'>eBay</a>'s Open Apps API</td><td><a href='https://github.com/TheGiftsProject'>TheGiftsProject</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -94,7 +95,6 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/evrone/omniauth-yandex'>Yandex</a></th><td>Authenticate a Yandex using its OAuth 2 API.</td><td><a href='/kirs'>kirs</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jamiew/omniauth-youtube'>YouTube</a></th><td>Authenticates to the <a href='http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html'>YouTube</a> OAuth1 API. </td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th><td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td><td><a href='https://github.com/skyeagle'>skyeagle</a></td><td><i>Released</i></td><td>No</td></tr>
-
   </tbody>
 </table>
 
