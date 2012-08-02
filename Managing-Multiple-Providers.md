@@ -25,7 +25,7 @@ class Identity < ActiveRecord::Base
   end
 
   def self.create_with_omniauth(auth)
-    Identity.create(uid: auth['uid'], provider: auth['provider'])
+    create(uid: auth['uid'], provider: auth['provider'])
   end
 end
 ```
@@ -46,6 +46,7 @@ class SessionsController < ApplicationController
   def create
     # Login the User here
   end
+
   def destroy
     # Logout the User here
   end
@@ -64,7 +65,6 @@ class ApplicationController < ActionController::Base
   def signed_in?
     !!current_user
   end
-
   helper_method :current_user, :signed_in?
 
   def current_user=(user)
@@ -162,6 +162,7 @@ class CreateIdentities < ActiveRecord::Migration
       t.string :provider
       t.references :user
     end
+
     add_index :identities, :user_id
   end
 end
