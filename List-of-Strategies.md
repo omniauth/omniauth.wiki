@@ -119,6 +119,7 @@ These strategies are meant to be used by people building their own strategies to
   <tr><th><a href='https://github.com/PracticallyGreen/omniauth-saml'>SAML</a></th><td>A strategy for authenticating via SAML.</td><td><a href='/rajiv'>rajiv</a> (maintainer) and <a href='/raecoo'>raecoo</a></td><td><i>Pre-release</i></td><td></td></tr>
   <tr><th><a href='https://github.com/toyokazu/omniauth-shibboleth'>Shibboleth</a></th><td>A strategy for authenticating through Shibboleth (SAML).</td><td><a href='/toyokazu'>toyokazu</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/aereal/omniauth-xauth'>XAuth</a></th><td>An abstract strategy that allows developers to quickly implement XAuth strategies.</td><td><a href='/aereal'>aereal</a></td><td><i>Pre-release</i></td><td></td></tr>
+  <tr><th><a href='https://github.com/highgroove/omniauth-saml-rstr'>ADFS</a></th><td>A SAML-based strategy for authenticating against Active Directory Federated Services (ADFS) endpoints. ADFS 2.0 required.</td><td><a href='/highgroove'>highgroove</a> and <a href='/thinkthroughmath'>thinkthroughmath</a></td><td><i>Pre-release</i></td><td></td></tr>
   </tbody>
 </table>
 
