@@ -33,3 +33,30 @@ Rails.application.config.middleware.use OmniAuth::Builder do
   provider :facebook, setup: SETUP_PROC
 end
 ```
+
+You can use setup phase without block – it will work too if setup option is found. In Rails app you pass setup option like this:
+
+```ruby
+Rails.application.config.middleware.use OmniAuth::Builder do  
+  provider :facebook, Config['appKey'], Config['appSecret'], :setup => true
+end
+```
+
+and omniauth will look for route like '/auth/:provider/setup' which you can match to SessionsController for example:
+
+```ruby
+match '/auth/:provider/setup' => 'sessions#setup'
+```
+
+In SessionsController#setup you can manage request options like this:
+
+```ruby
+class SessionsController < ApplicationController
+  def setup
+    # in this example facebook keys for different site domains are stored in Config   
+    request.env['omniauth.strategy'].options[:client_id] = Config[domain]['appKey']
+    request.env['omniauth.strategy'].options[:client_secret] = Config[domain]['appSecret']
+    render :text => "Omniauth setup phase.", :status => 404
+  end
+end
+```
