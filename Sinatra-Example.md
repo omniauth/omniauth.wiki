@@ -1,20 +1,15 @@
-```ruby
-    begin
-      require 'sinatra'
-      require 'omniauth'
-      require 'openid/store/filesystem'
-    rescue LoadError
-      require 'rubygems'
-      require 'sinatra'
-      require 'omniauth'
-      require 'openid/store/filesystem'
-    end
+    require 'rubygems'
+    require 'sinatra'
+    require 'omniauth'
+    require 'openid/store/filesystem'
     
-    use Rack::Session::Cookie
     use OmniAuth::Builder do
       provider :open_id, OpenID::Store::Filesystem.new('/tmp')
       provider :twitter, 'consumerkey', 'consumersecret'
     end
+    
+    enable :sessions
+    enable :run
 
     get '/' do
       <<-HTML
@@ -27,8 +22,7 @@
       HTML
     end
     
-    post '/auth/:name/callback' do
-      auth = request.env['omniauth.auth']
+    get '/auth/:name/callback' do
+      auth = request.env['rack.auth']
       # do whatever you want with the information!
     end
-```
