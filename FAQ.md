@@ -20,6 +20,10 @@ http://127.0.0.1:3000/auth/twitter/callback
 
 OpenId callbacks are sent using POST request, so remember to disable forgery protection for given action, otherwise session will be clobbered by rails.
 
+```
+skip_before_filter :verify_authenticity_token, :only => :create
+```
+
 ## Problems with CA certificates during OpenID request (google, yahoo)
 
 If you see warning like this one:
