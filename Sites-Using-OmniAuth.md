@@ -55,3 +55,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [RubyMonk] (http://rubymonk.com/) - Interactive tutorials for learning Ruby.
 * [IndieAuth] (http://indieauth.com/) - Sign in with your domain name, authenticating against multiple backend authentication providers using OmniAuth.
 * [TestingBot] (http://testingbot.com/) - Online Selenium Grid.
+* [InEx Finance] (https://www.inexfinance.com/) - Simple yet powerful personal finance app that uses OmniAuth for registration, signing in and adding multiple external authentications to profile.
