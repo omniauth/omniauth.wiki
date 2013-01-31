@@ -2,16 +2,26 @@ When utilizing the OpenID and Google Apps strategies with OmniAuth, there are a 
 
 ## Example
 
+Gemfile:
+
+```
+gem 'omniauth-openid'
+gem 'ruby-openid-apps-discovery'
+```
+
 ```ruby
 require 'omniauth-openid'
-require "openid/fetchers"
+require 'openid'
 require 'openid/store/filesystem'
+require 'gapps_openid'
 
 # set the path to your ca file so https calls are verified. (change to wherever your cert lives)
 OpenID.fetcher.ca_file = "#{Rails.root}/config/certs/cacert.pem"
 
+use Rack::Session::Cookie, :secret => 'supers3cr3t'
+
 # provide us with a /auth/admin endpoint to authenticate via Google Apps Auth
-# note how the domain was appended to the identifier url
+# note how the domain was appended to the identifier url.
 use OmniAuth::Builder do
   provider :open_id,  :name => 'admin',
                       :identifier => 'https://google.com/accounts/o8/site-xrds?hd=yourdomain.com',
@@ -19,6 +29,7 @@ use OmniAuth::Builder do
 end
 ```
 
+Google uses its own discovery protocol, that's why we need to use ruby-openid-apps-discovery.
 
 _NOTE: The following information seems to only apply to pre 1.0 versions._
 
