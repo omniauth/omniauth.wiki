@@ -31,6 +31,8 @@ end
 
 Google uses its own discovery protocol, that's why we need to use ruby-openid-apps-discovery.
 
+See [Matt Aimonetti's blog post](http://matt.aimonetti.net/posts/2013/01/30/omniauth-and-google-apps/) for more information (Jan 2013).
+
 _NOTE: The following information seems to only apply to pre 1.0 versions._
 
 ## OpenID Store
