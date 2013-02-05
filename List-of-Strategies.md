@@ -163,3 +163,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Freshbooks](http://developers.freshbooks.com/authentication-2/), some work was done in [this fork](https://github.com/joeharris76/omniauth/commit/4694af72b9549e0490d5efa0da1c46ce845ea36a)
 * [Launchpad](https://help.launchpad.net/API/Hacking)
 * [airbnb](https://www.airbnb.com)
+* [okta](http://www.okta.com)
