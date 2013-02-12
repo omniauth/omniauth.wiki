@@ -12,10 +12,13 @@
 * [Rails, Devise, Omniauth, Heroku, Facebook, Twitter, and Google](http://andrewrdavis.net/2012/01/28/rails-devise-omniauth-heroku-facebook-twitter-and-google/) - Blog post by Andrew Davis
 * [Using multiple omniauth providers with omniauth-identity on the main user model](http://bernardi.me/2012/09/using-multiple-omniauth-providers-with-omniauth-identity-on-the-main-user-model/) - Blog post by Stefano Bernardi
 
-### Examples
+### Example Applications
 * [Completely Logout from Facebook](https://github.com/intridea/omniauth/wiki/Completely-Log-Out-From-Facebook) 
 * [Using Omniauth with 2-Deep Wildcard Routes](http://stackoverflow.com/questions/5931439/rails-3-routing-constraint-and-regex/5931751#5931751)
 * [Example app using Rails 3 + Mongoid + Omniauth](https://github.com/RailsApps/rails3-mongoid-omniauth) by Daniel Kehoe
 * [[Sinatra|Sinatra Example]] - A simple authentication example in Sinatra.
 * Example Omniauth [Provider](https://github.com/joshsoftware/sso-devise-omniauth-provider) and [Client](https://github.com/joshsoftware/sso-devise-omniauth-client) including devise
 * Example [Rails 3.2 + OmniAuth app](https://github.com/jamiew/omniauth-rails-app), configured to work out-of-box with Facebook, GitHub, Twitter, Tumblr, Google, YouTube, Vimeo and more. 
+
+### Related Projects integrating OmniAuth
+* [Socialite](https://github.com/jsmestad/socialite) is a Rails Engine that adds support for managing authentications from multiple OmniAuth providers. It closely mirrors the recommended setup here on the OmniAuth Wiki.
