@@ -1,6 +1,5 @@
 ### Tutorials / Blog Posts
 * [Detailed Tutorial for Rails 3 + Mongoid + Omniauth](https://github.com/RailsApps/rails3-mongoid-omniauth) by Daniel Kehoe
-* [Ruby on Rails CommunityGuides: Omniauth pure - Authentication with Facebook, Google, Google Apps, Twitter, Github, AOL, MyOpenID, ...](http://www.communityguides.eu/articles/16) [March 2011] with demo application on [Github](http://github.com/markusproske/omniauth_pure).
 * [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
 * [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - Announcement post, covers some philosophy behind OmniAuth and brief tech intro.
 * [Railscasts: OmniAuth Screencast Part 1](http://railscasts.com/episodes/235-omniauth-part-1) and [Part 2](http://railscasts.com/episodes/236-omniauth-part-2) - A two-part video walkthrough of installing, configuring and using OmniAuth in existing Rails application.
