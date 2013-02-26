@@ -27,7 +27,7 @@ skip_before_filter :verify_authenticity_token, :only => :create
 ## Problems with CA certificates during OpenID request (google, yahoo)
 
 If you see warning like this one:
-`WARNING: making https request to https://www.google.com/accounts/o8/id?id=someid without verifying server certificate; no CA path was specified`
+> WARNING: making https request to https://www.google.com/accounts/o8/id?id=someid without verifying server certificate; no CA path was specified
 
 You can fix it by adding code to omniauth configuration:
 
