@@ -10,6 +10,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
   <tr><th><a href='https://github.com/arthurnn/omniauth-500px'>500px</a></th><td>Authenticate using the 500px OAuth API.</td><td><a href='/arthurnn'>arthurnn</a></td><td><i>Released</i></td><td>Yes</td></tr>
+  <tr><th><a href='https://github.com/railsjedi/omniauth-angellist'>AngelList</a></th><td>Authenticate using the AngelList OAuth2 API.</td><td><a href='/railsjedi'>railsjedi</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/phuu/omniauth-appnet'>App.net</a></th><td>Authenticate using the App.net OAuth 2 API.</td><td><a href='/phuu'>phuu</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/sandboxws/omniauth-behance'>Behance</a></th><td>Authenticate to Behance using its OAuth2 API.</td><td><a href='/sandboxws'>sandboxws</a></td><td><i>Released</i></td><td>No</td>  </tr>
   <tr><th><a href='https://github.com/mbleigh/omniauth-box'>Box.net</a></th><td>Authenticate using the Box.net REST API.</td><td><a href='/mbleigh'>mbleigh</a></td><td><i>Released</i></td><td>No</td></tr>
