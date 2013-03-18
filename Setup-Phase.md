@@ -60,3 +60,5 @@ class SessionsController < ApplicationController
   end
 end
 ```
+
+**CAVEAT:** When calling through to your app in the setup phase (with `:setup => true` as above), omniauth will use a shallow copy of `request.env` as opposed to the real `request.env`, which could cause problems if you do custom manipulations to the env or expect custom keys/values that you set in the setup phase to be accessible in the request phase. For Rails, also note that your controller callbacks (`before_filters` etc.) will be run, which is probably not what you want (you can run them in the request phase instead).
