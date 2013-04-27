@@ -142,6 +142,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th><td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td><td><a href='https://github.com/skyeagle'>skyeagle</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/tenaciousflea/omniauth-wepay'>WePay</a></th><td>Authenticate with WebPay. </td><td><a href='https://github.com/tenaciousflea'>tenaciousflea</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/tstachl/omniauth-zendesk'>Zendesk</a></th><td>Authenticate a Zendesk user by username and password.</td><td><a href='/tstachl'>Thomas Stachl</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/auth0/ruby-auth0'>Auth0</a></th><td>Authenticate to <a href='http://auth0.com'>Auth0</a> using OAuth2.</td><td><a href='/ezequielm'>ezequielm</a></td><td><i>Released</i></td><td>Yes</td></tr>
   </tbody>
 </table>
 
