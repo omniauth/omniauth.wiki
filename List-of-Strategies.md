@@ -10,6 +10,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
   <tr><th><a href='https://github.com/arthurnn/omniauth-500px'>500px</a></th><td>Authenticate using the 500px OAuth API.</td><td><a href='/arthurnn'>arthurnn</a></td><td><i>Released</i></td><td>Yes</td></tr>
+  <tr><th><a href='https://github.com/wingrunr21/omniauth-amazon'>Amazon</a></th><td>Authenticate using <a href='https://login.amazon.com/'>Login with Amazon</a></td><td><a href='/wingrunr21'>wingrunr21</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/railsjedi/omniauth-angellist'>AngelList</a></th><td>Authenticate using the AngelList OAuth2 API.</td><td><a href='/railsjedi'>railsjedi</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/phuu/omniauth-appnet'>App.net</a></th><td>Authenticate using the App.net OAuth 2 API.</td><td><a href='/phuu'>phuu</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/auth0/ruby-auth0'>Auth0</a></th><td>Authenticate to <a href='http://auth0.com'>Auth0</a> using OAuth2.</td><td><a href='/ezequielm'>ezequielm</a></td><td><i>Released</i></td><td>Yes</td></tr>
