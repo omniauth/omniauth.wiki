@@ -56,3 +56,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [IndieAuth] (http://indieauth.com/) - Sign in with your domain name, authenticating against multiple backend authentication providers using OmniAuth.
 * [TestingBot] (http://testingbot.com/) - Online Selenium Grid.
 * [InEx Finance] (https://www.inexfinance.com/) - Simple yet powerful personal finance app that uses OmniAuth for registration, signing in and adding multiple external authentications to profile.
+* [ValuationUp] (https://www.valuationup.com/) is an online financial analysis & strategy tool for privately-held businesses.
