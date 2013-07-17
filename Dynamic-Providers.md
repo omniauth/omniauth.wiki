@@ -1,6 +1,6 @@
 # Dynamic Providers
 
-If you wish to dynamically set up a provider, the proper way as of 1.0 is to use the setup phase. The setup phase is a Rack endpoint that is called but not rendered to the user before both the request and callback phases of the OmniAuth lifecycle. For instance, if I wanted to dynamically set the `:foo` option on the strategy based on the session, I could do something like this:
+If you wish to dynamically set up a provider, the proper way as of 1.0 is to use the [setup phase](Setup-Phase). The setup phase is a Rack endpoint that is called but not rendered to the user before both the request and callback phases of the OmniAuth lifecycle. For instance, if I wanted to dynamically set the `:foo` option on the strategy based on the session, I could do something like this:
 
 ```ruby
 use OmniAuth::Builder do
