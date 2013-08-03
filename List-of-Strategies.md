@@ -56,6 +56,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/smgt/omniauth-flattr'>Flattr</a></th><td>Authenticate to Flattr using OAuth2.</td><td><a href='/smgt'>smgt</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/timbreitkreutz/omniauth-flickr'>Flickr</a></th><td>Authenticate to Flickr using OAuth.</td><td><a href='/timbreitkreutz'>timbreitkreutz</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-foursquare'>Foursquare</a></th><td>Authenticate to Foursquare using the OAuth 2 Graph API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/fdeschenes/omniauth-freshbooks'>FreshBooks</a></th><td>Authenticate to <a href="http://www.freshbooks.com">FreshBooks</a> using the OAuth API.</td><td><a href='/fdeschenes'>fdeschenes</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/geoloqi/omniauth-geoloqi'>Geoloqi</a></th><td>Authenticate to <a href="http://geoloqi.com">Geoloqi</a> using its OAuth 2 API.</td><td><a href='/kyledrake'>kyledrake</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/JCBarry/omniauth-getglue'>GetGlue</a></th><td>Authenticate to <a href="http://getglue.com/api">GetGlue</a> using its OAuth 1.0a API.</td><td><a href='/JCBarry'>JCBarry</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/intridea/omniauth-github'>GitHub</a></th><td>Authenticate to GitHub using its OAuth 2 API.</td><td><a href='/intridea'>intridea</a></td><td><i>Released</i></td><td>Yes</td></tr>
@@ -188,7 +189,6 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
-* [Freshbooks](http://developers.freshbooks.com/authentication-2/), some work was done in [this fork](https://github.com/joeharris76/omniauth/commit/4694af72b9549e0490d5efa0da1c46ce845ea36a)
 * [Launchpad](https://help.launchpad.net/API/Hacking)
 * [airbnb](https://www.airbnb.com)
 * [okta](http://www.okta.com)
