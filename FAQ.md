@@ -24,6 +24,14 @@ OpenId callbacks are sent using POST request, so remember to disable forgery pro
 skip_before_filter :verify_authenticity_token, :only => :create
 ```
 
+## Rails session is clobbered after callback on Developer strategy
+
+The developer strategy callback is sent using POST request. Disable forgery protection for given action, otherwise session will be clobbered by rails.
+
+```
+skip_before_filter :verify_authenticity_token, :only => :create
+```
+
 ## Problems with CA certificates during OpenID request (google, yahoo)
 
 If you see warning like this one:
