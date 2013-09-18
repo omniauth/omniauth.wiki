@@ -86,7 +86,7 @@ The first two cases are just like a normal sign in process. The final 3 cases oc
 
 Firstly, we need to grab authentication data given to us by the provider which is stored in `request.env[omniauth.auth]`. Then we need to check whether we have an identity which matches this data or create a new one.
 
-How we proceed for here depends on whether the user is already logged in. If they aren't logged in then either they are a brand new user (so we treat their request like a registration) or they already have an account (so we treat this like a login request).
+How we proceed from here depends on whether the user is already logged in. If they aren't logged in then either they are a brand new user (so we treat their request like a registration) or they already have an account (so we treat this like a login request).
 
 If they are logged in then we treat their request like they are trying to link an identity with their account. Either they are trying to link an identity which they have already linked (in which case we should display an error message telling them that) or it is a brand new identity so we go ahead and link it.
 
