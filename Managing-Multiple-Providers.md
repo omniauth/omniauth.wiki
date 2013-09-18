@@ -135,7 +135,7 @@ So at this point, there are a couple of further considerations. Firstly on the s
 
 Secondly, on the not signed in/no user model branch, you may need more registration data from your user than can be provided by your authentication providers. At this point, as I have assumed above, you can redirect them to a new user form and redirect them to this point if they try to access any other part of the app without completing it. Then create the user and log them in again when they have. Otherwise, if no further data is necessary or mandatory, you can go ahead and create a blank user model in the create method and log them straight in.
 
-Finally, a few lose ends. Here is the destroy method for logging users out:
+Finally, a few loose ends. Here is the destroy method for logging users out:
 
 ```ruby
 def destroy
