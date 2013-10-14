@@ -9,6 +9,7 @@ These providers are meant to be used directly by developers to authenticate to v
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
+  <tr><th><a href='https://github.com/dluxemburg/omniauth-23andme'>23andMe</a></th><td>Authenticate using the <a href='https://api.23andme.com/'>23andMe API</a>.</td><td><a href='/dluxemburg'>dluxemburg</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arthurnn/omniauth-500px'>500px</a></th><td>Authenticate using the 500px OAuth API.</td><td><a href='/arthurnn'>arthurnn</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/wingrunr21/omniauth-amazon'>Amazon</a></th><td>Authenticate using <a href='https://login.amazon.com/'>Login with Amazon</a></td><td><a href='/wingrunr21'>wingrunr21</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/railsjedi/omniauth-angellist'>AngelList</a></th><td>Authenticate using the AngelList OAuth2 API.</td><td><a href='/railsjedi'>railsjedi</a></td><td><i>Released</i></td><td>No</td></tr>
