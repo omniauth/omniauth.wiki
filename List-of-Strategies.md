@@ -147,7 +147,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/jamiew/omniauth-tumblr'>Tumblr</a></th><td>Authenticate to the <a href='http://tumblr.com/docs/en/api/v2'>Tumblr</a> OAuth API (v2)</td><td><a href='https://github.com/jamiew'>jamiew</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arunagw/omniauth-twitter'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/Pasta/omniauth-viadeo'>Viadeo</a></th><td>Authenticate to the <a href='http://dev.viadeo.com/'>Viadeo</a> OAuth2 API</td><td><a href='https://github.com/Pasta'>Pasta</a></td><td><i>Released</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/tmilewski/omniauth-venmo'>Venmo</a></th><td>Authenticate to the Venmo OAuth 2 API.</td><td><a href='/tmilewski'>tmilewski</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/tmilewski/omniauth-venmo'>Venmo</a></th><td>Authenticate against the Venmo OAuth 2 API.</td><td><a href='/tmilewski'>tmilewski</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/beanieboi/omniauth-vimeo'>Vimeo</a></th><td>Authenticate to the Vimeo OAuth API.</td><td><a href='/beanieboi'>beanieboi</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jihao/omniauth-weibo'>Weibo</a></th><td>Authenticate a Sina Weibo App using its OAuth 2 API.</td><td><a href='/jihao'>jihao</a></td><td><i>Unreleased</i></td><td>No</td></tr>
@@ -163,6 +163,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th><td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td><td><a href='https://github.com/skyeagle'>skyeagle</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/tenaciousflea/omniauth-wepay'>WePay</a></th><td>Authenticate with WebPay. </td><td><a href='https://github.com/tenaciousflea'>tenaciousflea</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/tstachl/omniauth-zendesk'>Zendesk</a></th><td>Authenticate a Zendesk user by username and password.</td><td><a href='/tstachl'>Thomas Stachl</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/ShiftDock/omniauth-zenpayroll'>ZenPayroll</a></th><td>Authenticate against the ZenPayroll OAuth 2 API.</td><td><a href='/JonMidhir'>JonMidhir</a></td><td><i>Released</i></td><td>No</td></tr>
   </tbody>
 </table>
 
