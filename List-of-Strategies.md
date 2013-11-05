@@ -1,6 +1,6 @@
 This is a list of the strategies that are available for OmniAuth version 1.0 and later. Visit the linked website for additional information about the individual strategies. If you have implemented a strategy and would like to link to it here, feel free!
 
-## Provider Strategies
+## Provider Strategiest
 
 These providers are meant to be used directly by developers to authenticate to various services. *Official* designates that the strategy is maintained by developers of the service itself. If you want to live on the edge and search for strategies that people haven't felt confident enough to post on this list, check out [this RubyGems.org search](https://rubygems.org/search?utf8=%E2%9C%93&query=omniauth-).
 
@@ -141,6 +141,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href="https://github.com/tallgreentree/omniauth-37signals">37signals</a></th><td>A strategy for authenticating to 37signals using its OAuth 2 API.</td><td><a href="/tallgreentree">tallgreentree</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/reu/omniauth-steam'>Steam</a></th><td>Authenticate to Steam using its OpenID API.</td><td><a href='/reu'>reu</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jrichardlai/omniauth-taskrabbit'>TaskRabbit</a></th><td>Authenticate to TaskRabbit using its OAuth 2 API.</td><td><a href='/jrichardlai'>jrichardlai</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/Ticketbud/omniauth-ticketbud'>Ticketbud</a></th><td>Authenticate to Ticketbud using its OAuth 2 API.</td><td><a href='/Ticketbud'>Ticketbud</a></td><td><i>Released</i></td><td>Yes</td></tr>
 <tr><th><a href='https://github.com/JCBarry/omniauth-tradeking'>TradeKing</a></th><td>Authenticate to the <a href='http://developers.tradeking.com'>TradeKing</a> API</td><td><a href='https://github.com/spagalloco'>spagalloco</a>, <a href='https://github.com/JCBarry'>JCBarry</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/joshrowley/omniauth-trello'>Trello</a></th><td>Authenticate to the Trello API</td><td><a href='https://github.com/joshrowley'>joshrowley</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/troopswap/omniauth-troopid'>Troop ID</a></th><td>Authenticate to Troop ID using its OAuth 2 API.</td><td><a href='https://github.com/troopswap'>troopswap</a></td><td><i>Released</i></td><td>Yes</td></tr>
