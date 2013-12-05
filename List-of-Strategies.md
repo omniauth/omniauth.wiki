@@ -209,3 +209,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
 * [Twitch.TV](https://github.com/justintv/twitch-api)
 * SSL Client Certificates: [Apache](https://httpd.apache.org/docs/2.2/ssl/ssl_howto.html#accesscontrol), [nginx](https://gist.github.com/mtigas/952344)
+* [OpenAM] (http://openam.forgerock.org/)
