@@ -21,7 +21,7 @@ class Identity < ActiveRecord::Base
   belongs_to :user
 
   def self.find_with_omniauth(auth)
-    find_by_provider_and_uid(auth['provider'], auth['uid'])
+    where provider: auth['provider'], uid: auth['uid']
   end
 
   def self.create_with_omniauth(auth)
@@ -59,7 +59,7 @@ class ApplicationController < ActionController::Base
   protected
 
   def current_user
-    @current_user ||= User.find_by_id(session[:user_id])
+    @current_user ||= User.where(id: session[:user_id])
   end
 
   def signed_in?
