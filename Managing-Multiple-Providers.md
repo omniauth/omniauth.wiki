@@ -37,8 +37,8 @@ Next we need to handle logging in and logging out. This is managing session data
 ```ruby
 # config/routes.rb
 YourAppName::Application.routes.draw do
-  match '/auth/:provider/callback', to: 'sessions#create'
-  match '/logout', to: 'sessions#destroy'
+  match '/auth/:provider/callback', to: 'sessions#create', via: [:get, :post]
+  match '/logout', to: 'sessions#destroy', via: [:get, :post]
 end
 
 # app/controllers/sessions_controller.rb
@@ -84,7 +84,7 @@ Now to login, all a user needs to do is go to `/auth/provider` and they will get
 
 The first two cases are just like a normal sign in process. The final 3 cases occur because we are allowing multiple providers and they can be tricky to handle.
 
-Firstly, we need to grab authentication data given to us by the provider which is stored in `request.env[omniauth.auth]`. Then we need to check whether we have an identity which matches this data or create a new one.
+Firstly, we need to grab authentication data given to us by the provider which is stored in `request.env['omniauth.auth']`. Then we need to check whether we have an identity which matches this data or create a new one.
 
 How we proceed from here depends on whether the user is already logged in. If they aren't logged in then either they are a brand new user (so we treat their request like a registration) or they already have an account (so we treat this like a login request).
 
