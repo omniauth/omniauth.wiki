@@ -1,6 +1,6 @@
 This is a list of the strategies that are available for OmniAuth version 1.0 and later. Visit the linked website for additional information about the individual strategies. If you have implemented a strategy and would like to link to it here, feel free!
 
-## Provider Strategiest
+## Provider Strategies
 
 These providers are meant to be used directly by developers to authenticate to various services. *Official* designates that the strategy is maintained by developers of the service itself. If you want to live on the edge and search for strategies that people haven't felt confident enough to post on this list, check out [this RubyGems.org search](https://rubygems.org/search?utf8=%E2%9C%93&query=omniauth-).
 
