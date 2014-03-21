@@ -9,6 +9,7 @@
 * [Easy Rails OAuth integration testing with OmniAuth](http://blog.zerosum.org/2011/03/19/easy-rails-outh-integration-testing.html) - A blog post detailing how to test authentication workflow with Capybara
 * [Dynamically Requesting Facebook Permissions with OmniAuth](http://www.mikepackdev.com/blog_posts/2-Dynamically-Requesting-Facebook-Permissions-with-OmniAuth) - Detailed explanation on dynamically setting Facebook permissions within the Setup Phase
 * [Using multiple omniauth providers with omniauth-identity on the main user model](http://bernardi.me/2012/09/using-multiple-omniauth-providers-with-omniauth-identity-on-the-main-user-model/) - Blog post by Stefano Bernardi
+* [Writing a Non-Gemified Strategy for Omniauth](http://www.polyglotprogramminginc.com/writing-a-non-gemified-strategy-for-omniauth/) - Blog post by Lance Gleason of Polyglot Programming LLC.
 
 ### Example Applications
 * [Completely Logout from Facebook](https://github.com/intridea/omniauth/wiki/Completely-Log-Out-From-Facebook) 
