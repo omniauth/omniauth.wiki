@@ -148,7 +148,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/nashby/omniauth-stackexchange'>StackExchange</a></th><td>Authenticate to StackExchange's API.</td><td><a href='/nashby'>nashby</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/thogg4/omniauth-strava'>Strava</a></th><td>Authenticate to Stravas OAuth2 API.</td><td><a href='/thogg4'>thogg4</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/isaacsanders/omniauth-stripe-connect'>Stripe Connect</a></th>
-    <td><Authenticate to Stripe Connect using OAuth2.</td>
+    <td>Authenticate to Stripe Connect using OAuth2.</td>
     <td><a href='https://github.com/isaacsanders'>isaacsanders</a></td>
     <td><i>Released</i></td>
     <td>No</td></tr>
