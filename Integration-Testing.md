@@ -48,7 +48,7 @@ When you try to test the OmniAuth, you need to set two env variables, see the sa
 
 ```ruby
 before do 
-  request.env["devise.mapping"] = Devise.mappings[:user] 
+  request.env["devise.mapping"] = Devise.mappings[:user] # If using Devise
   request.env["omniauth.auth"] = OmniAuth.config.mock_auth[:twitter] 
 end
 ```
