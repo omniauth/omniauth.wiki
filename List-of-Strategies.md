@@ -49,6 +49,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/Zeeraw/omniauth-deviantart'>DeviantART</a></th><td>Authenticate with DeviantART through their oAuth 2 API to gain access to <a href='sta.sh'>sta.sh</a></td><td><a href='https://github.com/Zeeraw'>Zeeraw</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/Do/omniauth-do'>Do</a></th><td>Authenticate to the <a href="https://do.com">Do</a> oAuth 2 API.</td><td><a href='https://github.com/arbales'>arbales</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/huyha85/omniauth-doximity'>Doximity</a></th><td>Authenticate to the <a href="https://www.doximity.com">Doximity</a> oAuth 2 API.</td><td><a href='https://github.com/huyha85'>huyha85</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/adamjspooner/omniauth-dribbble'>Dribbble</a></th><td>Authenticate to the <a href="https://www.dribbble.com">Dribbble</a> oAuth 2 API.</td><td><a href='https://github.com/adamjspooner'>adamjspooner</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jeffersongirao/omniauth-dwolla'>Dwolla</a></th><td>Authenticate to <a href='https://www.dwolla.com/developers'>Dwolla</a> using its OAuth 2 API.</td><td><a href='/jeffersongirao'>jeffersongirao</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/spagalloco/omniauth-dropbox'>Dropbox</a></th><td>Authenticate to the <a href='https://www.dropbox.com/developers'>Dropbox</a> REST API (v1).</td><td><a href='/spagalloco'>spagalloco</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/TheGiftsProject/omniauth-ebay'>eBay</a></th><td>Authenticates to <a href='http://developer.ebay.com/DevZone/open-ebay-apps/Concepts/OpeneBayUGDev.html'>eBay</a>'s Open Apps API</td><td><a href='https://github.com/TheGiftsProject'>TheGiftsProject</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -234,4 +235,3 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
 * SSL Client Certificates: [Apache](https://httpd.apache.org/docs/2.2/ssl/ssl_howto.html#accesscontrol), [nginx](https://gist.github.com/mtigas/952344)
 * [OpenAM] (http://openam.forgerock.org/)
-* [Dribbble](http://www.dribbble.com)
