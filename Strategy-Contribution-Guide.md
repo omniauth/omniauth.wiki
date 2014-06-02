@@ -139,5 +139,6 @@ When you are ready to release your strategy for others to use, the best way to d
 * If your strategy has a filename that can't be turned into a class through simple substitution (for example `oauth` should camelize to `OAuth` not `Oauth`) you will need to add a custom camelization rule to OmniAuth like so: `OmniAuth.config.add_camelization('oauth', 'OAuth')`. This will make your strategy usable in `OmniAuth::Builder` via the `provider :your_strategy` convenience implementation.
 * OmniAuth follows semantic versioning, so you can depend on any release in the major version you're developing off of (for example, `gem.add_dependency 'omniauth', '~> 1.0').
 * As stated above, it is strongly preferred that you use `faraday` for an HTTP client, `multi_json` for JSON parsing/encoding and `multi_xml` for XML parsing/encoding.
+* You can use the [omniauth-test-harness](https://github.com/PracticallyGreen/omniauth-test-harness), a simple Ruby on Rails 4 application, to test the strategy.
 
 Of course a great way to see how strategies are packaged up is to look at existing gems (for example, [omniauth-oauth](https://github.com/intridea/omniauth-oauth) or [omniauth-identity](https://github.com/intridea/omniauth-identity)).
