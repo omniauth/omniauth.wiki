@@ -148,6 +148,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/BirdBox/omniauth-smugmug'>SmugMug</a></th><td>Authentication to <a href="http://api.smugmug.com">SmugMug</a>'s API using OAuth.</td><td><a href='/BirdBox'>Birdbox</a></td><td><i>Released</i></td><td>No</td></tr>
  <tr><th><a href='https://github.com/ging/omniauth-socialstream'>Social Stream</a></th><td>Authenticate to any website built with <a href="http://social-stream.dit.upm.es">Social Stream</a> using OAuth2.</td><td><a href='/atd'>atd</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/soundcloud/omniauth-soundcloud'>SoundCloud</a></th><td>Authenticate to SoundCloud's API.</td><td><a href='/soundcloud'>soundcloud</a></td><td><i>Released</i></td><td>Yes</td></tr>
+<tr><th><a href='https://github.com/fliiiix/omniauth-soup'>Soup.io</a></th><td>Authenticate to Soup's API  using OAuth 1.0 A.</td><td><a href='/fliiiix'>fliiiix</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/nashby/omniauth-stackexchange'>StackExchange</a></th><td>Authenticate to StackExchange's API.</td><td><a href='/nashby'>nashby</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/thogg4/omniauth-strava'>Strava</a></th><td>Authenticate to Stravas OAuth2 API.</td><td><a href='/thogg4'>thogg4</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/isaacsanders/omniauth-stripe-connect'>Stripe Connect</a></th>
