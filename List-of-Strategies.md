@@ -131,6 +131,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/opinionage/omniauth-opinionage'>Opinionage</a></th><td>OAuth2 strategy to  authenticate to Opinionage.</td><td><a href='/opinionage'>opinionage</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/bengler/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
 <tr><th><a href='https://github.com/datariot/omniauth-paypal'>PayPal</a></th><td>Strategy for PayPal Access identity using OAuth</td><td><a href='/datariot'>datariot</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/groupbuddies/omniauth-paymill'>Paymill</a></th><td>Strategy for Paymill Connect using OAuth</td><td><a href='/zamith'>zamith</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/zef/omniauth-photobucket'>Photobucket</a></th><td>Authenticate to Photobucket using OAuth.</td><td><a href='/zef'>zef</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/arunagw/omniauth-picplz'>Picplz</a></th><td>Strategy for auth to Picplz</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/jot/omniauth-pinterest/'>Pinterest</a></th><td>Strategy for auth to Pinterest</td><td><a href='/jot'>jot</a></td><td><i>Released</i></td><td>No</td></tr>
