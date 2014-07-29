@@ -69,7 +69,7 @@ class ApplicationController < ActionController::Base
 
   def current_user=(user)
     @current_user = user
-    session[:user_id] = user.nil? ? user : user.id
+    session[:user_id] = user.nil? ? nil : user.id
   end
 end
 ```
