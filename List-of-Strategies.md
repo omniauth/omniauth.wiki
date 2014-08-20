@@ -185,6 +185,7 @@ These providers are meant to be used directly by developers to authenticate to v
     <td><i>Released</i></td>
     <td>No</td></tr>  
 <tr><th><a href='https://github.com/arunagw/omniauth-twitter'>Twitter</a></th><td>Authenticate to Twitter using its OAuth 1.0a API.</td><td><a href='/arunagw'>arunagw</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/tmilewski/omniauth-uber'>Uber</a></th><td>Authenticate to Uber using its OAuth 2 API.</td><td><a href='/tmilewski'>tmilewski</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/Pasta/omniauth-viadeo'>Viadeo</a></th><td>Authenticate to the <a href='http://dev.viadeo.com/'>Viadeo</a> OAuth2 API</td><td><a href='https://github.com/Pasta'>Pasta</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/tmilewski/omniauth-venmo'>Venmo</a></th><td>Authenticate against the Venmo OAuth 2 API.</td><td><a href='/tmilewski'>tmilewski</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/beanieboi/omniauth-vimeo'>Vimeo</a></th><td>Authenticate to the Vimeo OAuth API.</td><td><a href='/beanieboi'>beanieboi</a></td><td><i>Released</i></td><td>No</td></tr>
