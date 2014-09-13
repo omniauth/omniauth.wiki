@@ -167,7 +167,7 @@ These providers are meant to be used directly by developers to authenticate to v
     <td><a href='https://github.com/isaacsanders'>isaacsanders</a></td>
     <td><i>Released</i></td>
     <td>No</td></tr>
-<tr><th><a href='https://github.com/richardvanhook/omniauth-salesforce'>salesforce</a></th><td>Authenticate to salesforce using it's OAuth 2 API.</td><td><a href='/richardvanhook'>richardvanhook</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/realdoug/omniauth-salesforce'>salesforce</a></th><td>Authenticate to salesforce using it's OAuth 2 API.</td><td><a href='/richardvanhook'>richardvanhook</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/Svpply/omniauth-svpply'>Svpply</a></th><td>Authenticate to Svpply using it's OAuth 2 API.</td><td><a href='/svpply'>Svpply</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href="https://github.com/tallgreentree/omniauth-37signals">37signals</a></th><td>A strategy for authenticating to 37signals using its OAuth 2 API.</td><td><a href="/tallgreentree">tallgreentree</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/reu/omniauth-steam'>Steam</a></th><td>Authenticate to Steam using its OpenID API.</td><td><a href='/reu'>reu</a></td><td><i>Released</i></td><td>No</td></tr>
