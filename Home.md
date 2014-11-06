@@ -8,8 +8,8 @@ OmniAuth is a Ruby authentication framework aimed to abstract away the difficult
 To use OmniAuth in a project with a Gemfile, just add each of the strategies you want to use individually:
 
 ```ruby
-gem 'omniauth-github', :git => 'git://github.com/intridea/omniauth-github.git'
-gem 'omniauth-openid', :git => 'git://github.com/intridea/omniauth-openid.git'
+gem 'omniauth-github', :github => 'intridea/omniauth-github'
+gem 'omniauth-openid', :github => 'intridea/omniauth-openid'
 ```
 
 Now you can use the `OmniAuth::Builder` Rack middleware to build up your list of OmniAuth strategies for use in your application:
