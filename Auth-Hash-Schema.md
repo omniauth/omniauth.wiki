@@ -18,6 +18,8 @@ OmniAuth will always return a hash of information after authenticating with an e
 * `credentials` - If the authenticating service provides some kind of access token or other credentials upon authentication, these are passed through here.
   * `token` - Supplied by OAuth and OAuth 2.0 providers, the access token.
   * `secret` - Supplied by OAuth providers, the access token secret.
+  * `expires` - Boolean indicating whether the access token has an expiry date
+  * `expires_at` - Timestamp of the expiry time. Facebook and Google Plus return this. Twitter, LinkedIn don't.
 * `extra` - Contains extra information returned from the authentication provider. May be in provider-specific formats.
   * `raw_info` - A hash of all information gathered about a user in the format it was gathered. For example, for Twitter users this is a hash representing the JSON hash returned from the Twitter API.
 
