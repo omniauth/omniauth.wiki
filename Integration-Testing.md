@@ -42,6 +42,14 @@ OmniAuth.config.mock_auth[:twitter] = :invalid_credentials
 
 You will be redirected back to /auth/failure?message=invalid_credentials
 
+## Cleanup
+
+In between tests, you probably want to reset OmniAuth to a consistent state. In your test-suite-wide configuration (e.g. in `setup` or `before(:each)`), run
+
+```ruby
+OmniAuth.config.mock_auth[:twitter] = nil
+```
+
 ## Setting up the controller
 
 When you try to test the OmniAuth, you need to set two env variables, see the sample below using RSpec and Twitter OmniAuth:
