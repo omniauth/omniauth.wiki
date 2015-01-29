@@ -11,6 +11,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tbody>
   <tr><th><a href='https://github.com/dluxemburg/omniauth-23andme'>23andMe</a></th><td>Authenticate using the <a href='https://api.23andme.com/'>23andMe API</a>.</td><td><a href='/dluxemburg'>dluxemburg</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/arthurnn/omniauth-500px'>500px</a></th><td>Authenticate using the 500px OAuth API.</td><td><a href='/arthurnn'>arthurnn</a></td><td><i>Released</i></td><td>Yes</td></tr>
+  <tr><th><a href='https://github.com/rikkipitt/omniauth-affinitylive'>AffinityLive</a></th><td>Authenticate using <a href='https://affinitylive.com/'>Login with AffinityLive</a></td><td><a href='/rikkipitt'>Rikki Pitt</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/wingrunr21/omniauth-amazon'>Amazon</a></th><td>Authenticate using <a href='https://login.amazon.com/'>Login with Amazon</a></td><td><a href='/wingrunr21'>wingrunr21</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/railsjedi/omniauth-angellist'>AngelList</a></th><td>Authenticate using the AngelList OAuth2 API.</td><td><a href='/railsjedi'>railsjedi</a></td><td><i>Released</i></td><td>No</td></tr>
  <tr><th><a href='https://github.com/pianosnake/omniauth-aol'>Aol/AIM</a></th><td>Authenticate using the AOL OAuth2 API.</td><td><a href='/pianosnake'>pianosnake</a></td><td><i>Released</i></td><td>No</td></tr>
