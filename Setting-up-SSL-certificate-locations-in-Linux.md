@@ -29,6 +29,26 @@ Ensure that any Facebook permissions you require are in the same hash as `:clien
 
 On Fedora and CentOS, use `/etc/pki/tls/certs/ca-bundle.crt` instead, or find your system path with `openssl version -a`.
 
+## Full options available from Faraday
+
+It seems that Faraday's documentation regarding what options exist around it's SSL configuration is fairly sparse. The following options might be useful when you need to customize your SSL setup:
+
+```
+ca_file      (e.g., /usr/lib/ssl/certs/ca-certificates.crt)
+ca_path      (e.g., /usr/lib/ssl/certs)
+cert_store
+client_cert
+client_key
+certificate
+private_key
+verify
+verify_mode
+verify_depth
+version
+```
+
+Many developers have indicated that having just the ca_path setting is often not enough. Make sure you've tried to add full paths for ca_file, client_cert, and client_key as a starting point if ca_path is insufficient.
+
 ##Solutions to avoid
 
 Some online posts suggest disabling SSL with a command similar to the following: 
