@@ -40,7 +40,15 @@ If you set a provider's mock to a symbol instead of a hash, it will fail with th
 OmniAuth.config.mock_auth[:twitter] = :invalid_credentials
 ```
 
-You will be redirected back to /auth/failure?message=invalid_credentials
+You will be redirected back to /auth/failure?message=invalid_credentials.
+
+By default Omniauth will raise an exception in development and test for invalid credentials. If you'd like to be redirected to the `/auth/failure` endpoint in those environments include this code:
+
+```
+OmniAuth.config.on_failure = Proc.new { |env|
+  OmniAuth::FailureEndpoint.new(env).redirect_to_failure
+}
+```
 
 ## Cleanup
 
