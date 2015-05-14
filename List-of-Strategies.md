@@ -140,7 +140,7 @@ These providers are meant to be used directly by developers to authenticate to v
   <tr><th><a href='https://github.com/sozialhelden/omniauth-osm'>OpenStreetMap</a></th><td>A strategy for authenticating to OpenStreetMap.</td><td><a href='/sozialhelden'>sozialhelden</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/opinionage/omniauth-opinionage'>Opinionage</a></th><td>OAuth2 strategy to  authenticate to Opinionage.</td><td><a href='/opinionage'>opinionage</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/bengler/omniauth-origo'>Origo</a></th><td>Authenticate to Origo.no using its OAuth 2 API.</td><td><a href='/skogsmaskin'>skogsmaskin</a></td><td><i>Unreleased</i></td><td>Yes</td></tr>
-  <tr><th><a href='https://github.com/outrightmental/omniauth-outrightmental'>Outright Mental</a></th><td>Authenticate to [Outright Mental Inc](http://www.outrightmental.com/) using OAuth 2.0 API.</td><td><a href='/outrightmental'>outrightmental</a></td><td><i>Released</i></td><td>Yes</td></tr>
+  <tr><th><a href='https://github.com/outrightmental/omniauth-outrightmental'>Outright Mental</a></th><td>Authenticate to <a href="http://www.outrightmental.com/" target="_blank">Outright Mental Inc</a> using OAuth 2.0 API.</td><td><a href='/outrightmental'>outrightmental</a></td><td><i>Released</i></td><td>Yes</td></tr>
 <tr>
   <th><a href="https://github.com/KentoMoriwaki/omniauth-path">Path</a></th><td>Authenticate tot Path using its OAuth 2 API.</td><td><a href="/KentoMoriwaki">KentoMoriwaki</a></td><td><i>Released</i></td><td>No</td>
 </tr>
