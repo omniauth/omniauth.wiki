@@ -137,6 +137,8 @@ These providers are meant to be used directly by developers to authenticate to v
 <tr><th><a href='https://github.com/spagalloco/omniauth-netflix'>Netflix</a></th><td>Authenticate to Netflix using its OAuth 1.0a API.</td><td><a href='/spagalloco'>spagalloco</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/naszaklasa/omniauth-nk'>nk.pl</a></th><td>Authenticate to nk.pl using OAuth2/OAuth API.</td><td><a href='/naszaklasa'>Nasza Klasa Sp. z o.o.</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/incubus/omniauth-odnoklassniki'>Odnoklassniki</a></th><td>Authenticate to Odnoklassniki using its OAuth 2.0 API.</td><td><a href='/incubus'>incubus</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/simi/omniauth-office365'>Office 365</a></th><td>Authenticate to Office 365 using its OAuth 2.0 API.</td><td><a href='/simi'>simi</a></td><td><i>Released</i></td><td>No</td></tr>
+
   <tr><th><a href='https://github.com/RodrigoAyala/omniauth-ohloh'>Ohloh</a></th><td>Strategy for auth to Ohloh using it's OAuth 1.0a API.</td><td><a href='/RodrigoAyala'>RodrigoAyala</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/sozialhelden/omniauth-osm'>OpenStreetMap</a></th><td>A strategy for authenticating to OpenStreetMap.</td><td><a href='/sozialhelden'>sozialhelden</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/opinionage/omniauth-opinionage'>Opinionage</a></th><td>OAuth2 strategy to  authenticate to Opinionage.</td><td><a href='/opinionage'>opinionage</a></td><td><i>Released</i></td><td>Yes</td></tr>
