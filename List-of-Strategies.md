@@ -274,6 +274,7 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Diaspora*] (http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
 * [airbnb](https://www.airbnb.com)
 * [okta](http://www.okta.com)
+* [OneLogin](https://www.onelogin.com/resources/saml-toolkits)
 * [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
 * SSL Client Certificates: [Apache](https://httpd.apache.org/docs/2.2/ssl/ssl_howto.html#accesscontrol), [nginx](https://gist.github.com/mtigas/952344)
 * [OpenAM] (http://openam.forgerock.org/)
