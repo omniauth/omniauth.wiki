@@ -281,4 +281,5 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
 * SSL Client Certificates: [Apache](https://httpd.apache.org/docs/2.2/ssl/ssl_howto.html#accesscontrol), [nginx](https://gist.github.com/mtigas/952344)
 * [OpenAM] (http://openam.forgerock.org/)
+* [IdentityServer] (https://identityserver.github.io)
 * a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
