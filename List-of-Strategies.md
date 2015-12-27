@@ -192,8 +192,10 @@ These providers are meant to be used directly by developers to authenticate to v
  <tr><th><a href='https://github.com/ging/omniauth-socialstream'>Social Stream</a></th><td>Authenticate to any website built with <a href="http://social-stream.dit.upm.es">Social Stream</a> using OAuth2.</td><td><a href='/atd'>atd</a></td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/soundcloud/omniauth-soundcloud'>SoundCloud</a></th><td>Authenticate to SoundCloud's API.</td><td><a href='/soundcloud'>soundcloud</a></td><td><i>Released</i></td><td>Yes</td></tr>
 <tr><th><a href='https://github.com/fliiiix/omniauth-soup'>Soup.io</a></th><td>Authenticate to Soup's API  using OAuth 1.0 A.</td><td><a href='/fliiiix'>fliiiix</a></td><td><i>Released</i></td><td>No</td></tr>
-<tr><th><a href='https://github.com/icoretech/omniauth-spotify'>Spotify</a></th><td>Authenticate to Spotify’s Web API using OAuth 2</td><td><a href=‘/icoretech’>iCoreTech, Inc.</a></td><td><i>Released</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/nashby/omniauth-stackexchange'>StackExchange</a></th><td>Authenticate to StackExchange's API.</td><td><a href='/nashby'>nashby</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/icoretech/omniauth-spotify'>Spotify</a></th><td>Authenticate to Spotify’s Web API 
+using OAuth 2</td><td><a href=‘/icoretech’>iCoreTech, Inc.</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/mauroc/omniauth-squiddio'>sQuiddio</a></th><td>Authenticate to sQuiddio's Web API using OAuth 2</td><td><a href=‘http://squidd.io’>sQuiddio</a></td><td><i>Released</i></td><td>No</td></tr>
+<tr><th><a href='https://github.com/nashby/omniauth-stackexchange'>StackExchange</a></th><td>Authenticate to StackExchange's API.</td><td><a href='/nashby'>nashby</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/TheCodeDeli/omniauth-stagebloc'>StageBloc</a></th><td>Authenticate to <a href="https://stagebloc.com">StageBloc</a> through <a href="https://stagebloc.com/developers/api/v1/authentication">OAuth 2</a>.</td><td><a href='/TheCodeDeli'>TheCodeDeli</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/thogg4/omniauth-strava'>Strava</a></th><td>Authenticate to Stravas OAuth2 API.</td><td><a href='/thogg4'>thogg4</a></td><td><i>Released</i></td><td>No</td></tr>
 <tr><th><a href='https://github.com/isaacsanders/omniauth-stripe-connect'>Stripe Connect</a></th>
