@@ -15,11 +15,11 @@ Once you have enabled test mode, all requests to OmniAuth will be short circuite
 The `mock_auth` configuration allows you to set per-provider (or default) authentication hashes to return during integration testing. You can set it like so:
 
 ```ruby
-    OmniAuth.config.mock_auth[:twitter] = OmniAuth::AuthHash.new({
-      :provider => 'twitter',
-      :uid => '123545'
-      # etc.
-    })
+OmniAuth.config.mock_auth[:twitter] = OmniAuth::AuthHash.new({
+  :provider => 'twitter',
+  :uid => '123545'
+  # etc.
+})
 ```
 
 You can set the `:default` key to return a hash for providers that haven't been specified. Once you set the mock auth hash and turn on test mode, all requests to OmniAuth will return an auth hash from the mock.
@@ -81,11 +81,11 @@ end
 This prevents the route error, see the sample below
 
 ```ruby
-  Failure/Error: get :twitter
-  AbstractController::ActionNotFound:
-    Could not find devise mapping for path "/users/auth/twitter/callback".
-    Maybe you forgot to wrap your route inside the scope block? For example:
-      devise_scope :user do
-        match "/some/route" => "some_devise_controller"
-      end
+Failure/Error: get :twitter
+AbstractController::ActionNotFound:
+  Could not find devise mapping for path "/users/auth/twitter/callback".
+  Maybe you forgot to wrap your route inside the scope block? For example:
+    devise_scope :user do
+      match "/some/route" => "some_devise_controller"
+    end
 ```
