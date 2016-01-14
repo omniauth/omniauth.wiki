@@ -5,7 +5,7 @@ OmniAuth has some facilities for mocking its authentication flow when you are pe
 You can turn on "test mode" for OmniAuth like so:
 
 ```ruby
-    OmniAuth.config.test_mode = true
+OmniAuth.config.test_mode = true
 ```
 
 Once you have enabled test mode, all requests to OmniAuth will be short circuited to use the mock authentication hash as described below. A request to `/auth/provider` will redirect immediately to `/auth/provider/callback`.
