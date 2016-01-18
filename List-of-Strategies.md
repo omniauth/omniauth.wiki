@@ -230,7 +230,7 @@ using OAuth 2</td><td><a href=‘/icoretech’>iCoreTech, Inc.</a></td><td><i>Re
   <tr><th><a href='https://github.com/beanieboi/omniauth-vimeo'>Vimeo</a></th><td>Authenticate to the Vimeo OAuth API.</td><td><a href='/beanieboi'>beanieboi</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/Sharevari-Inc/omniauth-vk'>Vk</a></th><td>Authorization OmniAuth strategy for <a href='https://vk.com'>vk.com</a></td><td><a href='/Sharevari-Inc'>Sharevari-Inc</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th><td>Authenticate to Vkontakte using its OAuth 2 API.</td><td><a href='/mamantoha'>mamantoha</a></td><td><i>Released</i></td><td>No</td></tr>
-  <tr><th><a href='https://github.com/skinnyworm/omniauth-wechat-oauth2'>Wechat</a></th><td>Authenticate Wehcat user using OAuth 2 API.</td><td><a href='/skinnyworm'>skinnyworm</a></td><td><i>Released</i></td><td>No</td></tr>
+  <tr><th><a href='https://github.com/skinnyworm/omniauth-wechat-oauth2'>Wechat</a></th><td>Authenticate Wechat user using OAuth 2 API.</td><td><a href='/skinnyworm'>skinnyworm</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/jihao/omniauth-weibo'>Weibo</a></th><td>Authenticate a Sina Weibo App using its OAuth 2 API.</td><td><a href='/jihao'>jihao</a></td><td><i>Unreleased</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/beenhero/omniauth-weibo-oauth2'>Weibo OAuth2</a></th><td>Authenticate to Sina Weibo using its OAuth 2 API.</td><td><a href='https://github.com/beenhero'>beenhero</a></td><td><i>Released</i></td><td>No</td></tr>
   <tr><th><a href='https://github.com/joel/omniauth-windowslive'>Windows Live ID</a></th><td>Authenticate to Windows Live ID using the OAuth 2 API.</td><td><a href='/joel'>joel</a></td><td><i>Released</i></td><td>No</td></tr>
@@ -278,7 +278,6 @@ These strategies are meant to be used by people building their own strategies to
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
 * [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
-* [Wechat](http://dev.wechatapp.com/document/api/timeline/)
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
 * [Kaixin001](http://www.kaixin001.com/)
