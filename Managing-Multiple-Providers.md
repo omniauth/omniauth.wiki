@@ -12,7 +12,7 @@ class User < ActiveRecord::Base
   has_many :identities
 
   def self.create_with_omniauth(info)
-    create(name: info['name'])
+    create(email: info['email'])
   end
 end
    
@@ -25,7 +25,8 @@ class Identity < ActiveRecord::Base
   end
 
   def self.create_with_omniauth(auth)
-    create(uid: auth['uid'], provider: auth['provider'])
+    user = User.create_with_omniauth(auth['info'])
+    user.identities.create(uid: auth['uid'], provider: auth['provider'])
   end
 end
 ```
@@ -151,8 +152,10 @@ You'll also need some migrations:
 ```ruby
 class CreateUsers < ActiveRecord::Migration
   def change
-    create_table :users
-  end
+    create_table :users do |t|
+      t.string :email
+
+      t.timestamps
 end
 
 class CreateIdentities < ActiveRecord::Migration
