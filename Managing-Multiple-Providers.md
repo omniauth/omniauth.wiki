@@ -171,14 +171,3 @@ class CreateIdentities < ActiveRecord::Migration
   end
 end
 ```
-
-in Rails 5.0.0.beta2, it's going tobe like this:
-
-```ruby
-class CreateUsers < ActiveRecord::Migration[5.0]
-```
-and this 
-
-```ruby
-class User < ApplicationRecord
-```
