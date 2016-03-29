@@ -114,7 +114,7 @@ def create
       # The identity is not associated with the current_user so lets 
       # associate the identity
       @identity.user = current_user
-      @identity.save()
+      @identity.save
       redirect_to root_url, notice: "Successfully linked that account!"
     end
   else
