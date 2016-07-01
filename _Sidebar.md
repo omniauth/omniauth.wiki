@@ -12,7 +12,7 @@
 * [[Strategy Contribution Guide]]
 * [[Adapting Strategies for 1.0]]
 
-**Project Resources
+**Project Resources**
 * [[Changelog]]
 * [[Philosophy]]
 * [Mailing List](http://groups.google.com/group/omniauth)
