@@ -110,7 +110,7 @@ end
 
 info do
   options.fields.inject({}) do |hash, field|
-    hash[field] = request.params[field]
+    hash[field] = request.params[field.to_s]
     hash
   end
 end
