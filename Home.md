@@ -1,4 +1,4 @@
-![OmniAuth Logo](http://intridea.github.io/omniauth/img/logo.png)
+![OmniAuth Logo](http://omniauth.github.io/omniauth/img/logo.png)
 
 
 OmniAuth is a Ruby authentication framework aimed to abstract away the difficulties of working with various types of authentication providers. It is meant to be hooked up to just about any system, from social networks to enterprise systems to simple username and password authentication.
@@ -8,8 +8,8 @@ OmniAuth is a Ruby authentication framework aimed to abstract away the difficult
 To use OmniAuth in a project with a Gemfile, just add each of the strategies you want to use individually:
 
 ```ruby
-gem 'omniauth-github', :github => 'intridea/omniauth-github'
-gem 'omniauth-openid', :github => 'intridea/omniauth-openid'
+gem 'omniauth-github', github: 'intridea/omniauth-github'
+gem 'omniauth-openid', github: 'intridea/omniauth-openid'
 ```
 
 Now you can use the `OmniAuth::Builder` Rack middleware to build up your list of OmniAuth strategies for use in your application:
@@ -17,7 +17,7 @@ Now you can use the `OmniAuth::Builder` Rack middleware to build up your list of
 ```ruby
 use OmniAuth::Builder do
   provider :github, ENV['GITHUB_KEY'], ENV['GITHUB_SECRET']
-  provider :openid, :store => OpenID::Store::Filesystem.new('/tmp')
+  provider :openid, store: OpenID::Store::Filesystem.new('/tmp')
 end
 ```
 
@@ -27,7 +27,7 @@ When using OmniAuth in a Rails application you can add it to your middleware:
 Rails.application.config.middleware.use OmniAuth::Builder do
   require 'openid/store/filesystem' 
   provider :github, ENV['GITHUB_KEY'], ENV['GITHUB_SECRET']
-  provider :openid, :store => OpenID::Store::Filesystem.new('/tmp')
+  provider :openid, store: OpenID::Store::Filesystem.new('/tmp')
 end
 ```
 
