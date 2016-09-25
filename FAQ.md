@@ -21,7 +21,7 @@ http://127.0.0.1:3000/auth/twitter/callback
 OpenId callbacks are sent using POST request, so remember to disable forgery protection for given action, otherwise session will be clobbered by rails.
 
 ```
-skip_before_filter :verify_authenticity_token, :only => :create
+skip_before_action :verify_authenticity_token, only: :create
 ```
 
 ## Rails session is clobbered after callback on Developer strategy
@@ -29,7 +29,7 @@ skip_before_filter :verify_authenticity_token, :only => :create
 The developer strategy callback is sent using POST request. Disable forgery protection for given action, otherwise session will be clobbered by rails.
 
 ```
-skip_before_filter :verify_authenticity_token, :only => :create
+skip_before_action :verify_authenticity_token, only: :create
 ```
 
 ## Problems with CA certificates during OpenID request (google, yahoo)
