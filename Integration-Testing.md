@@ -44,7 +44,7 @@ You will be redirected back to /auth/failure?message=invalid_credentials.
 
 By default Omniauth will raise an exception in development and test for invalid credentials. If you'd like to be redirected to the `/auth/failure` endpoint in those environments include this code:
 
-```
+```ruby
 OmniAuth.config.on_failure = Proc.new { |env|
   OmniAuth::FailureEndpoint.new(env).redirect_to_failure
 }
