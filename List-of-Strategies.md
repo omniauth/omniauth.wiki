@@ -1172,6 +1172,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/dandrews/omniauth-okta'>Okta</a></th>
+      <td>An OAuth2 strategy for authenticating with Okta's OpenID Connect API.</td>
+      <td><a href='/dandrews'>dandrews</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/brentan/omniauth-onshape-oauth2'>OnShape</a></th>
       <td>An OAuth 2 strategy for authenticating to OnShape.</td>
       <td><a href='/brentan'>brentan</a></td>
