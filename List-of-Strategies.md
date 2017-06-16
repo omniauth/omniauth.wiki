@@ -14,6 +14,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <th>Author</th>
       <th>Status</th>
       <th>Official?</th>
+   <tr>
   </thead>
   <tbody>
     <tr>
