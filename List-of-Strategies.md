@@ -1383,6 +1383,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/lais-huol/omniauth-sabia'>Sabiá</a></th>
+      <td>Authenticate to Sabiá using its OAuth 2 API.</td>
+      <td><a href='/guilhermeportela'>guilhermeportela</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/jetbuilt/omniauth-sageone'>SageOne</a></th>
       <td>Authenticate to SageOne using its OAuth 2 API.</td>
       <td><a href='/jaredmoody'>jaredmoody</a></td>
