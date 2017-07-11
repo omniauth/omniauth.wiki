@@ -1222,9 +1222,9 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/datariot/omniauth-paypal'>PayPal</a></th>
-      <td>Strategy for PayPal Access identity using OAuth</td>
-      <td><a href='/datariot'>datariot</a></td>
+      <th><a href='https://github.com/kbravi/omniauth-paypal-openid'>PayPal</a></th>
+      <td>PayPal OpenID Strategy</td>
+      <td><a href='/kbravi'>kbravi</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
