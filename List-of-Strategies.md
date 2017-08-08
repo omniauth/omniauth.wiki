@@ -851,6 +851,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/pemberton-rank/omniauth-kit-oauth2'>Kit</a></th>
+      <td>Authenticate to Kit using OAuth 2 API</td>
+      <td><a href='/pemberton-rank'>pemberton-rank</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/kiva/omniauth-kiva'>Kiva.org</a></th>
       <td>Authenticate to Kiva.org using OAuth 1.0</td>
       <td><a href='/brainbugged'>brainbugged</a></td>
