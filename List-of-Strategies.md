@@ -186,6 +186,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/blockspring/omniauth-blockspring'>Blockspring</a></th>
+      <td>Authenticate using <a href="https://www.blockspring.com">Blockspring</a></td>
+      <td><a href='https://github.com/blockspring'>Blockspring</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/BookingSync/omniauth-bookingsync'>BookingSync</a></th>
       <td>Authenticate using <a href='https://www.bookingsync.com'>BookingSync</a> OAuth2 REST API.</td>
       <td><a href='https://www.bookingsync.com'>BookingSync</a></td>
@@ -742,6 +749,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/stvp/omniauth-heroku-sso'>Heroku Provider SSO</a></th>
       <td>Allow SSO from Heroku.</td>
       <td><a href='http://github.com/tysontate'>tysontate</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/blockspring/omniauth-hootsuite'>Hootsuite REST API</a></th>
+      <td>Authenticate against the Hootsuite REST API</td>
+      <td><a href='https://github.com/blockspring'>Blockspring</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
