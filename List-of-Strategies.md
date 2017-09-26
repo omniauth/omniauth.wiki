@@ -403,6 +403,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/lackstein/omniauth-discourse'>Discourse </a></th>
+      <td>Authenticate to <a href='https://www.discourse.org'>Discourse</a> using its SSO provider feature.</td>
+      <td><a href='/lackstein'>lackstein</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/clexmond/omniauth-disqus'>Disqus</a></th>
       <td>Authenticate against Disqus' OAuth2 service.</td>
       <td><a href='https://github.com/clexmond'>clexmond</a></td>
