@@ -6,8 +6,8 @@ The setup phase exists to allow for request-time modification of an OmniAuth str
 SETUP_PROC = lambda do |env| 
   request = Rack::Request.new(env)
   user = User.find_by_subdomain(request.subdomain)
-  env['omniauth.strategy'].options[:consumer_key] = user.consumer_key
-  env['omniauth.strategy'].options[:consumer_secret] = user.consumer_secret
+  env['omniauth.strategy'].options[:client_id] = user.consumer_key
+  env['omniauth.strategy'].options[:client_secret] = user.consumer_secret
 end
    
 use OmniAuth::Builder.new do
