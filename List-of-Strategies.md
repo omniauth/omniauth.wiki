@@ -494,9 +494,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/TheGiftsProject/omniauth-ebay'>eBay</a></th>
+      <th><a href='https://github.com/TheGiftsProject/omniauth-ebay'>eBay (Auth'n'auth)</a></th>
       <td>Authenticates to <a href='http://developer.ebay.com/DevZone/open-ebay-apps/Concepts/OpeneBayUGDev.html'>eBay</a>'s Open Apps API</td>
       <td><a href='https://github.com/TheGiftsProject'>TheGiftsProject</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/evilmartians/omniauth-ebay-oauth'>eBay (OAuth)</a></th>
+      <td>Authenticates to <a href='https://developer.ebay.com/api-docs/static/ebay-rest-landing.html'>eBay's REST API</a></td>
+      <td><a href='https://github.com/evilmartians'>Evil Martians</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
