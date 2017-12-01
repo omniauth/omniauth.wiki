@@ -39,6 +39,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/FX-HAO/omniauth-alipay-oauth2'>Alipay</a></th>
+      <td>Authenticate using the Alipay OAuth2 API.</td>
+      <td><a href='https://github.com/FX-HAO'>Fuxin Hao</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/wingrunr21/omniauth-amazon'>Amazon</a></th>
       <td>Authenticate using <a href='https://login.amazon.com/'>Login with Amazon</a></td>
       <td><a href='/wingrunr21'>wingrunr21</a></td>
