@@ -1313,6 +1313,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/SupportBee/omniauth-pipedrive'>Pipedrive</a></th>
+      <td>Strategy for auth to Pipedrive</td>
+      <td><a href='/pranav7'>pranav7</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/SparkartGroupInc/omniauth-piryx'>Piryx</a></th>
       <td>Authenticate to Piryx</td>
       <td><a href='/SparkartGroupInc'>SparkartGroupInc</a></td>
