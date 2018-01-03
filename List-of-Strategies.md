@@ -1831,6 +1831,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/mikanmarusan/omniauth-yahoojp'>Yahoo! JAPAN</a></th>
+      <td>Authenticate to Yahoo! JAPAN using the OAuth2 API.</td>
+      <td><a href='/mikanmarusan'>mikanmarusan</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/le0pard/omniauth-yammer'>Yammer</a></th>
       <td>Authenticate to the <a href='https://developer.yammer.com/api/oauth2.html'>Yammer</a> OAuth2 API.</td>
       <td><a href='https://github.com/le0pard'>le0pard</a></td>
