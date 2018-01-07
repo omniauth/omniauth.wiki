@@ -32,6 +32,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/anmolarora/omniauth-adroll'>Adroll</a></th>
+      <td>Authenticate using <a href='https://www.adroll.com/'>Adroll</a> OAuth2 API</td>
+      <td><a href='/anmolarora'>Anmol Arora</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/rikkipitt/omniauth-affinitylive'>AffinityLive</a></th>
       <td>Authenticate using <a href='https://affinitylive.com/'>Login with AffinityLive</a></td>
       <td><a href='/rikkipitt'>Rikki Pitt</a></td>
