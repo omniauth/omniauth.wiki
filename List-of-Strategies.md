@@ -620,6 +620,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/tachyons/omniauth-fedena'>Fedena</a></th>
+      <td>Authenticate to <a href='https://fedena.com/'>fedena</a> using OAuth 2.</td>
+      <td><a href='/tachyons'>tachyons</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/johnmpotter/omniauth-feedly'>Feedly</a></th>
       <td>Authenticate to <a href='https://feedly.com/'>Feedly</a> using OAuth 2.</td>
       <td><a href='/johnmpotter'>johnmpotter</a></td>
