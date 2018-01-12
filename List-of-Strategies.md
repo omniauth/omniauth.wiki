@@ -1383,6 +1383,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/abeland/omniauth-quickbooks-oauth2'>Quickbooks OAuth2</a></th>
+      <td>Authenticate using Quickbooks Online via OAuth2.</td>
+      <td><a href='https://github.com/abeland'>Abe Land</a></td>
+      <td><i>Released (alpha)</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/nixme/omniauth-rdio'>Rdio</a></th>
       <td>Authenticate to the Rdio OAuth 1.0a API.</td>
       <td><a href='/nixme'>nixme</a></td>
