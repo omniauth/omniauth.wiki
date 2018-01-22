@@ -207,6 +207,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/BoletoSimples/omniauth-boletosimples'>Boleto Simples</a></th>
+      <td>Authenticate using <a href='http://api.boletosimples.com.br/authentication/oauth2/'>Boleto Simples OAuth2 REST API</a>.</td>
+      <td><a href='https://github.com/rafaelp'>Rafael Lima</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/BookingSync/omniauth-bookingsync'>BookingSync</a></th>
       <td>Authenticate using <a href='https://www.bookingsync.com'>BookingSync</a> OAuth2 REST API.</td>
       <td><a href='https://www.bookingsync.com'>BookingSync</a></td>
