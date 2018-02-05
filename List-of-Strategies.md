@@ -998,9 +998,9 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/floomoon/omniauth-mailchimp'>Mailchimp</a></th>
+      <th><a href='https://github.com/stevenkaras/omniauth-mailchimp'>Mailchimp</a></th>
       <td>Authenticate to Mailchimp using its OAuth 2.0 API.</td>
-      <td><a href='/floomoon'>floomoon</a></td>
+      <td><a href='/stevenkaras'>stevenkaras</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
