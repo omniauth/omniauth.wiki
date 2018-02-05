@@ -809,6 +809,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/romanos/omniauth-hubspot'>Hubspot API</a></th>
+      <td>Authenticate with Hubspot using OAuth2</td>
+      <td><a href='https://github.com/romanos'>romanos</a></td>
+      <td><i>Beta</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th>
       <td>Strategy for traditional login/password based authentication with OmniAuth.</td>
       <td><a href='/intridea'>intridea</a></td>
