@@ -1054,6 +1054,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/timwaters/omniauth-mediawiki'>MediaWiki</a></th>
+      <td>Authenticate to a MediaWiki site with <a href=https://www.mediawiki.org/wiki/Extension:OAuth>OAuth Extension</a>.</td>
+      <td><a href='/timwaters'>Tim Waters</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/adamkirkwood/omniauth-medium'>Medium.com</a></th>
       <td>Authenticate to Medium.com using OAuth 2.0.</td>
       <td><a href='/adamkirkwood'>adamkirkwood</a></td>
