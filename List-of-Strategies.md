@@ -1789,13 +1789,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/Sharevari-Inc/omniauth-vk'>Vk</a></th>
-      <td>Authorization OmniAuth strategy for <a href='https://vk.com'>vk.com</a></td>
-      <td><a href='/Sharevari-Inc'>Sharevari-Inc</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th>
       <td>Authenticate to Vkontakte using its OAuth 2 API.</td>
       <td><a href='/mamantoha'>mamantoha</a></td>
