@@ -284,16 +284,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/willrax/omniauth-cheddar'>Cheddar</a></th>
-      <td>Authenticate to Cheddar using the OAuth 2 API.</td>
-      <td><a href='/willrax'>willrax</a></td>
+      <th><a href='https://github.com/atomicjolt/omniauth-canvas'>Canvas</a></th>
+      <td>Authenticate to Canvas using the OAuth 2 API.</td>
+      <td><a href='/atomicjolt'>atomicjolt</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/atomicjolt/omniauth-canvas'>Canvas</a></th>
-      <td>Authenticate to Canvas using the OAuth 2 API.</td>
-      <td><a href='/atomicjolt'>atomicjolt</a></td>
+      <th><a href='https://github.com/willrax/omniauth-cheddar'>Cheddar</a></th>
+      <td>Authenticate to Cheddar using the OAuth 2 API.</td>
+      <td><a href='/willrax'>willrax</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -312,6 +312,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/cloudfoundry/omniauth-uaa-oauth2'>Cloud Foundry</a></th>
+      <td>Authenticate to Cloud Foundry using the OAuth2 API.</td>
+      <td><a href='/joeldsa'>joeldsa</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/IOMUSE/omniauth-cloudsdale'>Cloudsdale</a></th>
       <td>Authenticate to <a href="http://www.cloudsdale.org" title="Cloudsdale Brony and My Little Pony Chat Service">Cloudsdale</a> using the OAuth 2 API.</td>
       <td><a href='/Zeeraw'>Zeeraw</a></td>
@@ -326,18 +333,18 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/coinbase/omniauth-coinbase'>Coinbase</a></th>
+      <td>Authenticate to Coinbase using the OAuth 2 API.</td>
+      <td><a href='/naps62'>naps62</a>, <a href='/coinbase'>coinbase</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/dkastner/omniauth-concur'>Concur</a></th>
       <td>Authenticate to Concur using the OAuth API.</td>
       <td><a href='/dkastner'>dkastner</a></td>
       <td><i>Unreleased</i></td>
       <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/cloudfoundry/omniauth-uaa-oauth2'>Cloud Foundry</a></th>
-      <td>Authenticate to Cloud Foundry using the OAuth2 API.</td>
-      <td><a href='/joeldsa'>joeldsa</a></td>
-      <td><i>Released</i></td>
-      <td>Yes</td>
     </tr>
     <tr>
       <th><a href='https://github.com/calebclark/omniauth-constantcontact'>ConstantContact</a></th>
@@ -352,13 +359,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td><a href='/asanghi'>asanghi</a></td>
       <td><i>Released</i></td>
       <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/coinbase/omniauth-coinbase'>Coinbase</a></th>
-      <td>Authenticate to Coinbase using the OAuth 2 API.</td>
-      <td><a href='/naps62'>naps62</a>, <a href='/coinbase'>coinbase</a></td>
-      <td><i>Released</i></td>
-      <td>Yes</td>
     </tr>
     <tr>
       <th><a href='https://github.com/leoromanovsky/omniauth-coursera'>Coursera</a></th>
