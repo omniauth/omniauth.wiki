@@ -42,7 +42,7 @@ OmniAuth.config.mock_auth[:twitter] = :invalid_credentials
 
 You will be redirected back to /auth/failure?message=invalid_credentials.
 
-By default Omniauth will raise an exception in development and test for invalid credentials. If you'd like to be redirected to the `/auth/failure` endpoint in those environments include this code:
+By default Omniauth will raise an exception for invalid credentials in the development and test environments. If you'd like to be redirected to the `/auth/failure` endpoint in those environments include this code:
 
 ```ruby
 OmniAuth.config.on_failure = Proc.new { |env|
