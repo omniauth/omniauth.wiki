@@ -676,9 +676,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/fdeschenes/omniauth-freshbooks'>FreshBooks</a></th>
+      <th><a href='https://github.com/fdeschenes/omniauth-freshbooks'>FreshBooks (old)</a></th>
       <td>Authenticate to <a href="http://www.freshbooks.com">FreshBooks</a> using the OAuth API.</td>
       <td><a href='/fdeschenes'>fdeschenes</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/kp-software/omniauth-freshbooks-oauth2'>FreshBooks (new)</a></th>
+      <td>Authenticate to <a href="http://www.freshbooks.com">FreshBooks</a> using the OAuth2 API.</td>
+      <td><a href='/kpheasey'>kpheasey</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
