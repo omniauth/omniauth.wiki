@@ -305,6 +305,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/thinkthroughmath/omniauth-clever'>Clever</a></th>
+      <td>Authenticate to <a href="https://www.clever.com/">Clever</a> using the OAuth 2 API.</td>
+      <td><a href='/thinkthroughmath'>thinkthroughmath</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/rastasheep/omniauth-cloud66'>Cloud 66</a></th>
       <td>Authenticate to <a href="https://www.cloud66.com/" title="Cloud 66">Cloud 66</a> using the OAuth 2 API.</td>
       <td><a href='/rastasheep'>rastasheep</a></td>
