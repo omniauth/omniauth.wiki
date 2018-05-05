@@ -45,18 +45,18 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Deploy Tracking](http://deploytracking.com) - Keep track of deployments of all your projects and easily find out who did what, when and where on your projects.
 * [Diffdiff.com](http://www.diffdiff.com) - Social Differentiation platform. 
 * [Bookchem.com](http://www.bookchem.com) - Buy Chemical Products Online from China Wholesalers at bookchem.com.
-* [AnsiProject] (http://ansi.loli.tw) - Pixiv-like Chinese ANSI arts collecting site.
-* [Pollmill.com] (http://pollmill.com) - Online survey site supporting embedded videos, pictures & extensive data analysis.
-* [ScienceCard] (http://sciencecard.org) - Profile pages and article-level metrics for scientists.
-* [Arms Dealer] (http://www.armsdealer.net/) - Gun shop & shooting range business directory.
-* [CMP.LY] (http://cmp.ly) - Social media compliance made simple.
-* [Shopseen] (http://shopseen.com) - Discover the best deals picked by people who share your tastes.
-* [Vimpusher] (http://www.vimpusher.com/) - Social vim plugin service.
-* [Samplaid] (http://www.samplaid.com/) - Simple way to share sample code.
-* [RubyMonk] (http://rubymonk.com/) - Interactive tutorials for learning Ruby.
-* [IndieAuth] (http://indieauth.com/) - Sign in with your domain name, authenticating against multiple backend authentication providers using OmniAuth.
-* [TestingBot] (http://testingbot.com/) - Online Selenium Grid.
-* [InEx Finance] (https://www.inexfinance.com/) - Simple yet powerful personal finance app that uses OmniAuth for registration, signing in and adding multiple external authentications to profile.
-* [ValuationUp] (https://www.valuationup.com/) is an online financial analysis & strategy tool for privately-held businesses.
-* [Aha!] (http://www.aha.io/) - Visual roadmaps for product managers.
+* [AnsiProject](http://ansi.loli.tw) - Pixiv-like Chinese ANSI arts collecting site.
+* [Pollmill.com](http://pollmill.com) - Online survey site supporting embedded videos, pictures & extensive data analysis.
+* [ScienceCard](http://sciencecard.org) - Profile pages and article-level metrics for scientists.
+* [Arms Dealer](http://www.armsdealer.net/) - Gun shop & shooting range business directory.
+* [CMP.LY](http://cmp.ly) - Social media compliance made simple.
+* [Shopseen](http://shopseen.com) - Discover the best deals picked by people who share your tastes.
+* [Vimpusher](http://www.vimpusher.com/) - Social vim plugin service.
+* [Samplaid](http://www.samplaid.com/) - Simple way to share sample code.
+* [RubyMonk](http://rubymonk.com/) - Interactive tutorials for learning Ruby.
+* [IndieAuth](http://indieauth.com/) - Sign in with your domain name, authenticating against multiple backend authentication providers using OmniAuth.
+* [TestingBot](http://testingbot.com/) - Online Selenium Grid.
+* [InEx Finance](https://www.inexfinance.com/) - Simple yet powerful personal finance app that uses OmniAuth for registration, signing in and adding multiple external authentications to profile.
+* [ValuationUp](https://www.valuationup.com/) is an online financial analysis & strategy tool for privately-held businesses.
+* [Aha!](http://www.aha.io/) - Visual roadmaps for product managers.
 * [Detect Language](https://detectlanguage.com/) - Language detection API.
