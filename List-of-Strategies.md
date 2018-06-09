@@ -1166,6 +1166,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/MSPCFO/omniauth-mspcfo'>MSPCFO</a></th>
+      <td>Authenticate to MSPCFO using OAuth 2.0.</td>
+      <td><a href='https://github.com/kpheasey'>Kevin Pheasey</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/davidlumley/omniauth-myob'>MYOB</a></th>
       <td>Authenticates to MYOB's AccountRight Live API.</td>
       <td><a href='https://github.com/davidlumley'>davidlumley</a></td>
