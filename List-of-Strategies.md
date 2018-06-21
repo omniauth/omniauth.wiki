@@ -1432,6 +1432,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/ResultadosDigitais/omniauth-rdstation'>RD Station</a></th>
+      <td>Authenticate to the <a href="http://developers.rdstation.com/pt-BR/authentication">RD Station OAuth 2 API</a>.</td>
+      <td><a href='/ResultadosDigitais'>Resultados Digitais</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/nixme/omniauth-rdio'>Rdio</a></th>
       <td>Authenticate to the Rdio OAuth 1.0a API.</td>
       <td><a href='/nixme'>nixme</a></td>
