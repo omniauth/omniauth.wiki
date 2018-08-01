@@ -1320,6 +1320,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href="https://github.com/CatchRelease/omniauth-pandadoc">Pandadoc</a></th>
+      <td>Authenticate to <a href="https://www.pandadoc.com/" target="_blank">Pandadoc</a> using its OAuth 2 API.</td>
+      <td><a href="/mikecx">mikecx</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href="https://github.com/KentoMoriwaki/omniauth-path">Path</a></th>
       <td>Authenticate tot Path using its OAuth 2 API.</td>
       <td><a href="/KentoMoriwaki">KentoMoriwaki</a></td>
