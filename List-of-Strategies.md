@@ -1586,6 +1586,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/naveed-ahmad/omniauth-smashrun'>Smashrun</a></th>
+      <td>Authenticate to smashrun.com using the OAuth 2 API.	</td>
+      <td><a href='/naveed-ahmad'>naveed-ahmad</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/phildionne/omniauth-smooch'>Smooch</a></th>
       <td>Authentication to <a href="http://smooch.io">Smooch</a>'s API using OAuth 2.0.</td>
       <td><a href="https://github.com/phildionne">Philippe Dionne</a></td>
