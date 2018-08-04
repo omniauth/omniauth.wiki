@@ -1929,6 +1929,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/berkman/omniauth-ynab-oauth'>YNAB</a></th>
+      <td>Authenticate with YNAB using its OAuth API.</td>
+      <td><a href='/berkman'>berkman</a></td>
+      <td><i>Unreleased</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/getyoti/omniauth-yoti'>Yoti</a></th>
       <td>Authenticate with Yoti.</td>
       <td><a href='/vassyz'>vassyz</a></td>
