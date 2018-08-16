@@ -1022,7 +1022,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/isqad/omniauth-mailru-oauth2'>Mail.ru</a></th>
       <td>OmniAuth strategy for actual oauth2 api of mail.ru.</td>
       <td><a href='/isqad'>isqad</a></td>
-      <td><i>Not Released</i></td>
+      <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
