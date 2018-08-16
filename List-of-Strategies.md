@@ -1019,6 +1019,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/isqad/omniauth-mailru-oauth2'>Mail.ru</a></th>
+      <td>OmniAuth strategy for actual oauth2 api of mail.ru.</td>
+      <td><a href='/isqad'>isqad</a></td>
+      <td><i>Not Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/gumayunov/omniauth-mailru'>Mail.ru</a></th>
       <td>Authenticate to Mail.ru using its OAuth 2.0 API (not supports current API version).</td>
       <td><a href='/gumayunov'>gumayunov</a></td>
