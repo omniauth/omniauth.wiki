@@ -823,6 +823,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/jpaulomotta/omniauth-hotmart'>Hotmart</a></th>
+      <td>Authentication to Hotmart OAuth</td>
+      <td><a href='https://github.com/jpaulomotta'>jpaulomotta</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/romanos/omniauth-hubspot'>Hubspot API</a></th>
       <td>Authenticate with Hubspot using OAuth2</td>
       <td><a href='https://github.com/romanos'>romanos</a></td>
