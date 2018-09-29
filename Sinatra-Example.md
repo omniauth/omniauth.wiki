@@ -3,11 +3,14 @@
       require 'sinatra'
       require 'omniauth'
       require 'openid/store/filesystem'
+      require 'omniauth-twitter'
+
     rescue LoadError
       require 'rubygems'
       require 'sinatra'
       require 'omniauth'
       require 'openid/store/filesystem'
+      require 'omniauth-twitter'
     end
     
     use Rack::Session::Cookie
