@@ -1348,6 +1348,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href="https://github.com/doumart/omniauth-patreon">Patreon</a></th>
+      <td>Authenticate to Patreon using OAuth2.</td>
+      <td><a href="/doumart">DoumArt</a></td>
+      <td><i>Unreleased</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/kbravi/omniauth-paypal-openid'>PayPal</a></th>
       <td>PayPal OpenID Strategy</td>
       <td><a href='/kbravi'>kbravi</a></td>
