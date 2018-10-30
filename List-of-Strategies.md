@@ -2041,7 +2041,7 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Miso](http://gomiso.com)
 * [Kaixin001](http://www.kaixin001.com/)
 * [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [Diaspora*](http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org] (http://wk3.org) )
+* [Diaspora*](http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org](http://wk3.org) )
 * [airbnb](https://www.airbnb.com)
 * [OneLogin](https://www.onelogin.com/resources/saml-toolkits)
 * [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
