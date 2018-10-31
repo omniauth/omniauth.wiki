@@ -1103,6 +1103,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/memair/omniauth-memair'>Memair</a></th>
+      <td>Authenticate to <a href='https://memair.com/'>Memair.com</a> using it's <a href='https://docs.memair.com/#authenticationcreate_an_app'>OAuth 2.0 API</a>.</td>
+      <td><a href='/gregology'>gregology</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/hedgesky/omniauth-mendeley'>Mendeley.com</a></th>
       <td>Authenticate to Mendeley.com using OAuth 2.0.</td>
       <td><a href='/hedgesky'>hedgesky</a></td>
