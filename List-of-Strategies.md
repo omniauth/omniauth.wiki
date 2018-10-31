@@ -1096,16 +1096,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/hedgesky/omniauth-mendeley'>Mendeley.com</a></th>
-      <td>Authenticate to Mendeley.com using OAuth 2.0.</td>
-      <td><a href='/hedgesky'>hedgesky</a></td>
+      <th><a href='https://github.com/tapster/omniauth-meetup'>Meetup.com</a></th>
+      <td>Authenticate to Meetup.com using its OAuth 2.0 API.</td>
+      <td><a href='/tapster'>tapster</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/tapster/omniauth-meetup'>Meetup.com</a></th>
-      <td>Authenticate to Meetup.com using its OAuth 2.0 API.</td>
-      <td><a href='/tapster'>tapster</a></td>
+      <th><a href='https://github.com/hedgesky/omniauth-mendeley'>Mendeley.com</a></th>
+      <td>Authenticate to Mendeley.com using OAuth 2.0.</td>
+      <td><a href='/hedgesky'>hedgesky</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
