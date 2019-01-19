@@ -1824,7 +1824,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/is2ei/omniauth-typetalk'>Twitter</a></th>
+      <th><a href='https://github.com/is2ei/omniauth-typetalk'>Typetalk</a></th>
       <td>Authenticate to Typetalk using the OAuth 2 API.</td>
       <td><a href='/is2ei'>is2ei</a></td>
       <td><i>Released</i></td>
