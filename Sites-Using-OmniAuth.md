@@ -60,3 +60,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [ValuationUp](https://www.valuationup.com/) is an online financial analysis & strategy tool for privately-held businesses.
 * [Aha!](http://www.aha.io/) - Visual roadmaps for product managers.
 * [Detect Language](https://detectlanguage.com/) - Language detection API.
+* [LibsCode](https://libscode.com/) - Development Resource Project.
