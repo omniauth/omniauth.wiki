@@ -1839,6 +1839,13 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/zaikoflow/omniauth-ubiregi'>Ubiregi</a></th>
+      <td>Biometric authentication using <a href='https://ultraauth.com/'>Ultraauth</a>.</td>
+      <td><a href='/tannakartikey'>Kartikey Tanna</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/ultraauth/omniauth-ultraauth'>UltraAuth</a></th>
       <td>Authenticate using <a href='https://ubiregi.com/'>Ubiregi</a> using OAuth2.</td>
       <td><a href='/camelmasa'>camelmasa</a></td>
       <td><i>Released</i></td>
