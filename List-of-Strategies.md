@@ -96,8 +96,22 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/aguynamedben/omniauth-atlassian-oauth2'>Atlassian Jira</a></th>
-      <td>Authenticate using the <a href='https://developer.atlassian.com/cloud/jira/platform/oauth-2-authorization-code-grants-3lo-for-apps/'>Atlassian Jira</a> OAuth 2 API.</td>
+      <td>Authenticate to Atlassian Jira OAuth using the modern <a href='https://developer.atlassian.com/cloud/jira/platform/oauth-2-authorization-code-grants-3lo-for-apps/'>OAuth 2.0 API.</a></td>
       <td><a href='/aguynamedben'>aguynamedben</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/rmanalan/omniauth-jira'>Atlassian Jira</a></th>
+      <td>Authenticate to Atlassian Jira using its OAuth 1.0a API.</td>
+      <td><a href='/rmanalan'>rmanalan</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/snikulin/omniauth-jira'>Atlassian Jira</a></th>
+      <td>Authenticate to Atlassian Jira using its OAuth 1.0a API.</td>
+      <td><a href='/snikulin'>snikulin</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -917,20 +931,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/ruthienachmany/omniauth-jawbone'>Jawbone</a></th>
       <td>Authenticate to the Jawbone UP OAuth2 API.</td>
       <td><a href='/ruthienachmany'>ruthienachmany</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/rmanalan/omniauth-jira'>JIRA</a></th>
-      <td>Authenticate to Atlassian JIRA using its OAuth 1.0a API.</td>
-      <td><a href='/rmanalan'>rmanalan</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/snikulin/omniauth-jira'>JIRA</a></th>
-      <td>Authenticate to Atlassian JIRA using its OAuth 1.0a API.</td>
-      <td><a href='/snikulin'>snikulin</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
