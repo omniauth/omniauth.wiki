@@ -95,6 +95,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/aguynamedben/omniauth-atlassian-oauth2'>Atlassian Jira</a></th>
+      <td>Authenticate using the <a href='https://developer.atlassian.com/cloud/jira/platform/oauth-2-authorization-code-grants-3lo-for-apps/'>Atlassian Jira</a> OAuth 2 API.</td>
+      <td><a href='/aguynamedben'>aguynamedben</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/fliiiix/omniauth-auphonic'>Auphonic</a></th>
       <td>Authenticate to <a href='https://auphonic.com/'>Auphonic</a> using OAuth2.</td>
       <td><a href='/fliiiix'>fliiiix</a></td>
