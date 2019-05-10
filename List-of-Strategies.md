@@ -1754,6 +1754,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/lozhn/omniauth-telegram'>Telegram</a></th>
+      <td>Authenticate to <a href='https://telegram.org/'>Telegram bot</a> using its <a href='https://core.telegram.org/widgets/login'>OAuth 2 API</a>.</td>
+      <td><a href='/lozhn'>lozhn</a></td>
+      <td><i>Unreleased</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/thecity/omniauth-thecity'>The City</a></th>
       <td>Authenticate to <a href='https://onthecity.org'>The City</a> using its <a href='https://api.onthecity.org'>OAuth 2 API</a>.</td>
       <td><a href='/robertleib'>robertleib</a></td>
