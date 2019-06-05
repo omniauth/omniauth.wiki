@@ -2101,3 +2101,4 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
 * [Patreon](https://docs.patreon.com/#introduction)
 * [Gusto](https://docs.gusto.com/)
+* Sign In with Apple
