@@ -95,6 +95,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/kirillshevch/omniauth-apple'>Apple</a></th>
+      <td>Authenticate using the Sign In with Apple</td>
+      <td><a href='/kirillshevch'>kirillshevch</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/aguynamedben/omniauth-atlassian-oauth2'>Atlassian Jira</a></th>
       <td>Authenticate to Atlassian Jira OAuth using the modern <a href='https://developer.atlassian.com/cloud/jira/platform/oauth-2-authorization-code-grants-3lo-for-apps/'>OAuth 2.0 API.</a></td>
       <td><a href='/aguynamedben'>aguynamedben</a></td>
@@ -2101,4 +2108,3 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
 * [Patreon](https://docs.patreon.com/#introduction)
 * [Gusto](https://docs.gusto.com/)
-* Sign In with Apple
