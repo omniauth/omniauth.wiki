@@ -95,9 +95,9 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/kirillshevch/omniauth-apple'>Apple</a></th>
+      <th><a href='https://github.com/nhosoya/omniauth-apple'>Apple</a></th>
       <td>Authenticate using the Sign In with Apple</td>
-      <td><a href='/kirillshevch'>kirillshevch</a></td>
+      <td><a href='/nhosoya'>nhosoya</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
