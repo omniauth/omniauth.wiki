@@ -56,15 +56,15 @@ OmniAuth.config.on_failure = Proc.new { |env|
 }
 ```
 
-## CVE-2015-9284 warnings
+## How do I mitigate CVE-2015-9284?
 
-Assuming you're running Rails, you can mitigate this vulnerability by following the following steps:
+Assuming you're running Rails, you can mitigate this vulnerability with the following steps:
 
-1. Add `gem 'omniauth-rails_csrf_protection', '~> 0.1.2'` to your Gemfile.
+1. Add `gem 'omniauth-rails_csrf_protection', '~> 0.1'` to your Gemfile.
 2. Change all OmniAuth links to use the POST method eg. `link_to 'Login with Google', '/auth/google_oauth2', method: :post` or use `button_to` instead of `link_to`.
 
-In addition, you may need to use `bundle audit check --ignore CVE-2015-9284` if you are running Bundler audits. You could also consider adding some testing such as the [Rspec example](https://github.com/omniauth/omniauth/pull/809#issuecomment-512689882) given by @hiroshi or an equivalent [MiniTest example](https://gist.github.com/CHTJonas/70cd9ec5fcffa6ca5bae0e04ec51d174).
+If you're running Sinatra then you may want to take a look at Andrew Bromwich's code [here](https://gist.github.com/abrom/effe58b27a4f4ac1b97fb85593d7c3be).
 
-If you're running Sinatra then you may want to check out the code [here] https://gist.github.com/abrom/effe58b27a4f4ac1b97fb85593d7c3be) by @abrom.
+In addition, you may need to use `bundle audit check --ignore CVE-2015-9284` if you are running Bundler audits. You could also consider adding some testing such as Hiroshi Saito's [example for Rspec](https://github.com/omniauth/omniauth/pull/809#issuecomment-512689882) or Charlie Jonas' equivalent [example for Minitest](https://gist.github.com/CHTJonas/70cd9ec5fcffa6ca5bae0e04ec51d174).
 
-Further details on the issue can be read [here](https://github.com/omniauth/omniauth/pull/809)
+Further details on the issue can be read [here](https://github.com/omniauth/omniauth/pull/809).
