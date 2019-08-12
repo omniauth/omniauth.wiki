@@ -58,4 +58,4 @@ OmniAuth.config.on_failure = Proc.new { |env|
 
 ## How do I mitigate CVE-2015-9284?
 
-Please see the wiki page on [Resolving-CVE-2015-9284](https://github.com/omniauth/omniauth/wiki/Resolving-CVE-2015-9284).
+Please see the wiki page on [Resolving CVE 2015 9284](https://github.com/omniauth/omniauth/wiki/Resolving-CVE-2015-9284).
