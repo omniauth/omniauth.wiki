@@ -1201,6 +1201,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/mainio/omniauth-mpassid'>MPASSid</a></th>
+      <td>Authenticate to <a href="https://mpass.fi/english/">MPASSid identification service</a> using SAML 2.0</td>
+      <td><a href=‘/mainio’>Mainio Tech</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/MSPCFO/omniauth-mspcfo'>MSPCFO</a></th>
       <td>Authenticate to MSPCFO using OAuth 2.0.</td>
       <td><a href='https://github.com/kpheasey'>Kevin Pheasey</a></td>
@@ -1701,6 +1708,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/mauroc/omniauth-squiddio'>sQuiddio</a></th>
       <td>Authenticate to <a href="https://squidd.io">sQuiddio's</a> Web API using OAuth 2</td>
       <td><a href=‘/mauroc’>squiddio</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/mainio/omniauth-suomifi'>Suomi.fi</a></th>
+      <td>Authenticate to <a href="https://www.suomi.fi/instructions-and-support/information-on-eidentification">Suomi.fi e-Identification</a> using SAML 2.0</td>
+      <td><a href=‘/mainio’>Mainio Tech</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
