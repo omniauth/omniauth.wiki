@@ -1202,8 +1202,8 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/mainio/omniauth-mpassid'>MPASSid</a></th>
-      <td>Authenticate to <a href="https://mpass.fi/english/">MPASSid identification service</a> using SAML 2.0</td>
-      <td><a href=‘/mainio’>Mainio Tech</a></td>
+      <td>Authenticate to <a href='https://mpass.fi/english/'>MPASSid identification service</a> using SAML 2.0</td>
+      <td><a href='/mainio'>Mainio Tech</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -1713,8 +1713,8 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/mainio/omniauth-suomifi'>Suomi.fi</a></th>
-      <td>Authenticate to <a href="https://www.suomi.fi/instructions-and-support/information-on-eidentification">Suomi.fi e-Identification</a> using SAML 2.0</td>
-      <td><a href=‘/mainio’>Mainio Tech</a></td>
+      <td>Authenticate to <a href='https://www.suomi.fi/instructions-and-support/information-on-eidentification'>Suomi.fi e-Identification</a> using SAML 2.0</td>
+      <td><a href='/mainio'>Mainio Tech</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
