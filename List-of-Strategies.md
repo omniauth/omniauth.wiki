@@ -817,7 +817,7 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/Gusto/omniauth-gusto'>Gusto</a></th>
-      <td>Authenticate to <a href='https://gusto.com/'>Gusto</a> using <a href='https://docs.gusto.com/'>Gusto’s API</a> with OAuth 2</td>
+      <td>Authenticate to use <a href='https://docs.gusto.com/'>Gusto’s API</a> with OAuth 2</td>
       <td><a href='https://github.com/Gusto'>Gusto</a></td>
       <td><i>Released</i></td>
       <td>Yes</td>
