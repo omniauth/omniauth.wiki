@@ -816,6 +816,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/Gusto/omniauth-gusto'>Gusto</a></th>
+      <td>Authenticate to <a href='https://gusto.com/'>Gusto</a> using <a href='https://docs.gusto.com/'>Gusto’s API</a> with OAuth 2</td>
+      <td><a href='https://github.com/Gusto'>Gusto</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/BookingSync/omniauth-homeaway'>HomeAway</a></th>
       <td>Authenticate using <a href='https://www.homeaway.com/platform/'>HomeAway</a> OAuth2 API.</td>
       <td><a href='https://www.bookingsync.com'>BookingSync</a></td>
@@ -2121,4 +2128,3 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [Sharepoint](http://spshell.blogspot.com/2015/03/sharepoint-online-o365-oauth.html)
 * a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
 * [Patreon](https://docs.patreon.com/#introduction)
-* [Gusto](https://docs.gusto.com/)
