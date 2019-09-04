@@ -1929,6 +1929,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/espen/omniauth-visma'>Visma eAccounting</a></th>
+      <td>Authenticate to the Visma eAccounting OAuth API.</td>
+      <td><a href='/espen'>espen</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/mamantoha/omniauth-vkontakte'>Vkontakte</a></th>
       <td>Authenticate to Vkontakte using its OAuth 2 API.</td>
       <td><a href='/mamantoha'>mamantoha</a></td>
