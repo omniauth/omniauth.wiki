@@ -131,7 +131,7 @@ For the vast majority of providers, you may need to make some kind of API call t
 
 ## <a name='packaging'>Packaging Your Strategy</a>
 
-When you are ready to release your strategy for others to use, the best way to do so is by packaging it as a Ruby gem. One of the easiest ways to build a gem is with the [Bundler](https://bundler.io/v2.0/#create-gem). That's how OmniAuth is packaged and might be a good solution for your strategy, as well. Some things to keep in mind when creating your gem:
+When you are ready to release your strategy for others to use, the best way to do so is by packaging it as a Ruby gem. One of the easiest ways to build a gem is with [Bundler](https://bundler.io/v2.0/#create-gem). That's how OmniAuth is packaged and might be a good solution for your strategy, as well. Some things to keep in mind when creating your gem:
 
 * The gem's name should be `omniauth-your-strategy` where `your-strategy` is the same as the file name your strategy inhabits with dashes instead of underscores.
 * You should provide a `lib/omniauth-your-strategy.rb` file that will load your strategy and make it ready to use, including requiring OmniAuth and any other dependencies.
