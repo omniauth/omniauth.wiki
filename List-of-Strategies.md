@@ -1040,6 +1040,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/18F/omniauth_login_dot_gov'>Login.gov</a></th>
+      <td>Authenticate to login.gov using OpenID Connect.</td>
+      <td><a href='/jmhooper'>jmhooper</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/stevenkaras/omniauth-mailchimp'>Mailchimp</a></th>
       <td>Authenticate to Mailchimp using its OAuth 2.0 API.</td>
       <td><a href='/stevenkaras'>stevenkaras</a></td>
