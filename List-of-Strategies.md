@@ -1999,9 +1999,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/kaleworsley/omniauth-xero'>Xero</a></th>
+      <th><a href='https://github.com/XeroAPI/xero-oauth2-omniauth-strategy'>Xero</a></th>
       <td>Authenticate to the <a href="http://developer.xero.com/">Xero</a> OAuth1 API.</td>
-      <td><a href='https://github.com/kaleworsley'>Kale Worsley</a></td>
+      <td><a href='https://github.com/XeroAPI'>Kale Worsley</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/kaleworsley/omniauth-xero'>Xero OAuth 2.0</a></th>
+      <td>Authenticate to the <a href="http://developer.xero.com/">Xero</a> OAuth 2.0 APIs.</td>
+      <td><a href='https://github.com/kaleworsley'>Xero API</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
