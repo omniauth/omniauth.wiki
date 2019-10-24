@@ -1915,6 +1915,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/antonzagorskii/omniauth-university2035'>University2035</a></th>
+      <td>Authenticate to University2035 using OAuth2.</td>
+      <td><a href='https://github.com/antonzagorskii'>antonzagorskii</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/jvoss/omniauth-vatsim'>VATSIM</a></th>
       <td>Authenticate to VATSIM using OAuth1.</td>
       <td><a href='https://github.com/jvoss'>jvoss</a></td>
