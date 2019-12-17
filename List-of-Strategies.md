@@ -1012,9 +1012,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/kazasiki/omniauth-line'>LINE</a></th>
+      <td>Authenticate to LINE using its OAuth 2.0 API.</td>
+      <td><a href='/skorks'>skorks</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/skorks/omniauth-linkedin'>LinkedIn</a></th>
       <td>Authenticate to LinkedIn using its OAuth 1.0a API.</td>
-      <td><a href='/skorks'>skorks</a></td>
+      <td><a href='/kazasiki'>kazasiki</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
