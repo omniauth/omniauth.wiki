@@ -2006,6 +2006,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/tcrouch/omniauth-wonde'>Wonde</a></th>
+      <td>Authenticate to <a href="https://www.wonde.com">Wonde</a> using its OAuth2 API.</td>
+      <td><a href='/tcrouch'>tcrouch</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/jwickard/omniauth-wordpress-oauth2-plugin'>Wordpress Oauth2 Provider</a></th>
       <td>Authenticate against your wordpress site with Oauth2 plugin</td>
       <td><a href='https://github.com/jwickard'>jwickard</a></td>
