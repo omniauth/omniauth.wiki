@@ -2141,6 +2141,7 @@ These strategies are meant to be used by people building their own strategies to
 <table>
   <thead><tr><th>Provider</th><th>Notes</th><th>Author</th><th>Status</th><th>Official?</th></thead>
   <tbody>
+  <tr><th><a href='https://github.com/omniauth/omniauth/blob/master/lib/omniauth/strategies/developer.rb'>Developer</a></th><td>A basic developer strategy that ships with omniauth.</td><td>Michael Bleigh</td><td><i>Released</i></td><td>Yes</td></tr>
   <tr><th><a href='https://github.com/dlindahl/omniauth-cas'>CAS</a></th><td>A strategy for authenticating to a CAS server.</td><td><a href='/dlindahl'>dlindahl</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/janx/omniauth-http-basic'>Http Basic</a></th><td>Strategy for http basic authentication.</td><td><a href='/janx'>janx</a></td><td><i>Released</i></td><td></td></tr>
   <tr><th><a href='https://github.com/naffis/omniauth-krb5'>Kerberos</a></th><td>A strategy for authenticating via Kerberos.</td><td><a href='/naffis'>naffis</a></td><td><i>Released</i></td><td></td></tr>
