@@ -711,6 +711,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/fac/omniauth-freeagent-oauth2'>FreeAgent</a></th>
+      <td>Authenticate to the <a href="http://www.freeagent.com">FreeAgent</a> API using OAuth 2.0.</td>
+      <td><a href='/fac'>fac</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/fdeschenes/omniauth-freshbooks'>FreshBooks (old)</a></th>
       <td>Authenticate to <a href="http://www.freshbooks.com">FreshBooks</a> using the OAuth API.</td>
       <td><a href='/fdeschenes'>fdeschenes</a></td>
