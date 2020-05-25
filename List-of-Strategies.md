@@ -2138,6 +2138,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
+    <tr>
+      <th><a href='https://github.com/nikhgupta/omniauth-zoom'>Zoom</a></th>
+      <td>Authenticate against the Zoom OAuth 2 API.</td>
+      <td><a href='/nikhgupta'>Nikhil Gupta</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
   </tbody>
 </table>
 
