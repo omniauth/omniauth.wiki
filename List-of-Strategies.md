@@ -1978,6 +1978,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th>
+      <td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td>
+      <td><a href='https://github.com/skyeagle'>skyeagle</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/skinnyworm/omniauth-wechat-oauth2'>Wechat</a></th>
       <td>Authenticate Wechat user using OAuth 2 API.</td>
       <td><a href='/skinnyworm'>skinnyworm</a></td>
@@ -1995,6 +2002,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/beenhero/omniauth-weibo-oauth2'>Weibo OAuth2</a></th>
       <td>Authenticate to Sina Weibo using its OAuth 2 API.</td>
       <td><a href='https://github.com/beenhero'>beenhero</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/tenaciousflea/omniauth-wepay'>WePay</a></th>
+      <td>Authenticate with WebPay. </td>
+      <td><a href='https://github.com/tenaciousflea'>tenaciousflea</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -2107,20 +2121,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th>
       <td>Authenticate a Yubikey OTP using the Yubico (or custom) API.</td>
       <td><a href='/steveh'>steveh</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th>
-      <td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td>
-      <td><a href='https://github.com/skyeagle'>skyeagle</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/tenaciousflea/omniauth-wepay'>WePay</a></th>
-      <td>Authenticate with WebPay. </td>
-      <td><a href='https://github.com/tenaciousflea'>tenaciousflea</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
