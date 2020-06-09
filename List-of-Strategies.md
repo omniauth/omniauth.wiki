@@ -1978,6 +1978,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/wrk-corp/omniauth-webflow'>Webflow</a></th>
+      <td>Authenticate Webflow using its <a href='https://developers.webflow.com/oauth'>OAuth 2 API</a>.</td>
+      <td><a href='https://github.com/wrk-corp'>Wrk</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th>
       <td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td>
       <td><a href='https://github.com/skyeagle'>skyeagle</a></td>
