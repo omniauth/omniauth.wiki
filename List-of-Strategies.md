@@ -368,6 +368,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/Sage/omniauth-cognito-idp'>Cognito</a></th>
+      <td>Authenticate against <a href='https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-userpools-server-contract-reference.html'>AWS Cognito User Pools</a>.</td>
+      <td><a href='/Sage'>Sage</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/coinbase/omniauth-coinbase'>Coinbase</a></th>
       <td>Authenticate to Coinbase using the OAuth 2 API.</td>
       <td><a href='/naps62'>naps62</a>, <a href='/coinbase'>coinbase</a></td>
