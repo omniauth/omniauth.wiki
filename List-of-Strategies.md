@@ -1642,6 +1642,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/ferrucc-io/omniauth-segment'>Segment</a></th>
+      <td>Authenticate to Segment using its OAuth 2 API.</td>
+      <td><a href='/ferrucc-io'>ferrucc-io</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/senseobservationsystems/omniauth-sense'>Sense</a></th>
       <td>Authenticate to the CommonSense API using OAuth</td>
       <td><a href='/yulrizka'>yulrizka</a></td>
