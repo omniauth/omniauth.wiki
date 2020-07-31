@@ -1646,7 +1646,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Authenticate to Segment using its OAuth 2 API.</td>
       <td><a href='/ferrucc-io'>ferrucc-io</a></td>
       <td><i>Released</i></td>
-      <td>Yes</td>
+      <td>No</td>
     </tr>
     <tr>
       <th><a href='https://github.com/senseobservationsystems/omniauth-sense'>Sense</a></th>
