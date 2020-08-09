@@ -1572,6 +1572,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/DigitalNZ/omniauth-realme'>RealMe</a></th>
+      <td>Authenticate with <a href='https://developers.realme.govt.nz/'>RealMe</a></td>
+      <td><a href='/digitalnz'>DigitalNZ</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/teambox/omniauth-redbooth'>Redbooth</a></th>
       <td>Authenticate with <a href='https://developer.redbooth.com'>Redbooth Platform</a></td>
       <td><a href='/teambox'>Redbooth</a></td>
