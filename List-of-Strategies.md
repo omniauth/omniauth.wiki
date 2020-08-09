@@ -1544,23 +1544,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/Kandidly/omniauth-repp'>Repp</a></th>
-      <td>Authenticate to the <a href="http://api-docs.myrepp.com/oauth-2-guide">Repp OAuth 2 API</a>.</td>
-      <td><a href='/Kandidly'>Kandidly</a></td>
+      <th><a href='https://github.com/DigitalNZ/omniauth-realme'>RealMe</a></th>
+      <td>Authenticate with <a href='https://developers.realme.govt.nz/'>RealMe</a></td>
+      <td><a href='/digitalnz'>DigitalNZ</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/lastomato/omniauth-xiaonei'>Renren</a></th>
-      <td>Authenticate to the Renren Oauth 2 API.</td>
-      <td><a href='/lastomato'>lastomato</a></td>
-      <td><i>Unreleased</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/BookingSync/omniauth-roomorama'>Roomorama</a></th>
-      <td>Authenticate to Roomorama using its OAuth 2 API.</td>
-      <td><a href='/BookingSync'>BookingSync</a></td>
+      <th><a href='https://github.com/teambox/omniauth-redbooth'>Redbooth</a></th>
+      <td>Authenticate with <a href='https://developer.redbooth.com'>Redbooth Platform</a></td>
+      <td><a href='/teambox'>Redbooth</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -1572,16 +1565,23 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/DigitalNZ/omniauth-realme'>RealMe</a></th>
-      <td>Authenticate with <a href='https://developers.realme.govt.nz/'>RealMe</a></td>
-      <td><a href='/digitalnz'>DigitalNZ</a></td>
+      <th><a href='https://github.com/lastomato/omniauth-xiaonei'>Renren</a></th>
+      <td>Authenticate to the Renren Oauth 2 API.</td>
+      <td><a href='/lastomato'>lastomato</a></td>
+      <td><i>Unreleased</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/Kandidly/omniauth-repp'>Repp</a></th>
+      <td>Authenticate to the <a href="http://api-docs.myrepp.com/oauth-2-guide">Repp OAuth 2 API</a>.</td>
+      <td><a href='/Kandidly'>Kandidly</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/teambox/omniauth-redbooth'>Redbooth</a></th>
-      <td>Authenticate with <a href='https://developer.redbooth.com'>Redbooth Platform</a></td>
-      <td><a href='/teambox'>Redbooth</a></td>
+      <th><a href='https://github.com/BookingSync/omniauth-roomorama'>Roomorama</a></th>
+      <td>Authenticate to Roomorama using its OAuth 2 API.</td>
+      <td><a href='/BookingSync'>BookingSync</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
