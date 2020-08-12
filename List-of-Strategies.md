@@ -1754,16 +1754,23 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/dja/omniauth-square'>Square</a></th>
+      <td>Authenticate to <a href='https://squareup.com/'>Square's</a> Web API using OAuth 2</td>
+      <td><a href='/dja'>Daniel Jacob Archer</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/icoretech/omniauth-spotify'>Spotify</a></th>
       <td>Authenticate to Spotify’s Web API using OAuth 2</td>
-      <td><a href=‘/icoretech’>iCoreTech, Inc.</a></td>
+      <td><a href='/icoretech'>iCoreTech, Inc.</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
       <th><a href='https://github.com/mauroc/omniauth-squiddio'>sQuiddio</a></th>
       <td>Authenticate to <a href="https://squidd.io">sQuiddio's</a> Web API using OAuth 2</td>
-      <td><a href=‘/mauroc’>squiddio</a></td>
+      <td><a href='/mauroc'>squiddio</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
