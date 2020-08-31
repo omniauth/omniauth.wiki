@@ -893,6 +893,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td></td>
     </tr>
     <tr>
+      <th><a href='https://github.com/Jellybooks/omniauth-identity2'>Identity2</a></th>
+      <td>Unofficial, modern version of the official, yet unmaintained Identity strategy. A simple strategy for traditional login/password based authentication with OmniAuth.</td>
+      <td><a href='/Jellybooks'>Jellybooks</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/nationallibrarynz/omniauth-igovt'>igovt</a></th>
       <td>Strategy for the New Zealand Government's igovt service.</td>
       <td><a href='/nationallibrarynz'>National Library of New Zealand</a></td>
