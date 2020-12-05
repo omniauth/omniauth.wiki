@@ -1222,13 +1222,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/vasco-data-security/omniauth-mydigipass'>Mydigipass.com</a></th>
-      <td>Authenticate to Mydigipass.com using OAuth 2.0.</td>
-      <td><a href='/vasco-data-security'>Vasco</a></td>
-      <td><i>Released</i></td>
-      <td>Yes</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/jenskanis/omniauth-mollie'>Mollie</a></th>
       <td>Authenticate to Mollie using OAuth 2.0.</td>
       <td><a href='https://github.com/jenskanis'>Jens Kanis</a></td>
