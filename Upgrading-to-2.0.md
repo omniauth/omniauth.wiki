@@ -40,6 +40,8 @@ OmniAuth.config.request_validation_phase = TokenVerifier.new
 ```
 [Example Rails App](https://github.com/BobbyMcWho/omniauth_2_examples/blob/main/rails_app.ru#L14-L28)  
 
+Alternatively, if you're already using the omniauth-rails_csrf_protection gem, I have a PR open (https://github.com/cookpad/omniauth-rails_csrf_protection/pull/9) that you can use my branch to automatically configure the request_validation_phase.  
+
 If you're using Rails' [form helpers](https://api.rubyonrails.org/classes/ActionView/Helpers/FormHelper.html#method-i-form_for), they automatically include an authenticity token. 
 
 If you are using hyperlinks or buttons styled to redirect to your login route, you should update these to be a submit input or a submit type button wrapped in a form. 
