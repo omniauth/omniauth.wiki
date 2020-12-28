@@ -58,7 +58,7 @@ class SessionsController < ApplicationController
     # in this example facebook keys for different site domains are stored in Config   
     request.env['omniauth.strategy'].options[:client_id] = Config[domain]['appKey']
     request.env['omniauth.strategy'].options[:client_secret] = Config[domain]['appSecret']
-    render :text => "Omniauth setup phase.", :status => 404
+    render :plain => "Omniauth setup phase.", :status => 404
   end
 end
 ```
