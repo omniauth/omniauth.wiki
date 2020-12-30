@@ -172,7 +172,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/KonaTeam/omniauth-azure-oauth2'>Azure</a></th>
+      <th><a href='https://github.com/RIPGlobal/omniauth-azure-activedirectory-v2'>Azure</a></th>
       <td>Authenticate to Windows Azure Active Directory (<a href='http://azure.microsoft.com/services/active-directory/'>WAAD</a>) over OAuth2.</td>
       <td><a href='http://azure.microsoft.com/services/active-directory/'>WAAD</a></td>
       <td><i>Released</i></td>
