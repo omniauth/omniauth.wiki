@@ -683,6 +683,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/renny-ren/omniauth-feishu'>Feishu</a></th>
+      <td>Authenticate to <a href='https://www.feishu.cn/'>Feishu</a> using OAuth 2.</td>
+      <td><a href='/renny-ren'>Renny Ren</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/jdleesmiller/omniauth-figshare'>Figshare</a></th>
       <td>Authenticate to <a href="http://figshare.com/">figshare</a> using their OAuth API.</td>
       <td><a href='/jdleesmiller'>jdleesmiller</a></td>
