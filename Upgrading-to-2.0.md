@@ -1,7 +1,3 @@
-This document is a work in progress for OmniAuth 2.0 release, currently 2.0.0-rc1
-
-### Release candidates should not be considered production-ready nor stable. 
-
 Version 2.0 of OmniAuth includes some changes that may be breaking depending on how you use OmniAuth in your app.
 
 ## **OmniAuth now defaults to only POST as allowed request_phase methods.**  
