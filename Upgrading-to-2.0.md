@@ -15,7 +15,7 @@ By default, this uses rack-protection's [AuthenticityToken](https://github.com/s
 ### Rails
 Because Rails handles its CSRF protection in its [RequestForgeryProtection](https://api.rubyonrails.org/classes/ActionController/RequestForgeryProtection.html) class, and stores tokens in a non-vanilla-rack friendly way, you must pass a rails-friendly validator in instead, similar to what [omniauth-rails_csrf_protection](https://github.com/cookpad/omniauth-rails_csrf_protection/blob/master/lib/omniauth/rails_csrf_protection/token_verifier.rb) does.  
   
-Update: omniauth-rails_csrf_protection has released [v1.0.0](https://github.com/cookpad/omniauth-rails_csrf_protection/pull/9), which means if you're using this library already, you should be able to upgrade omniauth to the 2.0 series as long as omniauth-rails_csrf_protection is also upgraded `'~> 1.0'` 
+**Update:** omniauth-rails_csrf_protection has released [v1.0.0](https://github.com/cookpad/omniauth-rails_csrf_protection/pull/9), which means if you're using this library already, you should be able to upgrade omniauth to the 2.0 series as long as omniauth-rails_csrf_protection is also upgraded `'~> 1.0'` 
 
 An example of creating your own non-dependency implementation is below, though I would recommend using the gem. 
 ```ruby
