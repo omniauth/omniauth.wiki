@@ -13,7 +13,9 @@ This change also includes an additional configurable phase: `request_validation_
 By default, this uses rack-protection's [AuthenticityToken](https://github.com/sinatra/sinatra/tree/master/rack-protection) class to validate authenticity tokens. If you are using a rack based framework like sinatra, you can find an example of how to add authenticity tokens to your view [here](https://github.com/BobbyMcWho/omniauth_2_examples/blob/main/sinatra_app.ru#L18-L21).
 
 ### Rails
-Because Rails handles its CSRF protection in its [RequestForgeryProtection](https://api.rubyonrails.org/classes/ActionController/RequestForgeryProtection.html) class, and stores tokens in a non-vanilla-rack friendly way, you must pass a rails-friendly validator in instead, similar to what [omniauth-rails_csrf_protection](https://github.com/cookpad/omniauth-rails_csrf_protection/blob/master/lib/omniauth/rails_csrf_protection/token_verifier.rb) does.
+Because Rails handles its CSRF protection in its [RequestForgeryProtection](https://api.rubyonrails.org/classes/ActionController/RequestForgeryProtection.html) class, and stores tokens in a non-vanilla-rack friendly way, you must pass a rails-friendly validator in instead, similar to what [omniauth-rails_csrf_protection](https://github.com/cookpad/omniauth-rails_csrf_protection/blob/master/lib/omniauth/rails_csrf_protection/token_verifier.rb) does.  
+  
+Update: omniauth-rails_csrf_protection has released [v1.0.0](https://github.com/cookpad/omniauth-rails_csrf_protection/pull/9), which means if you're using this library already, you should be able to upgrade omniauth to the 2.0 series as long as omniauth-rails_csrf_protection is also upgraded `'~> 1.0'` 
 
 ```ruby
 # Derived from https://github.com/cookpad/omniauth-rails_csrf_protection/blob/master/lib/omniauth/rails_csrf_protection/token_verifier.rb
@@ -35,8 +37,6 @@ end
 OmniAuth.config.request_validation_phase = TokenVerifier.new
 ```
 [Example Rails App](https://github.com/BobbyMcWho/omniauth_2_examples/blob/main/rails_app.ru#L14-L28)  
-
-Alternatively, if you're already using the omniauth-rails_csrf_protection gem, I have a PR open ([cookpad/omniauth-rails_csrf_protection#9](https://github.com/cookpad/omniauth-rails_csrf_protection/pull/9)) that you can use my branch to automatically configure the request_validation_phase.  
 
 If you're using Rails' [form helpers](https://api.rubyonrails.org/classes/ActionView/Helpers/FormHelper.html#method-i-form_for), they automatically include an authenticity token. 
 
