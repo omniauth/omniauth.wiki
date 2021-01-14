@@ -17,6 +17,7 @@ Because Rails handles its CSRF protection in its [RequestForgeryProtection](http
   
 Update: omniauth-rails_csrf_protection has released [v1.0.0](https://github.com/cookpad/omniauth-rails_csrf_protection/pull/9), which means if you're using this library already, you should be able to upgrade omniauth to the 2.0 series as long as omniauth-rails_csrf_protection is also upgraded `'~> 1.0'` 
 
+An example of creating your own non-dependency implementation is below, though I would recommend using the gem. 
 ```ruby
 # Derived from https://github.com/cookpad/omniauth-rails_csrf_protection/blob/master/lib/omniauth/rails_csrf_protection/token_verifier.rb
 # This specific implementation has been pared down and should not be taken as the most correct way to do this.
