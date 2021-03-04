@@ -1761,6 +1761,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/smudge/omniauth-splitwise'>Splitwise</a></th>
+      <td>Authenticate with Splitwise using OAuth 2.0.</td>
+      <td><a href='/smudge'>smudge</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/dja/omniauth-square'>Square</a></th>
       <td>Authenticate to <a href='https://squareup.com/'>Square's</a> Web API using OAuth 2</td>
       <td><a href='/dja'>Daniel Jacob Archer</a></td>
