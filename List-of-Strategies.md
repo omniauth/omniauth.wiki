@@ -144,13 +144,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/Automatic/omniauth-automatic'>Automatic</a></th>
-      <td>Authenticate to <a href='https://www.automatic.com'>Automatic</a> using OAuth2.</td>
-      <td><a href='/nateklaiber'>nateklaiber</a></td>
-      <td><i>Released</i></td>
-      <td>Yes</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/Esri/omniauth-arcgis'>ArcGIS Online</a></th>
       <td>Authenticate using the ArcGIS Online OAuth2 API.</td>
       <td><a href='https://github.com/aaronpk'>aaronpk</a></td>
