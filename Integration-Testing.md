@@ -24,6 +24,8 @@ OmniAuth.config.mock_auth[:twitter] = OmniAuth::AuthHash.new({
 
 You can set the `:default` key to return a hash for providers that haven't been specified. Once you set the mock auth hash and turn on test mode, all requests to OmniAuth will return an auth hash from the mock.
 
+Check out [faker-omniauth](https://github.com/faker-ruby/faker/blob/master/doc/default/omniauth.md) for an easy way to generate mock data.
+
 ## OmniAuth.config.add_mock
 
 You can also use the shortcut `#add_mock` method to quickly add a new mock provider. This information will automatically be merged with the default info so it will be a valid response.
