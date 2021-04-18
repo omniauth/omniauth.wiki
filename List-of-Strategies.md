@@ -1369,6 +1369,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/ibm-skills-network/omniauth-open-edx'>Open edX</a></th>
+      <td>Authenticate to <a href='https://github.com/edx/edx-platform/blob/master/openedx/core/djangoapps/oauth_dispatch/docs/decisions/0003-use-jwt-as-oauth-tokens-remove-openid-connect.rst'>Open edX</a> using its OAuth 2.0 API.</td>
+      <td><a href='/ibm-skills-network'></a></td>
+      <td><i>Released</i></td>
+      <td></td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/sozialhelden/omniauth-osm'>OpenStreetMap</a></th>
       <td>A strategy for authenticating to OpenStreetMap.</td>
       <td><a href='/sozialhelden'>sozialhelden</a></td>
