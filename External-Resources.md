@@ -1,4 +1,5 @@
 ### Tutorials / Blog Posts
+* [Detailed Tutorial for Rails 5 + Omniauth + omniauth-google-oauth2](https://medium.com/@adamlangsner/google-oauth-rails-5-using-devise-and-omniauth-1b7fa5f72c8e) by Adam Langsner
 * [Detailed Tutorial for Rails 3 + Mongoid + Omniauth](https://github.com/RailsApps/rails3-mongoid-omniauth) by Daniel Kehoe
 * [Separating Authentication and Identity with OmniAuth](http://bit.ly/aJqiGP) - Tutorial about integrating OmniAuth with Rails in a robust manner.
 * [OmniAuth: Flexible, Unassuming Authentication](http://bit.ly/aLb4PL) - Announcement post, covers some philosophy behind OmniAuth and brief tech intro.
