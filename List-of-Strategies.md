@@ -977,6 +977,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/ccrockett/omniauth-keycloak'>Keycloak</a></th>
+      <td>Authenticate to Keycloak using OAuth 2.0</td>
+      <td><a href='/ccrockett'>ccrockett</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/dipil-saud/omniauth-khan-academy'>Khan Academy</a></th>
       <td>Authenticate to Khan Academy using OAuth 1.0</td>
       <td><a href='/dipil-saud'>dipil-saud</a></td>
@@ -2225,7 +2232,6 @@ These strategies are meant to be used by people building their own strategies to
 
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
-* [Keycloak](http://www.keycloak.org/) aka [Red Hat Single Sign-On](https://access.redhat.com/products/red-hat-single-sign-on).
 * [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
