@@ -1,0 +1,5 @@
+Javascript Scheme.. Only metrics for geo location monitoring
+
+Project used Java, along with Apache KAFKA and graphql.
+Graphql is FB base
+
