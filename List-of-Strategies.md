@@ -1341,6 +1341,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/JeremiahChurch/omniauth-notion'>notion</a></th>
+      <td>Authenticate to notion.so using OAuth2/OAuth API.</td>
+      <td><a href='/JeremiahChurch'>Jeremiah Church</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/incubus/omniauth-odnoklassniki'>Odnoklassniki</a></th>
       <td>Authenticate to Odnoklassniki using its OAuth 2.0 API.</td>
       <td><a href='/incubus'>incubus</a></td>
