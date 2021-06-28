@@ -1887,6 +1887,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/Lianowar/omniauth-tiktok'>Tiktok</a></th>
+      <td>Authenticate to <a href='https://developers.tiktok.com/doc'>Tiktok client API</a> using its OAuth 2 API.</td>
+      <td><a href='https://github.com/Lianowar'>Lianowar</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/h2ocube/omniauth-toshl'>Toshl</a></th>
       <td>Authenticate to <a href='http://toshl.com'>Toshl</a> using its <a href='https://developer.toshl.com/docs/oauth'>OAuth 2 API</a>.</td>
       <td><a href='https://github.com/h2ocube'>H2ocube</a></td>
