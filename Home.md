@@ -31,7 +31,7 @@ Rails.application.config.middleware.use OmniAuth::Builder do
 end
 ```
 
-By default, OmniAuth will configure the path `/auth/:provider`. It is created by OmniAuth automatically for you, and you will start the auth process by going to that path.
+By default, OmniAuth will configure the path `/auth/:provider`. It is created by OmniAuth automatically for you, and you will start the auth process by sending a `post` request to that path.
 
 Also by default, OmniAuth will return auth information to the path `/auth/:provider/callback` inside the Rack environment. In Sinatra, for example, a callback might look something like this:
 
