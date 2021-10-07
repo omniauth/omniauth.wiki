@@ -767,6 +767,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/techknowlogick/omniauth-gitea'>Gitea</a></th>
+      <td>Authenticate to Gitea using its OAuth2 API.</td>
+      <td><a href='/techknowlogick'>techknowlogick</a></td>
+      <td><i>Released</i></td>
+      <td>no</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/intridea/omniauth-github'>GitHub</a></th>
       <td>Authenticate to GitHub using its OAuth 2 API.</td>
       <td><a href='/intridea'>intridea</a></td>
