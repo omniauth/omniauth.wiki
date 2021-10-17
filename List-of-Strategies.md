@@ -1341,6 +1341,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/code-fabrik/omniauth-nextcloud'>Nextcloud</a></th>
+      <td>Authenticate to Nextcloud using its OAuth 2.0 API.</td>
+      <td><a href='/code-fabrik'>Codefabrik</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/naszaklasa/omniauth-nk'>nk.pl</a></th>
       <td>Authenticate to nk.pl using OAuth2/OAuth API.</td>
       <td><a href='/naszaklasa'>Nasza Klasa Sp. z o.o.</a></td>
