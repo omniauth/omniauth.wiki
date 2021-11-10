@@ -62,7 +62,7 @@ OmniAuth.config.mock_auth[:twitter] = nil
 
 ## Setting up the controller
 
-When you try to test the OmniAuth, you need to set two env variables, see the sample below using RSpec and Twitter OmniAuth:
+When testing the OmniAuth, you need to set two environment variables, see the sample below using RSpec and Twitter OmniAuth:
 
 ```ruby
 before do 
