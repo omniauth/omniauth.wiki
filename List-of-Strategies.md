@@ -1698,6 +1698,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/honzasterba/omniauth-seznam-cz'>Seznam.cz</a></th>
+      <td>Authenticate via Seznam.cz using OAuth</td>
+      <td><a href='/honzasterba'>honzasterba</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/phy5ics/omniauth-shapeways'>Shapeways</a></th>
       <td>Authentication for the Shapeways API using OAuth 1.0a.</td>
       <td><a href='/phy5ics'>phy5ics</a></td>
