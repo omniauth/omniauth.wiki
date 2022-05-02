@@ -1090,7 +1090,7 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/bodrovis/omniauth-lokalise'>Lokalise</a></th>
-      <td>Authenticate to [Lokalise](https://docs.lokalise.com/en/articles/5574713-oauth-2) using OAuth 2.</td>
+      <td>Authenticate to Lokalise using OAuth 2.</td>
       <td><a href='/bodrovis'>bodrovis</a></td>
       <td><i>Released</i></td>
       <td>Yes</td>
