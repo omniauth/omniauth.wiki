@@ -1089,6 +1089,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/bodrovis/omniauth-lokalise'>Lokalise</a></th>
+      <td>Authenticate to Lokalise using OAuth 2.</td>
+      <td><a href='/bodrovis'>bodrovis</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/stevenkaras/omniauth-mailchimp'>Mailchimp</a></th>
       <td>Authenticate to Mailchimp using its OAuth 2.0 API.</td>
       <td><a href='/stevenkaras'>stevenkaras</a></td>
