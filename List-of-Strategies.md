@@ -501,11 +501,11 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/huyha85/omniauth-doximity'>Doximity</a></th>
-      <td>Authenticate to the Doximity oAuth 2 API.</td>
-      <td><a href='https://github.com/huyha85/omniauth-doximity'>huyha85</a>, or <a href="https://github.com/indiebrain/omniauth-doximity_oauth2">indiebrain</a></td>
+      <th><a href='https://github.com/doximity/omniauth-doximity-oauth2'>Doximity</a></th>
+      <td>Authenticate to the <a href="https://developer.doximity.com">Doximity</a> OAuth 2 API.</td>
+      <td><a href='https://github.com/WilliamNHarvey'>WilliamNHarvey</a></td>
       <td><i>Released</i></td>
-      <td>No</td>
+      <td>Yes</td>
     </tr>
     <tr>
       <th><a href='https://github.com/mak-it/omniauth-draugiem'>Draugiem</a></th>
