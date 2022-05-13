@@ -7,7 +7,6 @@
 * [[Upgrading to 1.0]]
 * [[Upgrading to 2.0]]
 * [[Auth Hash Schema]]
-* A
  
 **Strategy Developers**
 
