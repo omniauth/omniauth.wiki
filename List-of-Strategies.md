@@ -692,7 +692,7 @@ These providers are meant to be used directly by developers to authenticate to v
     <tr>
       <th><a href='https://github.com/feracommerce/omniauth-fera'>Fera</a></th>
       <td>Authenticate to <a href="https://www.fera.ai">Fera</a> for your API to manage a store's reviews and UGC</td>
-      <td><a href='/feracommerce'>Fera Commerce Inc</a></td>
+      <td><a href='/jayelkaake'>Jay El-Kaake</a></td>
       <td><i>Released</i></td>
       <td>Yes</td>
     </tr>
