@@ -690,6 +690,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/tkgospodinov/omniauth-fera'>Fera</a></th>
+      <td>Authenticate to <a href="https://www.fera.ai">Fera</a> for your API to manage a store's reviews and UGC</td>
+      <td><a href='/jayelkaake'>jayelkaake</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/tkgospodinov/omniauth-fitbit'>Fitbit</a></th>
       <td>Authenticate to Fitbit using their OAuth API.</td>
       <td><a href='/tkgospodinov'>tkgospodinov</a></td>
