@@ -1985,6 +1985,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/unasuke/omniauth-twitter2'>Twitter (OAuth 2.0)</a></th>
+      <td>Authenticate to Twitter using its OAuth 2.0 API.</td>
+      <td><a href='/unasuke'>unasuke</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/is2ei/omniauth-typetalk'>Typetalk</a></th>
       <td>Authenticate to Typetalk using the OAuth 2 API.</td>
       <td><a href='/is2ei'>is2ei</a></td>
