@@ -1894,10 +1894,10 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/lozhn/omniauth-telegram'>Telegram</a></th>
+      <th><a href='https://github.com/yurijmi/omniauth-telegram'>Telegram</a></th>
       <td>Authenticate to <a href='https://telegram.org/'>Telegram bot</a> using its <a href='https://core.telegram.org/widgets/login'>OAuth 2 API</a>.</td>
-      <td><a href='/lozhn'>lozhn</a></td>
-      <td><i>Unreleased</i></td>
+      <td><a href='/yurijmi'>yurijmi</a></td>
+      <td><i>Released</i></td>
       <td>No</td>
     </tr>
     <tr>
