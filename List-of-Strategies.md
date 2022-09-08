@@ -900,6 +900,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/LukeClancy/omniauth-humanid'>HumanID</a></th>
+      <td>Authenticate using human-internet's humanid</td>
+      <td><a href='https://github.com/LukeClancy'>Luke Clancy</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/intridea/omniauth-identity'>Identity</a></th>
       <td>Strategy for traditional login/password based authentication with OmniAuth.</td>
       <td><a href='/intridea'>intridea</a></td>
