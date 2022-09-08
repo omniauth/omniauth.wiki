@@ -965,7 +965,7 @@ These providers are meant to be used directly by developers to authenticate to v
     <tr>
       <th><a href='https://github.com/parkerbarker/omniauth-instagram_basic'>Instagram Basic Display</a></th>
       <td>Authenticate to Instagram Basic Display API using OAuth 2.</td>
-      <td><a href='/parkerbarker'>cameronbarker</a></td>
+      <td><a href='/parkerbarker'>ParkerBarker</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
