@@ -963,6 +963,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/parkerbarker/omniauth-instagram_basic'>Instagram Basic Display</a></th>
+      <td>Authenticate to Instagram Basic Display API using OAuth 2.</td>
+      <td><a href='/parkerbarker'>cameronbarker</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/spagalloco/omniauth-instapaper'>Instapaper</a></th>
       <td>Authenticate to Instapaper using its OAuth API.</td>
       <td><a href='/spagalloco'>spagalloco</a></td>
