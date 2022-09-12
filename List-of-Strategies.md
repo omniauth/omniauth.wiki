@@ -1700,6 +1700,13 @@ These providers are meant to be used directly by developers to authenticate to v
     <tr>
       <th><a href='https://github.com/samedi/omniauth-samedi'>Samedi</a></th>
       <td>Authentication to samedi&reg; Booking API using OAuth2.</td>
+      <td><a href='/julianrubisch'>julianrubisch</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/julianrubisch/omniauth-savvycal'>SavvyCal</a></th>
+      <td>Authentication to SavvyCal using OAuth2.</td>
       <td><a href='/samedi'>Samedi</a></td>
       <td><i>Released</i></td>
       <td>Yes</td>
