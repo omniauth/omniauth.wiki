@@ -26,3 +26,10 @@ You can also customize the return URL by providing the `origin` query parameter 
     /auth/twitter?origin=%2Fusers%2Fshow%2F24
 
 Then, in the callback, you'd read it using `request.env['omniauth.origin']`, too.
+
+You can test this redirection in your specs by setting the omniauth.origin using `before_callback_phase` as demonstrated below.
+```
+OmniAuth.config.before_callback_phase do |env|
+  env['omniauth.origin'] = '/users/show'
+end
+```
