@@ -2,7 +2,7 @@ Looking to integrate with a service, but not so sure where to sign up for an acc
 
 * [Facebook](http://www.facebook.com/developers/apps.php)
 * [Foursquare](https://foursquare.com/oauth/)
-* [GitHub](https://github.com/account/applications)
+* [GitHub](https://github.com/settings/apps)
 * [Google](https://console.cloud.google.com/apis/credentials)
 * [Gowalla](http://gowalla.com/api/keys)
 * [GoodReads](http://www.goodreads.com/api/keys)
