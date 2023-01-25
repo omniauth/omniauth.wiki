@@ -1348,13 +1348,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/nestlabs/omniauth-nest'>Nest</a></th>
-      <td>Authenticate with the Works with Nest API</td>
-      <td><a href='/nestlabs'>Nest</a></td>
-      <td><i>Released</i></td>
-      <td>Yes</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/vincent-pochet/omniauth-netatmo'>Netatmo</a></th>
       <td>Authenticate to Netatmo using its OAuth 2.0 API</td>
       <td><a href="/vincent-pochet">Vincent Pochet</a></td>
