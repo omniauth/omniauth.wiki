@@ -1285,9 +1285,16 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/MSPCFO/omniauth-mspcfo'>MSPCFO</a></th>
-      <td>Authenticate to MSPCFO using OAuth 2.0.</td>
+      <th><a href='https://git.sr.ht/~phw/omniauth-musicbrainz'>MSPCFO</a></th>
+      <td>Authenticate to MusicBrainz.org using OAuth 2.0.</td>
       <td><a href='https://github.com/kpheasey'>Kevin Pheasey</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/MSPCFO/omniauth-mspcfo'>MusicBrainz</a></th>
+      <td>Authenticate to MSPCFO using OAuth 2.0.</td>
+      <td><a href='https://sr.ht/~phw/'>Philipp Wolfer</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
