@@ -6,5 +6,4 @@
 * [[Setup Phase]] - Information on the per-request setup phase or how to change request options (credentials and more) on the fly.
 * [[Dynamic Providers]] - How to modify the credentials of a provider at runtime.
 * [[Saving User Location]] - Redirect users back to where they came upon login.
-* [[Selectively loading Omniauth gems]] - e.g. if you're only using OAuth and don't want LDAP dependencies et al
 * [[Route callback to controller action]] - When callback request is made, route user based on its params (Rails 3 only)
