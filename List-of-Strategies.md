@@ -1978,6 +1978,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/karim-semmoud/omniauth-trezorconnect'>Trezor Connect V9</a></th>
+      <td>Authenticate with <a href='https://www.trezor.io'>Bitcoin TREZOR</a> using <a href='https://github.com/trezor/trezor-suite/tree/develop/packages/connect'>TREZOR Connect Version 9</a>.</td>
+      <td><a href='https://github.com/karim-semmoud'>Karim Semmoud</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/troopswap/omniauth-troopid'>Troop ID</a></th>
       <td>Authenticate to Troop ID using its OAuth 2 API.</td>
       <td><a href='https://github.com/troopswap'>troopswap</a></td>
