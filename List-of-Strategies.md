@@ -1460,6 +1460,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/tiltcamp/omniauth-outseta'>Outseta</a></th>
+      <td>Use <a href="http://www.outseta.com/" target="_blank">Outseta</a> to manage, authenticate, and charge your users.</td>
+      <td><a href='/tiltcamp'>TiltCamp</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href="https://github.com/CatchRelease/omniauth-pandadoc">Pandadoc</a></th>
       <td>Authenticate to <a href="https://www.pandadoc.com/" target="_blank">Pandadoc</a> using its OAuth 2 API.</td>
       <td><a href="/mikecx">mikecx</a></td>
