@@ -2167,6 +2167,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/riipen/omniauth-whoplusyou'>WhoPlusYou</a></th>
+      <td>Authenticate to WhoPlusYou using its OAuth 2 API.</td>
+      <td><a href='/jordanell'>jordanell</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/bsoule/omniauth-withings'>Withings</a></th>
       <td>Authenticate to Withings using their <a href="http://oauth.withings.com/api">OAuth v1 API</a>.</td>
       <td><a href='/bsoule'>bsoule</a></td>
