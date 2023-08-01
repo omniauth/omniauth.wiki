@@ -1950,6 +1950,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/riipen/omniauth-tipalti'>Tipalti</a></th>
+      <td>Authenticate to <a href='https://developer.tipalti.com'>Tipalti API</a> using its OAuth 2 API.</td>
+      <td><a href='/jordanell'>jordanell</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/memorycancel/omniauth-douyin'>Douyin</a></th>
       <td>Authenticate to <a href='https://developer.open-douyin.com/docs/resource/zh-CN/dop/develop/openapi/account-permission/douyin-get-permission-code'>Douyin client API</a> using its OAuth 2 API.</td>
       <td><a href='https://github.com/memorycancel'>memorycancel</a></td>
