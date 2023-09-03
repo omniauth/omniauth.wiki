@@ -2167,6 +2167,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/rocket-house/omniauth-wild-apricot'>Wild Apricot</a></th>
+      <td>Authenticate to Wild Apricot using the OAuth 2 API.</td>
+      <td><a href='/fredx'>Fred Zirdung</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/joel/omniauth-windowslive'>Windows Live ID</a></th>
       <td>Authenticate to Windows Live ID using the OAuth 2 API.</td>
       <td><a href='/joel'>joel</a></td>
