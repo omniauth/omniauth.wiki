@@ -1089,6 +1089,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/jclusso/omniauth-linkedin-openid'>LinkedIn OpenID</a></th>
+      <td>Authenticate to LinkedIn using OpenID.</td>
+      <td><a href='http://github.com/jclusso'>jclusso</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/nono/omniauth-linuxfr.org'>LinuxFr.org</a></th>
       <td>Authenticate to LinuxFr.org using its OAuth 2.0 API.</td>
       <td><a href='/nono'>nono</a></td>
