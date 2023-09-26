@@ -172,6 +172,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/rewindio/omniauth-azure-devops'>Azure Devops</a></th>
+      <td>Authenticate using Azure Devops OAuth 2.0</td>
+      <td><a href='https://rewind.com/'>Rewind</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/beeminder/omniauth-beeminder'>Beeminder</a></th>
       <td>Authenticate to Beeminder using its OAuth2 API.</td>
       <td><a href='/andrewpbrett'>andrewpbrett</a></td>
