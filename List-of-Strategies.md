@@ -1495,13 +1495,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href="https://github.com/doumart/omniauth-patreon">Patreon</a></th>
-      <td>Authenticate to Patreon using OAuth2.</td>
-      <td><a href="/doumart">DoumArt</a></td>
-      <td><i>Unreleased</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/kbravi/omniauth-paypal-openid'>PayPal</a></th>
       <td>PayPal OpenID Strategy</td>
       <td><a href='/kbravi'>kbravi</a></td>
@@ -2372,4 +2365,3 @@ Would you like to see a provider supported that isn't yet? Put a link to it in t
 * [IdentityServer](https://identityserver.github.io)
 * [Sharepoint](http://spshell.blogspot.com/2015/03/sharepoint-online-o365-oauth.html)
 * a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
-* [Patreon](https://docs.patreon.com/#introduction)
