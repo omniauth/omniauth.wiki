@@ -1460,6 +1460,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td></td>
     </tr>
     <tr>
+      <th><a href='https://github.com/nabetaro/omniauth-osm-oauth2/'>OpenStreetMap OAuth2</a></th>
+      <td>An OAuth2 strategy for authenticating to OpenStreetMap.</td>
+      <td><a href='/nabetaro'>nabetaro</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/opinionage/omniauth-opinionage'>Opinionage</a></th>
       <td>OAuth2 strategy to authenticate to Opinionage.</td>
       <td><a href='/opinionage'>opinionage</a></td>
