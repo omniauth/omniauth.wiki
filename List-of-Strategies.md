@@ -1572,6 +1572,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/vantran-se/omniauth-producthunt'>Producthunt</a></th>
+      <td>Authenticate using Producthunt's <a href="https://api.producthunt.com/v2/docs">OAuth2 API</a></td>
+      <td><a href='/vantran-se'>Van Tran</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/lucasallan/omniauth-podio'>Podio</a></th>
       <td>Authenticate a Podio using its OAuth 2 API.</td>
       <td><a href='/lucasallan'>lucasallan</a></td>
