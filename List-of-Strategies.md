@@ -1985,6 +1985,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/layerssss/omniauth-tiktok-loginkit'>Tiktok</a></th>
+      <td>Authenticate to <a href='https://developers.tiktok.com/'>Tiktok for Developers</a> APIs.</td>
+      <td><a href='https://github.com/layerssss'>Michael Yin</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/riipen/omniauth-tipalti'>Tipalti</a></th>
       <td>Authenticate to <a href='https://developer.tipalti.com'>Tipalti API</a> using its OAuth 2 API.</td>
       <td><a href='/jordanell'>jordanell</a></td>
