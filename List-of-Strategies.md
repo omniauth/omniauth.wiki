@@ -360,6 +360,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td><i>Released</i></td>
       <td>Yes</td>
     </tr>
+   <tr>
+      <th><a href='https://github.com/msuliq/omniauth_oidc'>Cloudflare</a></th>
+      <td>Authenticate to Cloudflare using OpenID Connect.</td>
+      <td><a href='https://github.com/msuliq'>msuliq</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
     <tr>
       <th><a href='https://github.com/IOMUSE/omniauth-cloudsdale'>Cloudsdale</a></th>
       <td>Authenticate to <a href="http://www.cloudsdale.org" title="Cloudsdale Brony and My Little Pony Chat Service">Cloudsdale</a> using the OAuth 2 API.</td>
