@@ -333,6 +333,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/u2i/omniauth-classlink'>ClassLink</a></th>
+      <td>Authenticate to ClassLink.</td>
+      <td><a href='/u2i'>u2i</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/jessepollak/omniauth-clef'>Clef</a></th>
       <td>Authenticate to Clef using the OAuth 2 API.</td>
       <td><a href='/jessepollak'>jessepollak</a></td>
@@ -581,6 +588,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/evilmartians/omniauth-ebay-oauth'>eBay (OAuth)</a></th>
       <td>Authenticates to <a href='https://developer.ebay.com/api-docs/static/ebay-rest-landing.html'>eBay's REST API</a></td>
       <td><a href='https://github.com/evilmartians'>Evil Martians</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/u2i/omniauth-edlink'>Edlink</a></th>
+      <td>Authenticates to <a href='https://ed.link/'>Edlink</a></td>
+      <td><a href='https://github.com/u2i'>u2i</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
