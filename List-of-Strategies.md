@@ -166,9 +166,9 @@ These providers are meant to be used directly by developers to authenticate to v
     </tr>
     <tr>
       <th><a href='https://github.com/AzureAD/omniauth-azure-activedirectory'>AzureAD</a></th>
-      <td>Authenticate to Microsoft AzureAD with OpenID Connect</td>
+      <td>Authenticate to Microsoft AzureAD with OpenID Connect (Unmaintained/Archived Repo)</td>
       <td><a href='https://github.com/AzureAD'>AzureAD</a></td>
-      <td><i>Released</i></td>
+      <td><i>Archived</i></td>
       <td>Yes</td>
     </tr>
     <tr>
