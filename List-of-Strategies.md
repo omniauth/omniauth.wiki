@@ -637,7 +637,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/mhutter/omniauth-crest'>EVE Online/CREST</a></th>
       <td>Authenticate via <a href='https://www.eveonline.com'>EVE Online</a> Characters</td>
       <td><a href='/mhutter'>mhutter</a></td>
-      <td><i>Released</i></td>
+      <td><i>Archived</i></td>
       <td>No</td>
     </tr>
     <tr>
