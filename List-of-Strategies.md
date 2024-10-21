@@ -641,6 +641,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href="https://github.com/evemonk/omniauth-eve_online-sso">EveOnline SSO OAuth2</th>
+      <td>Authenticates to <a href='http://eveonline.com/'>EveOnline SSO</a>'s OAuth2 API</td>
+      <td><a href="/biow0lf">biow0lf</td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/k504866430/omniauth-eventbrite'>Eventbrite</a></th>
       <td>Authenticate to the <a href='http://developer.eventbrite.com/doc/authentication/oauth2/'>Eventbrite</a> OAuth2 API.</td>
       <td><a href='/k504866430'>kruttik</a></td>
