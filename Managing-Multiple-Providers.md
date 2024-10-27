@@ -170,30 +170,31 @@ end
 
 As you see, in this example we are using a custom authentication solution.
 However, if you are using an authentication gem like **devise**, the `create` action in your `omniauth_callbacks_controller.rb` would likely look like this:
-```
-    def create
-      auth = request.env['omniauth.auth']
 
-      @identity = Identity.find_with_omniauth(auth)
-    
-      if @identity.nil?
-        @identity = Identity.create_with_omniauth(auth)
-      end
-    
-      if signed_in?
-        if @identity.user == current_user
-          redirect_to root_url, notice: "Already linked that account!"
-        else
-          @identity.user = current_user
-          @identity.save
-          redirect_to root_url, notice: "Successfully linked that account!"
-        end
-      else
-        if @identity.user.present?
-          sign_in_and_redirect @identity.user, event: :authentication
-        else
-          redirect_to new_user_session_path, notice: "Please finish registering"
-        end
-      end
+```ruby
+def create
+  auth = request.env['omniauth.auth']
+
+  @identity = Identity.find_with_omniauth(auth)
+
+  if @identity.nil?
+    @identity = Identity.create_with_omniauth(auth)
+  end
+
+  if signed_in?
+    if @identity.user == current_user
+      redirect_to root_url, notice: "Already linked that account!"
+    else
+      @identity.user = current_user
+      @identity.save
+      redirect_to root_url, notice: "Successfully linked that account!"
     end
+  else
+    if @identity.user.present?
+      sign_in_and_redirect @identity.user, event: :authentication
+    else
+      redirect_to new_user_session_path, notice: "Please finish registering"
+    end
+  end
+end
 ```
