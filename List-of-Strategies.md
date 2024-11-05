@@ -620,6 +620,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/trophieshunter/omniauth-epicgames'>Epic Games</a></th>
+      <td>Authenticate to Epic Games OAuth 2 API.</td>
+      <td><a href='/trophieshunter'>trophieshunter.com</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/elsant/omniauth-esia'>ESIA</a></th>
       <td>Authenticates to <a href='https://www.gosuslugi.ru/'>GosUslugi(ESIA)</a>'s OAuth2 API</td>
       <td><a href='/elsant'>Elsant</a></td>
