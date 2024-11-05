@@ -622,7 +622,7 @@ These providers are meant to be used directly by developers to authenticate to v
     <tr>
       <th><a href='https://github.com/trophieshunter/omniauth-epicgames'>Epic Games</a></th>
       <td>Authenticate to Epic Games OAuth 2 API.</td>
-      <td><a href='/trophieshunter'>trophieshunter.com</a></td>
+      <td><a href='https://trophieshunter.com'>Trophies Hunter</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
