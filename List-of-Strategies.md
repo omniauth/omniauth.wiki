@@ -2421,7 +2421,7 @@ These strategies are meant to be used by people building their own strategies to
 
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
-* [Authentik](https://goauthentik.io/) 
+* [Authentik](https://goauthentik.io/), some feeds in https://github.com/janko/rodauth-omniauth/discussions/25
 * [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
 * [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
 * [Miso](http://gomiso.com)
