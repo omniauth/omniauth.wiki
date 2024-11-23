@@ -1089,6 +1089,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/everywavehq/omniauth-klaviyo'>Klaviyo</a></th>
+      <td>Authenticate to Klaviyo using OAuth 2 API</td>
+      <td><a href='/everywavehq'>Everywave</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/heeton/omniauth-klout'>Klout</a></th>
       <td>Authenticate to Klout using their OAuth 2 API</td>
       <td><a href='/heeton'>Heeton</a></td>
