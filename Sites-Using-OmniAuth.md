@@ -64,3 +64,4 @@ This is a community-curated lists of sites that are using OmniAuth to handle aut
 * [Cookpad](https://cookpad.com/us) - Recipe sharing SNS.
 * [Trainual](https://trainual.com/) - The modern training manual.
 * [DEV](https://dev.to/) - DEV Community.
+* [Niva](https://niva.co) - Using AI to automate global business onboarding.
