@@ -123,6 +123,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/lasercatspro/omniauth-atproto'>AT Protocol</a></th>
+      <td>Authenticate to servers on the <a href='https://atproto.com/'>At protocol</a> (like bluesky).</td>
+      <td><a href='/frabr'>frabr</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/fliiiix/omniauth-auphonic'>Auphonic</a></th>
       <td>Authenticate to <a href='https://auphonic.com/'>Auphonic</a> using OAuth2.</td>
       <td><a href='/fliiiix'>fliiiix</a></td>
