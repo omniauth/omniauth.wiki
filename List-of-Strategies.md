@@ -1726,13 +1726,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/BookingSync/omniauth-roomorama'>Roomorama</a></th>
-      <td>Authenticate to Roomorama using its OAuth 2 API.</td>
-      <td><a href='/BookingSync'>BookingSync</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/GenomeUS/omniauth-rhapsody'>Rhapsody</a></th>
       <td>Authenticate with <a href='https://developer.rhapsody.com/api#'>Rhapsody Music Service</a></td>
       <td><a href='/GenomeUS'>Genome</a></td>
@@ -1743,6 +1736,20 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/DeepikaaSubramaniam21/omniauth-rightsignature'>RightSignature</a></th>
       <td>Authenticate with <a href='https://rightsignature.com/apidocs/overview'>RightSignature Platform using its Oauth 1.0 API</a></td>
       <td><a href='/DeepikaaSubramaniam21'>Deepikaa</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/david-uhlig/omniauth-rocketchat'>Rocket Chat</a></th>
+      <td>Authenticate with <a href='https://docs.rocket.chat/docs/third-party-login'>Rocket Chat</a></td>
+      <td><a href='/david-uhlig'>David Uhlig</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <th><a href='https://github.com/BookingSync/omniauth-roomorama'>Roomorama</a></th>
+      <td>Authenticate to Roomorama using its OAuth 2 API.</td>
+      <td><a href='/BookingSync'>BookingSync</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
