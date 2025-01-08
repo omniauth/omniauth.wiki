@@ -10,7 +10,7 @@ OmniAuth.config.test_mode = true
 
 Once you have enabled test mode, all requests to OmniAuth will be short circuited to use the mock authentication hash as described below. A request to `/auth/provider` will redirect immediately to `/auth/provider/callback`.
 
-Note: For ActionDispatch::IntegrationTest, make sure you also call `follow_redirect!` after `/auth/provider` otherwise redirect to `/auth/provider/callback` won't happen.
+Note: For `ActionDispatch::IntegrationTest`, make sure you also call `follow_redirect!` after `/auth/provider` otherwise redirect to `/auth/provider/callback` won't happen.
 
 ## OmniAuth.config.mock_auth
 
