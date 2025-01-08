@@ -2020,6 +2020,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/jamiequint/omniauth-tesla'>Tesla</a></th>
+      <td>Authenticate to Tesla using its <a href='https://developer.tesla.com/docs/fleet-api/authentication/third-party-tokens'>Third-Party Token OAuth2 API</a>.</td>
+      <td><a href='/jamiequint'>jamiequint</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/thecity/omniauth-thecity'>The City</a></th>
       <td>Authenticate to <a href='https://onthecity.org'>The City</a> using its <a href='https://api.onthecity.org'>OAuth 2 API</a>.</td>
       <td><a href='/robertleib'>robertleib</a></td>
