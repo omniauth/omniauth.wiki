@@ -858,13 +858,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/Yesware/omniauth-google'>Google</a></th>
-      <td>Authenticate to Google using the original OAuth API.</td>
-      <td><a href='http://github.com/Yesware'>Yesware</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/zquestz/omniauth-google-oauth2'>Google OAuth2</a></th>
       <td>Authenticate to Google using its OAuth 2 API.</td>
       <td><a href='http://github.com/zquestz'>Josh Ellithorpe</a></td>
@@ -1463,13 +1456,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <th><a href='https://github.com/incubus/omniauth-odnoklassniki'>Odnoklassniki</a></th>
       <td>Authenticate to Odnoklassniki using its OAuth 2.0 API.</td>
       <td><a href='/incubus'>incubus</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/simi/omniauth-office365'>Office 365</a></th>
-      <td>Authenticate to Office 365 using its OAuth 2.0 API.</td>
-      <td><a href='/simi'>simi</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -2237,13 +2223,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/skyeagle/oa-webmoney'>WebMoney</a></th>
-      <td>Authenticate to the WebMoney using its <a href='http://login.wmtransfer.com/Help.aspx?slug=WS_Content'>XML API</a>. </td>
-      <td><a href='https://github.com/skyeagle'>skyeagle</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/skinnyworm/omniauth-wechat-oauth2'>Wechat</a></th>
       <td>Authenticate Wechat user using OAuth 2 API.</td>
       <td><a href='/skinnyworm'>skinnyworm</a></td>
@@ -2305,13 +2284,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td><a href='/tcrouch'>tcrouch</a></td>
       <td><i>Released</i></td>
       <td>No</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/jwickard/omniauth-wordpress-oauth2-plugin'>Wordpress Oauth2 Provider</a></th>
-      <td>Authenticate against your wordpress site with Oauth2 plugin</td>
-      <td><a href='https://github.com/jwickard'>jwickard</a></td>
-      <td><i>Not Released</i></td>
-      <td>Yes</td>
     </tr>
     <tr>
       <th><a href='https://github.com/bscofield/omniauth-wunderlist'>Wunderlist</a></th>
@@ -2382,13 +2354,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td><a href='/vassyz'>vassyz</a></td>
       <td><i>Released</i></td>
       <td>Yes</td>
-    </tr>
-    <tr>
-      <th><a href='https://github.com/jamiew/omniauth-youtube'>YouTube</a></th>
-      <td>Authenticates to the <a href='http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html'>YouTube</a> OAuth1 API. </td>
-      <td><a href='https://github.com/jamiew'>jamiew</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
     </tr>
     <tr>
       <th><a href='https://github.com/steveh/omniauth-yubikey'>Yubikey</a></th>
