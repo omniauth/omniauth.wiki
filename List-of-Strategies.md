@@ -260,7 +260,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Authenticate using <a href='https://www.bokun.io/'>Bokun</a> OAuth2 REST API.</td>
       <td><a href='https://github.com/DmitrySychev'>Dmitry Sychev</a></td>
       <td><i>Released</i></td>
-      <td>Yes</td>
+      <td>No</td>
     </tr>
     <tr>
       <th><a href='https://github.com/BookingSync/omniauth-bookingsync'>BookingSync</a></th>
