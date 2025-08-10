@@ -1138,9 +1138,9 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/kazasiki/omniauth-line'>LINE</a></th>
-      <td>Authenticate to LINE using its OAuth 2.0 API.</td>
-      <td><a href='/kazasiki'>kazasiki</a></td>
+      <th><a href='https://github.com/cadenza-tech/omniauth-line-v2_1'>LINE</a></th>
+      <td>LINE strategy for OmniAuth.</td>
+      <td><a href='/w-masahiro-ct'>w-masahiro-ct</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -1642,9 +1642,9 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/tmiyamon/omniauth_qiita'>Qiita</a></th>
-      <td>Qiita OAuth2 Strategy for OmniAuth.</td>
-      <td><a href='/tmiyamon'>tmiyamon</a></td>
+      <th><a href='https://github.com/cadenza-tech/omniauth-qiita-v2'>Qiita</a></th>
+      <td>Qiita strategy for OmniAuth.</td>
+      <td><a href='/w-masahiro-ct'>w-masahiro-ct</a></td>
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
@@ -2391,10 +2391,10 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/nikhgupta/omniauth-zoom'>Zoom</a></th>
-      <td>Authenticate against the Zoom OAuth 2 API.</td>
-      <td><a href='/nikhgupta'>Nikhil Gupta</a></td>
-      <td><i>Not Released</i></td>
+      <th><a href='https://github.com/cadenza-tech/omniauth-zoom-v2'>Zoom</a></th>
+      <td>Zoom strategy for OmniAuth.</td>
+      <td><a href='/w-masahiro-ct'>w-masahiro-ct</a></td>
+      <td><i>Released</i></td>
       <td>No</td>
     </tr>
   </tbody>
