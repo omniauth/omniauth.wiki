@@ -1138,7 +1138,7 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/cadenza-tech/omniauth-line-v2_1'>LINE</a></th>
+      <th><a href='https://github.com/cadenza-tech/omniauth-line-v2'>LINE</a></th>
       <td>LINE strategy for OmniAuth.</td>
       <td><a href='/w-masahiro-ct'>w-masahiro-ct</a></td>
       <td><i>Released</i></td>
