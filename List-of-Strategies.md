@@ -2,7 +2,7 @@ This is a list of the strategies that are available for OmniAuth version 1.0 and
 
 ## Provider Strategies
 
-These providers are meant to be used directly by developers to authenticate to various services. *Official* designates that the strategy is maintained by developers of the service itself. If you want to live on the edge and search for strategies that people haven't felt confident enough to post on this list, check out [this RubyGems.org search](https://rubygems.org/search?utf8=%E2%9C%93&query=omniauth-).
+These providers are meant to be used directly by developers to authenticate to various services. _Official_ designates that the strategy is maintained by developers of the service itself. If you want to live on the edge and search for strategies that people haven't felt confident enough to post on this list, check out [this RubyGems.org search](https://rubygems.org/search?utf8=%E2%9C%93&query=omniauth-).
 
 **Please keep the list in alphabetical order.**
 
@@ -1326,7 +1326,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td><i>Released</i></td>
       <td>No</td>
     </tr>
-
     <tr>
       <th><a href='https://github.com/murbanski/omniauth-microsoft-office365'>Microsoft Office 365</a></th>
       <td>Authenticate to Office 365 using its OAuth 2.0 API.</td>
@@ -2436,19 +2435,19 @@ These strategies are meant to be used by people building their own strategies to
 
 Would you like to see a provider supported that isn't yet? Put a link to it in this wiki page and maybe a kind-hearted developer will build it for you. Better yet, take a look at the [[Strategy Contribution Guide]] and build it yourself!
 
-* [Authentik](https://goauthentik.io/), some feeds in https://github.com/janko/rodauth-omniauth/discussions/25
-* [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
-* [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
-* [Miso](http://gomiso.com)
-* [Kaixin001](http://www.kaixin001.com/)
-* [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
-* [Diaspora*](http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org](http://wk3.org) )
-* [airbnb](https://www.airbnb.com)
-* [OneLogin](https://www.onelogin.com/resources/saml-toolkits)
-* [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
-* SSL Client Certificates: [Apache](https://httpd.apache.org/docs/2.2/ssl/ssl_howto.html#accesscontrol), [nginx](https://gist.github.com/mtigas/952344)
-* [OpenAM](http://openam.forgerock.org/)
-* [IdentityServer](https://identityserver.github.io)
-* [FusionAuth](https://fusionauth.io/docs/lifecycle/authenticate-users/oauth/)
-* [Sharepoint](http://spshell.blogspot.com/2015/03/sharepoint-online-o365-oauth.html)
-* a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
+- [Authentik](https://goauthentik.io/), some feeds in https://github.com/janko/rodauth-omniauth/discussions/25
+- [WebID](http://webid.info) aka FOAF+SSL, related: [foafssl-ruby](https://github.com/hellekin/foafssl-ruby)
+- [Viadeo](http://dev.viadeo.com/documentation/authentication/oauth-authentication/)
+- [Miso](http://gomiso.com)
+- [Kaixin001](http://www.kaixin001.com/)
+- [Yelp](http://www.yelp.com/developers/documentation/v2/overview)
+- [Diaspora\*](http://joindiaspora.com/) with configuration for different pods (i.e. [wk3.org](http://wk3.org) )
+- [airbnb](https://www.airbnb.com)
+- [OneLogin](https://www.onelogin.com/resources/saml-toolkits)
+- [lti](http://webwork.maa.org/wiki/LTI-Basic_Authentication#.UST-HFo4VXQ), some work done in [this gem](https://github.com/xaviaracil/omniauth-lti)
+- SSL Client Certificates: [Apache](https://httpd.apache.org/docs/2.2/ssl/ssl_howto.html#accesscontrol), [nginx](https://gist.github.com/mtigas/952344)
+- [OpenAM](http://openam.forgerock.org/)
+- [IdentityServer](https://identityserver.github.io)
+- [FusionAuth](https://fusionauth.io/docs/lifecycle/authenticate-users/oauth/)
+- [Sharepoint](http://spshell.blogspot.com/2015/03/sharepoint-online-o365-oauth.html)
+- a Developer Strategy for [Oracle Access Manager](http://www.oracle.com/technetwork/middleware/id-mgmt/index-090417.html), maybe via [OAM OAuth2 service (PDF)](http://www.oracle.com/technetwork/middleware/id-mgmt/overview/oauthservicewhitepaper-2110557.pdf)?
