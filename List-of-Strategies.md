@@ -1320,6 +1320,14 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/pond/omniauth-entra-id'>Microsoft Entra ID</a></th>
+      <td>Authenticate to Microsoft Entra ID (formerly Azure AD) using the V2 API. Replaces deprecated <code>omniauth-azure-activedirectory</code>.</td>
+      <td><a href='/pond'>pond</a> (RIPAGlobal)</td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+
+    <tr>
       <th><a href='https://github.com/murbanski/omniauth-microsoft-office365'>Microsoft Office 365</a></th>
       <td>Authenticate to Office 365 using its OAuth 2.0 API.</td>
       <td><a href='/murbanski'>murbanski</a></td>
