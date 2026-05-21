@@ -886,13 +886,6 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
-      <th><a href='https://github.com/rubenarakelyan/omniauth-govuk-one-login'>GOV.UK One Login</a></th>
-      <td>Authenticate to GOV.UK One Login using OpenID Connect</td>
-      <td><a href='http://github.com/rubenarakelyan'>Ruben Arakelyan</a></td>
-      <td><i>Released</i></td>
-      <td>No</td>
-    </tr>
-    <tr>
       <th><a href='https://github.com/Bark-us/omniauth-groupme'>GroupMe</a></th>
       <td>Authenticate to GroupMe using its OAuth2 API</td>
       <td><a href='https://github.com/brandonhilkert'>Brandon Hilkert</a></td>
