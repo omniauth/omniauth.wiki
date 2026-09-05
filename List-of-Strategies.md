@@ -172,6 +172,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>Yes</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/authify/omniauth-authify'>Authify</a></th>
+      <td>Authenticate to <a href='https://github.com/authify/authify'>Authify</a> with OpenID Connect.</td>
+      <td><a href='https://github.com/jgnagy'>jgnagy</a></td>
+      <td><i>Released</i></td>
+      <td>Yes</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/AzureAD/omniauth-azure-activedirectory'>AzureAD</a></th>
       <td>Authenticate to Microsoft AzureAD with OpenID Connect (Unmaintained/Archived Repo)</td>
       <td><a href='https://github.com/AzureAD'>AzureAD</a></td>
