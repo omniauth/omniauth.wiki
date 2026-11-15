@@ -2272,6 +2272,13 @@ These providers are meant to be used directly by developers to authenticate to v
       <td>No</td>
     </tr>
     <tr>
+      <th><a href='https://github.com/yshmarov/omniauth-whop'>Whop</a></th>
+      <td>Authenticate with Whop using OAuth 2.0, PKCE, and verified OpenID Connect tokens.</td>
+      <td><a href='https://github.com/yshmarov'>Yaroslav Shmarov</a></td>
+      <td><i>Released</i></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <th><a href='https://github.com/rocket-house/omniauth-wild-apricot'>Wild Apricot</a></th>
       <td>Authenticate to Wild Apricot using the OAuth 2 API.</td>
       <td><a href='/fredx'>Fred Zirdung</a></td>
